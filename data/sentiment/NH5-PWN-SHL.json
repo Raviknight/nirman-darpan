@@ -1,31 +1,36 @@
 {
-  "updated_at": "2026-11-27T02:01:24.766Z",
+  "updated_at": "2026-12-01T08:48:21.053Z",
   "project_id": "NH5-PWN-SHL",
   "press": {
-    "n": 15,
-    "positive": 6,
+    "n": 16,
+    "positive": 7,
     "neutral": 6,
     "concern": 3,
-    "avg_score": 0.04,
-    "avg_magnitude": 0.24
+    "avg_score": 0.062,
+    "avg_magnitude": 0.25
   },
   "youtube": {
-    "n": 0,
-    "positive": 0,
-    "neutral": 0,
-    "concern": 0,
-    "avg_score": 0,
-    "avg_magnitude": 0
+    "n": 5,
+    "positive": 3,
+    "neutral": 1,
+    "concern": 1,
+    "avg_score": 0.12,
+    "avg_magnitude": 0.56
   },
   "overall": {
-    "n": 15,
-    "positive": 6,
-    "neutral": 6,
-    "concern": 3,
-    "avg_score": 0.04,
-    "avg_magnitude": 0.24
+    "n": 21,
+    "positive": 10,
+    "neutral": 7,
+    "concern": 4,
+    "avg_score": 0.076,
+    "avg_magnitude": 0.324
   },
   "top_positive": [
+    {
+      "source": "youtube",
+      "title": "Good 🔥",
+      "score": 0.8
+    },
     {
       "source": "press",
       "title": "इस शहर की ट्रैफिक समस्या को खत्म करेगा 27 KM का फोरलेन, बनेंगी 13 KM लंबी सुरंगें, चंडीगढ़ से होगा कनेक्ट - ETV Bharat",
@@ -37,15 +42,14 @@
       "title": "Kaithlighat-Dhalli Four Lane: 4800 करोड़ रुपये खर्चा, 15KM और 1 घंटे की बचत, कटने से बचेंगे 22500 पेड़ - News18 Hindi",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPV25yR2FDSXJhOUlzTFZxQmpEVEx6NHlnRmd6LUtpOC1SMFZ0c3FrY0twVWloY2tBdDRDN0dIZFRrZGc0ZFhtSmtoOWVzTTUxYnVYVXZCRWdaaWF1Mk9oM1V2VFRWRm1RN3pOeHI0UmY1QndVOER6THdhLThLREIwUG9vaWhXcVd1QWpPMnJFZ1lGZDkyaVpyT2kxRXBKUVRMOEpsaGJzd3pvTjNyYzRuQ1BlUkQ3QWdKb3JqbzlNU3FHak51dlRRZHluZ0dkTFI5aVNGeVNlVWhONEE3dmVOT05zRU8yRDBfV3M0aFZPWENGWExabkVsNVdoeHRZRnhqRWFrWWcwMktTbHk00gGSAkFVX3lxTFBVRTBzc0ZFNFBLazYxbDNCQy05dEI4MEVYTVNSMXJtZDNIZ1FKa3lTTWgzbnFTUHBJQkJHVXgyQ05QZWpZdmJmbnZLNjJKemp0cHNkblJoN0FBRjJrUjU1UHZxdm9qY01uNkN6R003NXg5QkZ5Y09EeEJTajJCRWFxQWJQeWJmZXZxZjBQQ3ZJUjVJenBtNDV0bkZvRktGcmZCb3BjM3RTX25JT2hURDBybzhvejJnMU0yMURDRVQ5Snk5bGtSa3NjOEFKTmNMUUlaRWZYaU84aHc0elQ0WnFWbmJNNE9BMUpZM0o2ek1QTTViQ2xkeEZXTF9tQUgwd3JDTEdJaDI0RHZmMG9JTHVMcnc?oc=5",
       "score": 0.4
-    },
-    {
-      "source": "press",
-      "title": "टाइम से पहले दौड़ पड़ी शताब्दी एक्सप्रेस, प्लेटफॉर्म पर धड़ाधड़ गिरे यात्री, मच गई चीख-पुकार - ETV Bharat",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUlMyV0tkQllKWHFfaC1uTUdpMlpiNFpmcjV1RlIzNEJlWUgyTm1uc0hVaFViZnNxdTg2aGwxelVseGhOeUtQajg3c0dZMEJxdEdvWTZnUzR4TDhHM3RRR1lGbm94WmJBc295YXNVWG1OR3Y1bUFvcG9CRU9YWkNGV1hxZzk0RzFyZjN3dkNoNENBVzBBemNhYUJNWElDLXhrdnNDVURWX1JwMW5SamVobl94b0JHRlR6U0R2cFZDX09JM1ZfVFdyU0dfcjZmTHdZOHR2Z0h1bFVTeEVDVGpNdWI0S0ZUelI3dWtkTlVsYjlobEozN1J5eEhpVkhhd9IBgwJBVV95cUxNMlRHZnZxb2pqX0xHMUl5SzV2aWMzZm9ELWhjQjFlYjYyN1VMZzhaUDBkbUFpbG1UaWJxX3FuSnhvN2t3YkwyQWNXVkZiUDAyUlZqdnhybFBnUkszRzhySDlzd3Bjc0txSmxFS2JpQld0Q3VBaEFsakNfOWdOTlp2OF95eDdCNEpNYjI0OGdYUGdoN2pSR3dCc1lyMzNXeV9ZazNKS0c1RXdCY3ZDN3Z0c0xsbDlxUGNNTkNuYWYtLXlvb0RUS1JWc21yRkE2djh2a1p2QmFrU2NEajJqNk11SjRsU0FueVo3cEZJMUM3bkthOVE5X0ZVZHdyRHg5OC1tdHJn?oc=5",
-      "score": 0.3
     }
   ],
   "top_concern": [
+    {
+      "source": "youtube",
+      "title": "It's kaithlighat not shalaghat",
+      "score": -0.7
+    },
     {
       "source": "press",
       "title": "Landslide at Shimla in 2025 an 'act of god', NHAI tells NGT, rejecting compensation claim - The New Indian Express",
@@ -54,15 +58,9 @@
     },
     {
       "source": "press",
-      "title": "Uttarkashi tunnel collapse prompts NHAI check, orders at Himachal sites - The Federal",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcW94YnVfR0pHeUVkZUd2WUV3U3VBRUlIc2l2allCMWtRUlNVdnJiLWNJdXVrbVl6UTl2WUllcTd0ZFdheC1ac0RHU2FpV1ZTWlZSNlN5aTRKSE9QSTViZnl0VGJEUVJMN2xpb1hwQnkwWE9Kd3Z5bmg3QktHOXVPZTFzTzZHR3pEOHhZLS1SaHo5ZmJFaVd0c25XMFh1blBSa0xsbFVyc19nWkRCUDMwaTdRdWstUzB3dmJ2UW0xb201cHF5MVJ1T000aEpHYVlmM3pfNzJB?oc=5",
+      "title": "Highway havoc: Shimla villagers fear collapse as four-lane project advances - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQalJ1NVhKYzE0aGJRTVBIc2FqdUREdFJFVlBEakNRUjRaWVRnS2lINGpuRFpnNEt2aExESHRqdUNycWQ3ZF9ZSThkcV92S2lrYmhfaXpSV3hBX3kyMG1mLXFVTjNBQml4R0c0LWtKZXJ3OEhJV0JodnMzV2RnN1FnM0dnWW5BSXdET0FVU3N2eXY1QXY0NWptZFZJNUpuc1NDUmpwOU9Bd9IBqwFBVV95cUxOVDd0T3lZMi00eEV6T1h0YTF2bk1adm5ubUZfWDVVTGVvQ2MtekVxTnh2TmFmX0RCVFdoU3JzZzVwWnE3em1xNm9yTkIwS0RJcFJnVVJaSHc5bTY5V3EzT3d2Q1poRHRNemQ5aVRXQWJlZjhMSG4waVJfd0s0SHRBQjNNakpiMm85bzd5dUNmRDBEQ2NDVlNDSXlBS2J4aFVyUERXMXdDZXNUXzA?oc=5",
       "score": -0.4
-    },
-    {
-      "source": "press",
-      "title": "Shimla landslide that damaged apple orchards was ‘act of God’, NHAI tells National Green Tribunal - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMmZzYS1nZ2FOUmxEVjFRUEYxWUMtYl9zcGtPUHh4eWFJcktLX0V0eEVFMXU0bHRUb3BFUFJpTkpCNklVVzlsMEl1NVNDa0ZQdFM4VGpDV002dzdPQWRHZ3lhdnpoTlhIWGFTdlNXbTUtZUFJcTZFVGludmNDcmFneUNLd3dOOG9hRGQyd1NnTU93V0ZnSUpHbFhKWFpNS05xcnJUetIBqwFBVV95cUxNeFI1aU04V0Z5QU5zZTdEMlpWTm8wd3hLQzlHVjhGcjMwTnV1V2VMenNRelZBY3JrQTBLUjlONWltanE2OXViUzBfWU1JU1pMRFluSU4xUWlGUWFPWklXM0R5d2ptTzFzcnBXSG9YWHF1dWlJVGNMQzIzcy0wZHZsZ1lDVjJseWQ3TjVBanpnM0pYYlBoaWRwaGhSaVZmSk92b1RnZkMyaEUyRUk?oc=5",
-      "score": -0.3
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

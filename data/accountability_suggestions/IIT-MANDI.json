@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-11-27T02:01:01.833Z",
+  "updated_at": "2026-12-01T08:48:02.710Z",
   "project_id": "IIT-MANDI",
-  "count": 2,
+  "count": 3,
   "suggestions": [
+    {
+      "category": "litigation",
+      "severity": "medium",
+      "kind": "issue",
+      "duplicate_of": null,
+      "first_seen": "2026-12-01T08:48:02.709Z",
+      "title": "IIT Mandi Showcases 75 Student Prototypes at Innovation Open House - SMEStreet",
+      "summary": "Auto-detected from press: \"IIT Mandi Showcases 75 Student Prototypes at Innovation Open House - SMEStreet\" — review the linked article and edit before promoting.",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObnZRQzBSeWpMX0ZNTmFfOVZwajRjblNzeGJkZktfcWlMVTFRRXVSV3JQVXFHUW9vRnUtSUJUamFsckZzT1k2VUJpamVQZTVKUVdzM0VzdUozM0ZoTGozU3JPdmEtLV9KVzZ5bEprWnJkelNoRktWZ2g5ZHQ0WDJLQ0hVZDAxYkhVZHlwNV9WcGxtSHRZMUo0RU10TzJxRmNQaHpZ?oc=5",
+      "source_name": "SMEStreet",
+      "lang": "en",
+      "date": "2026-12-01T08:12:12.000Z",
+      "matched_term": "sho"
+    },
     {
       "category": "defect",
       "severity": "medium",
@@ -14,7 +28,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX0FVVDNnN1RkNUFVbTZDU3ZSQkVXSWJFQ3RQeV90aVp1UUZqMVFfMkhLenE0RTJRYVVHUEFoV0NCRkdRS3JiSk1Eclh4dV9LRndpLWRvUl9td2dQcEtWVWlrdjcxLUNnMjh5WFR4N3pjTFZyYVdIUUJxY29NMGNCR2FVTGl0WU1DajR2d1dyTmFwRW1Ha2F6M1BtZHB2blh6aEJBWVFEQkxHZ9IBrgFBVV95cUxNYmxzQ0xWVU1jOVU5NS1KVC0tMEZPVzMzblNOcklPamdYNlM3WXMtakxEZGZYeVNDZjB5bWJWWFpIVE9oNzlrM3VUNjJhV0EyQlREcmRWWWp2aTdxMkpiUVlnWHVJUEFWSDZkXzBLalpOU0Y1cVlHUjRNOGRLanpjOVpkYUFGaGYtbDZWcHZyUkk1R2doRWNtR0RWSVlORUMxaWMxd2NJaUstb0djclE?oc=5",
       "source_name": "The Tribune",
       "lang": "en",
-      "date": "2026-11-19T19:35:03.000Z",
+      "date": "2026-11-20T08:00:00.000Z",
       "matched_term": "defect"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T02:01:32.966Z",
+  "updated_at": "2026-12-01T08:48:29.382Z",
   "project_id": "AIIMS-BLP",
   "press": {
     "n": 0,
@@ -10,53 +10,53 @@
     "avg_magnitude": 0
   },
   "youtube": {
-    "n": 31,
-    "positive": 22,
-    "neutral": 8,
+    "n": 26,
+    "positive": 15,
+    "neutral": 10,
     "concern": 1,
-    "avg_score": 0.455,
-    "avg_magnitude": 0.506
+    "avg_score": 0.292,
+    "avg_magnitude": 0.327
   },
   "overall": {
-    "n": 31,
-    "positive": 22,
-    "neutral": 8,
+    "n": 26,
+    "positive": 15,
+    "neutral": 10,
     "concern": 1,
-    "avg_score": 0.455,
-    "avg_magnitude": 0.506
+    "avg_score": 0.292,
+    "avg_magnitude": 0.327
   },
   "top_positive": [
     {
       "source": "youtube",
-      "title": "the song.....omg it's so nostalgic of 2020 era , every tour had this back ground music......btw the campus is soooo pret",
+      "title": "Toooo addicted to this college😍",
       "score": 0.9
     },
     {
       "source": "youtube",
-      "title": "Ya Allah help me getting in this institute its my dream to study in such nice college and full fill my dreams.... I want",
+      "title": "AIIMS Rishikesh & Bilaspur offers amazing scenic beauty.",
       "score": 0.9
     },
     {
       "source": "youtube",
-      "title": "My dream college Very beautiful aiims",
+      "title": "❤❤❤ so beautiful Bilaspur",
       "score": 0.9
     }
   ],
   "top_concern": [
     {
       "source": "youtube",
-      "title": "This hospital is just next to my house like at a walking distance like it takes almost 10 20 minutes to walk to this hos",
+      "title": "Ye aiims ko dekhte hi pyarr ho jata h",
       "score": -0.2
+    },
+    {
+      "source": "youtube",
+      "title": "Iam  joining ❤as nursing officer in AIIMS Bilaspur",
+      "score": -0.1
     },
     {
       "source": "youtube",
       "title": "Bro how is the department of pediatrics is it worth taking in bilaspur",
       "score": -0.1
-    },
-    {
-      "source": "youtube",
-      "title": "Msc nursing me bhi hostel milta h kya ?? Agar milta h toh sharing me milta h ya single milta h",
-      "score": 0
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

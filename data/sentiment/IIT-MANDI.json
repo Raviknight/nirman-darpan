@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T02:01:34.845Z",
+  "updated_at": "2026-12-01T08:48:31.424Z",
   "project_id": "IIT-MANDI",
   "press": {
     "n": 0,
@@ -10,54 +10,22 @@
     "avg_magnitude": 0
   },
   "youtube": {
-    "n": 18,
-    "positive": 15,
-    "neutral": 3,
+    "n": 0,
+    "positive": 0,
+    "neutral": 0,
     "concern": 0,
-    "avg_score": 0.361,
-    "avg_magnitude": 0.522
+    "avg_score": 0,
+    "avg_magnitude": 0
   },
   "overall": {
-    "n": 18,
-    "positive": 15,
-    "neutral": 3,
+    "n": 0,
+    "positive": 0,
+    "neutral": 0,
     "concern": 0,
-    "avg_score": 0.361,
-    "avg_magnitude": 0.522
+    "avg_score": 0,
+    "avg_magnitude": 0
   },
-  "top_positive": [
-    {
-      "source": "youtube",
-      "title": "Best iit campus in my opinion..iit Guwahati and roorkee",
-      "score": 0.9
-    },
-    {
-      "source": "youtube",
-      "title": "India ka sabse beautiful IIT  IITGuwahati hein 🔥🔥🔥❤️‍🔥",
-      "score": 0.7
-    },
-    {
-      "source": "youtube",
-      "title": "jee 2027 aspirant...really wish i could get in here and ill give it all",
-      "score": 0.6
-    }
-  ],
-  "top_concern": [
-    {
-      "source": "youtube",
-      "title": "Hey Bhagwan ❤❤ \nBs next year yha pahucha de ❤❤",
-      "score": -0.1
-    },
-    {
-      "source": "youtube",
-      "title": "Khoobsurat to hai yrr",
-      "score": 0
-    },
-    {
-      "source": "youtube",
-      "title": "Mere 5 bhai (iitb, d, m, jam) se hai. Par mujhe toh IIT Mandi hi pasand hai. \n(From MH)",
-      "score": 0.1
-    }
-  ],
+  "top_positive": [],
+  "top_concern": [],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."
 }

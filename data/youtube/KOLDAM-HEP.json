@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T02:01:12.121Z",
+  "updated_at": "2026-12-01T08:48:11.984Z",
   "project_id": "KOLDAM-HEP",
   "query": "\"Koldam Hydroelectric Power Station\" Himachal",
   "counts": {
@@ -7,24 +7,6 @@
     "comments": 5
   },
   "videos": [
-    {
-      "videoId": "styrMe2G1yA",
-      "title": "NTPC KOLDAM  Hydro power plant #hydro #powerplant #nature #viral",
-      "channel": "AbhisheK ChandeL",
-      "published_at": "2023-07-02T14:53:11Z",
-      "description": "",
-      "comment_count": 0,
-      "comments": []
-    },
-    {
-      "videoId": "2qZlZiPBN7w",
-      "title": "#KolDam Spillway Overflow: The Secret Danger Nobody Is Talking About #DamSafety #HimachalPradesh",
-      "channel": "RLA Network",
-      "published_at": "2026-08-10T15:00:16Z",
-      "description": "Kol Dam spillway overflow events present hidden risks that most local observers and tourists completely overlook during the ...",
-      "comment_count": 0,
-      "comments": []
-    },
     {
       "videoId": "Gzw9zhZfEvc",
       "title": "NTPC Koldam | Where Clean Energy Meets Community Impact",
@@ -55,20 +37,38 @@
           "published_at": "2026-08-05T12:37:00Z"
         },
         {
-          "comment_id": "Ugybx0zl6j_5_ZC_uVV4AaABAg",
-          "author": "@strengthcampus",
-          "text": "NTPC Koldam sach me csr ke through bahut kuch kara rahe... I have been there 🤍🙏🏻🌸🙌🏻",
-          "like_count": 0,
-          "published_at": "2025-07-08T08:32:27Z"
-        },
-        {
           "comment_id": "UgzR8r51HxpTWDZWJ-R4AaABAg",
           "author": "@MahinderSingh-ek8uj",
           "text": "Hme garv hai ham koldam ke nirman ke sme 2 saal company me kam kiya hai",
           "like_count": 0,
           "published_at": "2026-08-08T05:53:25Z"
+        },
+        {
+          "comment_id": "Ugybx0zl6j_5_ZC_uVV4AaABAg",
+          "author": "@strengthcampus",
+          "text": "NTPC Koldam sach me csr ke through bahut kuch kara rahe... I have been there 🤍🙏🏻🌸🙌🏻",
+          "like_count": 0,
+          "published_at": "2025-07-08T08:32:27Z"
         }
       ]
+    },
+    {
+      "videoId": "2qZlZiPBN7w",
+      "title": "#KolDam Spillway Overflow: The Secret Danger Nobody Is Talking About #DamSafety #HimachalPradesh",
+      "channel": "RLA Network",
+      "published_at": "2026-08-10T15:00:16Z",
+      "description": "Kol Dam spillway overflow events present hidden risks that most local observers and tourists completely overlook during the ...",
+      "comment_count": 0,
+      "comments": []
+    },
+    {
+      "videoId": "styrMe2G1yA",
+      "title": "NTPC KOLDAM  Hydro power plant #hydro #powerplant #nature #viral",
+      "channel": "AbhisheK ChandeL",
+      "published_at": "2023-07-02T14:53:11Z",
+      "description": "",
+      "comment_count": 0,
+      "comments": []
     }
   ],
   "methodology": "YouTube Data API v3 search for the project name (India region). Top 3 videos by relevance; top 20 comments per video."

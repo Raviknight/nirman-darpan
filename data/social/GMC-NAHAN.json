@@ -1,14 +1,24 @@
 {
-  "updated_at": "2026-11-27T02:00:54.365Z",
+  "updated_at": "2026-12-01T08:47:56.706Z",
   "project_id": "GMC-NAHAN",
   "counts": {
-    "press": 93,
+    "press": 84,
     "gov": 0,
-    "en": 26,
-    "hi": 67,
-    "total": 93
+    "en": 25,
+    "hi": 59,
+    "total": 84
   },
   "mentions": [
+    {
+      "title": "नाहन मेडिकल कॉलेज की बदहाली पर फिर गरजे डॉ. बिंदल, बड़े जन आंदोलन की चेतावनी - Himachal Now News",
+      "source": "Himachal Now News",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOdGFsOFpmZ2JkTW9nN0tpNmMtMU1CZFhGSkNsQ2RGeU9Jcnh4OFoxZktlU1dBVUNpb0otaGdxWEdiTktxVlFvTkF3ODRaVlJWNTltRzJmWTdHWTRQVkZTMzdidU94Vmw2UER1a2VHUFI3OHpRYTNqWl9xSkdPeG1jU1pFVnZKTXYwU0diZlk1SW5GdHZPTHNIbGNkdVk2cU15QmlfZUVfQjkxTTJpc09BR0RQaW5QSHV1MDhiV1pMZzVxazhKV3hxd0FyUkJjRVpIbTF0dk5hR3RCc0tFd3ltNi01aVJMMy01U2QtS2lzTThMcGRVOU1KdHVybWtOb195LUREckZRRmFrSy1sUXYyT0VmSlJQQVN1aDhCMW8wU0FCbVRGRjV0LV82WHlFZXZyRGZHZWdaNE9UWnlRc1VqLWxjcG5aWnZHVzFVdjNPcDF1QQ?oc=5",
+      "date": "2026-12-01T06:16:43.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan medical college"
+    },
     {
       "title": "Kolkata : डॉक्टरों के विरोध मार्च को पुलिस की अनुमति नहीं, मेडिकल कॉलेज से बउबाज़ार… - SUNLIGHT NEWS",
       "source": "SUNLIGHT NEWS",
@@ -30,13 +40,13 @@
       "match": "Nahan medical college"
     },
     {
-      "title": "Defunct OTs, faulty scans: BJP targets govt over Nahan hospital - The Tribune",
-      "source": "The Tribune",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWnBXZnE2cWVXUXpSMmd6a2IyYkYzcG1leHBZQ2ZjdEh5Y1VIUzNGcHgyeFd6b0tyRkt0Y2hkYkJWam1Ua0FEQmJQNE95QXI0ZHludkF2OGFyaERBdkZGTzVZYWVVM055OEFPNXR2cTBVTm9tdU43dEFMd3l5NHVaZjhEZmdwcDlqbkJZQTJ1MFB5c2tvdFpudXJSQXBwUDRhSjNCaWI0SWTSAawBQVVfeXFMTTFVUWVzYVpHUVlNWGZIeVFSVFltYjhPVFl3dUV6R1hLVnZ4SDlMOThjNkRzcE9tUm5ZSHBxa0JPRlpCOE9pUWtPcmRhMVUxc0cwUS1Rb2ZPZk1KQVVOd0xGZjhJeWgxdVg4LU85a2pRYnJUMlBxUkJMQ2laZGJQc1l3LTdJTlNQM0RlOHZIemxCS3B2b1RReUJRejdYUzBqSDdHTUlHSUdvQnVuNA?oc=5",
-      "date": "2026-11-15T19:37:40.000Z",
+      "title": "संजीवनी क्लीनिक में स्थाई डॉक्टर नहीं, मेडिकल कॉलेज के जूनियर डॉक्टरों के भरोसे इलाज - Patrika News",
+      "source": "Patrika News",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDh4VnQxQS1vU2dFaGh5Tl9yMnd5MHpzWV9LWmI4WGQxQjRQZ01kNDd1c0VqR05XZTJ2QzY3X1VpS3J2RTRvdThCRVVxaUQ3dE83Q195amRGZlNUakNGRzRTN2RORkJUYWctTUVDbjhYSFJXNW5uR2lBUFl1cnRPWS1QTE1PR01VTDFRNDRkSDV6ZWQ2ODZMLU51QdIBoAFBVV95cUxNT3dvNXZaWHd3NWVCVXZRQnc2REZ5ZFRPYXUzRUtJRmtReFd5ZWROTzR4OTM3SjBzSWpMdXVPblh4VTYxN2Z2THIzVFZaZFd4Zm9jRXVteFpNQjdhS0VlRENzRmRDeU4zbTVxT0RMZUJyMGNYcTNJcjY2TlRmMlE1SDlzYjlibEJVSTFIeXp1UXV1c3NtUl9TSFBUNWd6Q0Mz?oc=5",
+      "date": "2026-11-23T06:37:51.000Z",
       "kind": "press",
-      "lang": "en",
+      "lang": "hi",
       "match": "Nahan medical college"
     },
     {
@@ -54,17 +64,7 @@
       "source": "Dainik Tribune",
       "source_id": "google-news-hi",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSDJDWVpKQXZWbXd1ZWdDRjlCMEZnS3JpOFNYWlFza0NkZDZTR2FqY0xnc3RXS2U1eEV5SXhWel9aZ1RZVGtTQ1lacTV1ZWRoRkcxYV9HMm14Wk1QanJnZVpfbWhpMjl0UUthaUdDRlotOElXeDFXRS1lUTVpTGI5dW9MU2V6V2ZaNFUxU25YbG12a2FOT0ZlZFRrR2JLUVBrU1RWQWJpX0N4TW5Gcmcya3NzTkVwWHRaOEozc3pSLVdHbGhwWXVuemw3RHU2TERNaVFHRUtGTUM5d3JuTEhVSUdmNWhWLWw5WU5jdXp5NHhMeWFlQy1SeWh2NXlYdy1DODVKWmh30gGKAkFVX3lxTFBOb3FFSlJ3U251Z0dQbHMtc094MVlMMVMzRUlMbm8xN3Z2ZGFaMzlMaTF0WHNKSE1FRlEyYVZjMldmYUZXVU90SW11allXN2ZQSmpXVmJfUVlnUzUxc3RUWHY1Rjg1YWhoeUVabUNoQTF2a1FVY1F1TFRqd0J4aXQxSm1penhrRVFnU1RFdTUyYmhKeVo5OURFVnk4NlFISW53ZTdBcXJjTnBsMV9INUJSb3AzbHhzX1JBdEJhOXhmTUNxRjBZb215dVRrZENZYnhVek8zZk1seGdDZm96ZlZ2Yy0tZm1Fa2h2bTF5ZkhYamFOUFRheTB5ZnB5Znh0cEJSRF9LRjBjSkVB?oc=5",
-      "date": "2026-11-15T07:20:18.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Nahan medical college"
-    },
-    {
-      "title": "नाहन मेडिकल कॉलेज की बदहाली के विरोध में भाजपा का प्रदर्शन आज : बिंदल - Amar Ujala",
-      "source": "Amar Ujala",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSklvMDZ1NVJJYVVQQTNuc3lwV3I2ckZYMWlLNmIyY1ZjWmlER1k0WjVBQmVSSWxNeTI2S3FUTTNWeFlYRUVUY2lWZ3c3eDRqT1RmUW1rRHZXRFozbVVGT1lCX2V6YWpqbmppbDdiWFZLYUJ3M0ktdEVzLXZmNFNmOVZ5d2l2bXpQaWhITnpoVHI2dzMxc2twV0hJdWJUNU1ZazkxdEU0R2E3ZVBjVjBOMUJRTVZTMkVzZ1g00gHAAUFVX3lxTE5JNlBFT1BjVDRDblQ3cGNKQkFHUElPUHJ2Y2tJM1JtcXVSTFpKX1BNYW9MSWVtUVJfY1VoNGZGdS1zdDVPTDhiUlczalFmUFJsN2tkR3djZWhWX0RkTFhHRVdPMklBWFlORFRWeWlWR3FaMndGTmZ1ZUxXWmZEWnRucVFzU25CeFY4YlVBdTRhdlRUUjJxZURlREZUMDBxZXRZLU5qMkF3UG5mX0hrcFBnc2dMOEs0MzU0MWd4c3k1Vw?oc=5",
-      "date": "2026-11-14T19:22:02.000Z",
+      "date": "2026-11-15T08:00:00.000Z",
       "kind": "press",
       "lang": "hi",
       "match": "Nahan medical college"
@@ -80,30 +80,20 @@
       "match": "Nahan GMC"
     },
     {
-      "title": "खत्तों पर लगे कूड़े के ढेर बने चुनौती - Amar Ujala",
-      "source": "Amar Ujala",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd0thaVhpWjJJYUY5NXJuc0FFRGVrQlRDNDJNRGJnNlhzY3Rqbkl5dkNLNF9SdC1CMURQY3NPa3pMeklERUp4SDk2eEQ5aTBYOHZHMlMzeFlyTGJsVm1jR1ZHVm54RThVdGRvNFFubUtNbjhyNjFxTXR6bDVCaE1iWW81V2VuZHJmU2R3Wmo2NDl4S3FRQXlVMUN2aVZ6VkV1MDJTT09XSnNIOU1DVjZoTWMzRC1mcWdPRTZWLXFFRzQ0R3pEMkhF0gHMAUFVX3lxTE5ISW4yQUwxQU5qQ2tKR00zSE1EdUZhaThOX0FJWkg3akppWm41TFExZXd5V2NzaXBZR3l0NWdfVTQxbUdYUDFLeldaQmFjV0k1bExDOGdGMDJqSTVfTGhuRWVxNTUyd1R2REgwUTJsaHAwaFVjeEZLZXFGNmJhNTlfQnF3M3NYV1BvVHRJV29JLXFaUTNlTUVuRXpzc0tVTGI2akJua1pDOFVuQnBoZ1AzaENFT2xTdVhoVXBPR0NHQnhiT2t4Vjd0ZEpBNw?oc=5",
-      "date": "2026-11-09T14:37:37.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Sirmaur medical college"
-    },
-    {
       "title": "सिरमौर: मेडिकल कॉलेज नाहन में गर्भवती महिलाओं की विशेष जांच, हाई रिस्क मामलों पर रहेगा चिकित्सकों का फोकस - Amar Ujala",
       "source": "Amar Ujala",
       "source_id": "google-news-hi",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZWQ4QjdXSlpWcFYxTmcxNmJXUVZrZjA0OVQycExtVkQyWkhfaFpkNlF1LUV1MFhqbGZ6aFI1dk16V1FfLWZYNFNrUjhncGNVMUtpZE10WmpyaVJhT2RfZE5Nc1dZZ1dGNDFCLV9PeVR3bnJBdGpvYWFQRDJNSjlWSjVOWWRQdG9UUkp2ak16amVHNk9qWXl1OVZxdTFva2QwQWd2Y2d0MGZESHhNakJ1TU1SNHlEVjNPZ0ZjNGR4U0E0YkREazhMZjlCONIB0AFBVV95cUxOa0VOR19fM1ZmOVM0OWNVVFJJVU9Gc1o4dkpfemtFVm1hUV9xcmJlc3UxZVNIZ3BKRDBuU3VmaC13RWxLVERqTTR1TVg4aUJGam55T2dYM0g0VEQzSWV2SWxtWjBDcG90NTdaaWI5SjBpZU9qejd0amc4S1V2eFZueUhUT1dOVnM2b20zY1JwYmZ6TXlUQkk2djZ2YVNWempaX1BscVdKdDc0Z0h1SUstMkJWSy1oa2g1VVZGUkRONHQybVVpaVphd3N4dGJEOHJh?oc=5",
-      "date": "2026-11-09T09:03:13.000Z",
+      "date": "2026-11-09T08:00:00.000Z",
       "kind": "press",
       "lang": "hi",
       "match": "Nahan medical college"
     },
     {
-      "title": "दिवाली पर दिल्ली के अस्पतालों में पहुंचे घायल - Amar Ujala",
+      "title": "खत्तों पर लगे कूड़े के ढेर बने चुनौती - Amar Ujala",
       "source": "Amar Ujala",
       "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeWRWYndCSGJhU1ZEbGs4UXVhQ2pON1FqUzB0VktRVllXZUVlTFVva3hXSURtUnZ1RjIwakthODU0b3ZhSTN4U0thQVNZVFE3a1Qzd19DR21veEQ4dU5USGN1QzNwYWpsTHhybnhTNnBIU2ZHZW9xTjA4UGo5Yk9YX2tCVWxTUk0zTkozTUE1aHRsb2YxTVhXdDd2VGZvLXFtYVJMSjBEMksyd9IBrwFBVV95cUxPTEtiUUk2c2dYTWIxazBidjIxS2ZiUlVETV83blMxQVYyWDdxUkJsMTR3WGRuc2NkTzNpSU9XenpwN25IY1VJWnVEWW43dkFucXNLemZEZGs0QTdKYUN2U2JoQXRENHFwMmJHaTNzc1N0OHdqQjJjTHoyUzE3M3JIS2ZINjJUelVyTXp5TlcxVnpIcldMaUs1VU5MLW9GZzQ0RmxXYlRRUVI2TmxjSDlj?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd0thaVhpWjJJYUY5NXJuc0FFRGVrQlRDNDJNRGJnNlhzY3Rqbkl5dkNLNF9SdC1CMURQY3NPa3pMeklERUp4SDk2eEQ5aTBYOHZHMlMzeFlyTGJsVm1jR1ZHVm54RThVdGRvNFFubUtNbjhyNjFxTXR6bDVCaE1iWW81V2VuZHJmU2R3Wmo2NDl4S3FRQXlVMUN2aVZ6VkV1MDJTT09XSnNIOU1DVjZoTWMzRC1mcWdPRTZWLXFFRzQ0R3pEMkhF0gHMAUFVX3lxTE5ISW4yQUwxQU5qQ2tKR00zSE1EdUZhaThOX0FJWkg3akppWm41TFExZXd5V2NzaXBZR3l0NWdfVTQxbUdYUDFLeldaQmFjV0k1bExDOGdGMDJqSTVfTGhuRWVxNTUyd1R2REgwUTJsaHAwaFVjeEZLZXFGNmJhNTlfQnF3M3NYV1BvVHRJV29JLXFaUTNlTUVuRXpzc0tVTGI2akJua1pDOFVuQnBoZ1AzaENFT2xTdVhoVXBPR0NHQnhiT2t4Vjd0ZEpBNw?oc=5",
       "date": "2026-11-09T08:00:00.000Z",
       "kind": "press",
       "lang": "hi",
@@ -114,7 +104,7 @@
       "source": "Dainik Tribune",
       "source_id": "google-news-hi",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQbnN6VlZLVnVMYVZYbzc3a0daMjIyZ3FxSk1KZXBQU0JGUDVUZFhRRFRtLVRkaUJRVS0wOTFxbDREZ1FFT3g3ZmpjeGthQWlnaXRaZWQ2SFRkcTVwZGc0dUxobEZySVluczg0TVY3TjZCMlloRVBqcHZicVJzWWtWeFEtTTJsenVYQ3FudnBCLWcxUy1GelpZNVQ0NVRoNjFFTk92TWl6MFFDYTRFZmpqb2VyY3ZxTEVOZVpmcUpKRVpWZWZhSy1YdTRqTi05bVBDOVI5c2VuRG1BRjMwTEpBVFdHeVpnb2tOZDJGbEJCbExBbFBJN0dUUUdTOE1KQVVWZTd0OEhn0gGKAkFVX3lxTE9qZnlmdU1ucVRLVGFFUGVTSE5HZWlRV2RaQ3VXckNHZ3VfRENqWEppQzgyd3VCSDVKazUyRXc5ZS14c090QmdtcElHU3pjeU8zZnREa3V4SmllS09kLXpWVnNxSF9mSThiakpfcVpaaFBodzJ5M2NTQV9DQ0wtZkFqdEZqUmJ4cV9NdWluN052UlhxMnU1aUhFekRQYThnQzJybkRZd3NlSUpIRmZMWC1HVWhfWDhBM0d5eWpoREU2dndVeTBsWFRXY0xEQVhjZEpUb0JfdTBZd3lpZlZrdjl4SE9WZjFLaFR5eVVkRkFRV0hCRjVKcjNBRnVscGluMHRkNTdmUmdVbkpR?oc=5",
-      "date": "2026-11-07T08:10:54.000Z",
+      "date": "2026-11-07T08:00:00.000Z",
       "kind": "press",
       "lang": "hi",
       "match": "Nahan medical college"
@@ -124,17 +114,7 @@
       "source": "Amar Ujala",
       "source_id": "google-news-hi",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTmdRaUtJYmp2SDJ5dVpnY2FFTkg5ODJoVFNiNVhzTGhiejQtUnF3SVBIQ1JQRUxvakdGcmcyZl95RF9rUW90UVBSNV82amZ4dzFwbHZBLU1QQkdrcTRsZTRsdFNSVkhsSHdib2NaVVY2VC1PbVI3SXdoUGR0eWl1b0V6blRLTjJId3AzZExlTTdkTE5oNVVMRHpvVU11ZWttZmdQdzVCMTM5UnRsbktIYkZtb3pSV1dDVzVKVHRvM1BqNEkwMWpmWHg3RWtqLUNkY2pDU1dHUDAzdkl0NWpTd1A1ZGRndS1PUi1IcEVzUEhKSXVDWTY1THhYS3RCa3Jw0gGGAkFVX3lxTE1XZFBNODNsUVZpcjNTV2M0VHQtMW5kQUhRU1lkT1k3NTN6YmRyLTdUWTNYeEtVczdJTlpuMVJZUnBobzVRS3h1d1dEZVkxaHI5VUpqUkNrWmlqaVktN0FjdktTdGRXOHR0ODdfQmsxdmhIZmk4VXoyS19UY2hGQlQ0aGh2LUgyMEN6UEJZRnAwYTNLVzJIZ3dza2ExcDhWbzdUbzV2eHdORVRpNWtwSjNiR1BvY0d5Njg4YU9aeG0wRlZwV2F0M3NBOG9TQlotbWJzN29OQVVweTk0ZmZzSFR5Y1lKR1VFWXl5cjhDYXdRUUFhNVdsbjFnd2xqU3FxaXlYbnVHdmc?oc=5",
-      "date": "2026-11-06T14:31:48.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Nahan medical college"
-    },
-    {
-      "title": "नाहन में दो बाइकों की आमने-सामने टक्कर; लिफ्ट लेकर जा रहे 65 वर्षीय बुजुर्ग की मौत - himachaldastak.com",
-      "source": "himachaldastak.com",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeDgyaHdSc3E2anh3UEhnaXVDY1Y5NUNyaUVITTRwWWJjcy1Ga2FONzlwcW5XdkhKVkxtNGxIUFFsUkVXelFKbktZd19VSzJfRW5HTk9DcnF3eFp2eG82TGhpME5abFl0TW8yb2lTYmZKdDRTNjJBcG5KSFl2U1RwTEZldG1IY2pQel9YbQ?oc=5",
-      "date": "2026-10-21T07:00:00.000Z",
+      "date": "2026-11-06T08:00:00.000Z",
       "kind": "press",
       "lang": "hi",
       "match": "Nahan medical college"
@@ -160,10 +140,20 @@
       "match": "Nahan medical college"
     },
     {
-      "title": "फरीदाबाद में युवक ने लाठी-डंडों से पीटकर किसान की हत्या - Amar Ujala",
+      "title": "पाइपलाइन टूटने से इलाके में हुई पानी की किल्लत - Amar Ujala",
       "source": "Amar Ujala",
       "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ21WLWpEVDZENlhNMGI2R2RNOHdNQmJqcTBhRmw5ekJlSHNPclJCcS1wY3FHaTBTa29sdUdKUVRWaXJPd290QUNJWGwzdE5kWEFRN0RmX01jUlM4VTdRZV9GTV94MHNMZzNVWDJDdHVpTy1Hb1RselRubWtEWWdHRWhMSFVpVk1yMnhsTG8xdEkxellyRTU0MUs3dlA5OGRzWXNUd0JtdGt4SmhSREtLcTdsNGxCUUZFczRreGJB0gHDAUFVX3lxTE5nOVRoQ0tBOHE3NHNnNks3aEprTUlQVHk1cVM1V3V5V0dnRVhJd3dFdUZNUDFqSTNhT01vYUFfS2dMUjVZMjNnYUc3bXp0WXU1blBYYWRIdzg4VDFNLUdaRVN4ZWhkR1pBNFpMTG5XZ0J6eElHTXlzUl9GSk1pd19MVk9rc1RwdE5GTFE0OVZiSVJBU2dTU2l0QjV3aXYzdXVwbzNZOS1wQnJCaHg4Q0RvNWhnUUQ5aWxDZTBpdHQ4ZnR3Zw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOTQ2aXVwRWZZQ0dLdVpTZkljNHdIZGZaOERWT3NScnliNWVhV3FpNW92T1RwcTJOYmdxLW81SExvZnMyRkpvSjlVckJXS0dYWW5yZ0lCQWJDLXplR2VxdmxXdXhMS1paaW9DQXlEaTVqdEllajQ3T1VaTEZEQVB5T0dSQ2FyaXhfalhEcjFWWnNhdFgxNFJSWmF0U1Z4cG84bmNhVUxaMTRQeC1PVVZMM1ZIYzPSAboBQVVfeXFMTnRwUGVsWFRWdldSbEcxb280SDluNlVUMXBFMldpMnZSeEtDWDVUSHlIVm0zSUZvQTdDT25wSjNjQk01TldWcWpGOHZnM3ZnSWliZkxRU3VZakdXOU5iV0FhckRFWlpxZXV3MzB1OFJ3bzdEdTk4bTNzSW9vZkxhX2pMdFo3Rk9DSkFaOFhNT0dDQl9BYWNONm5QNUo2RGRTVFoxRzNwNlJ0SHFMT2ZvdkdGaHh0aTRzblB3?oc=5",
+      "date": "2026-09-12T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Sirmaur medical college"
+    },
+    {
+      "title": "ब्रिक्स सम्मेलन में शामिल होने वाले प्रतिनिधियों के लिए सरोजिनी नगर बाजार में 50 फीसदी की छूट - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTzhscGNxRm02VUZXbmJDeE5xZ1JSaWY4NmpPWTdhYmRFTWFKb0hWNUdxX0o3ZWVVUERfY0xTcE52LTBlNlFoVjVYSjlCSDBLX2NhWk5uV3JIdkpSak5JSE9BWFd4VmNWLXJrcG9VLVh6M0Uta2hSZkxDNDBGd2pTeG9EZnRZYU5CUi05UWpDNjVFaFJJbWxTa3llUzcyOExpZ3RDZ3NCZjFYblZ3LU1QZDRfcGVYX0ZGZnZ6OXNXdUZHdURvdER5ZDgyQVhLVld3TnduNm12VdIB3AFBVV95cUxPcFhCTkt4dFhzQmkxMWlGalhkVDRGbWR3eXAxRzVOLVdiRTNPY0dLcWJFS2NRWlJKd2ViTXM1WVZXa1BwYTA0OGpsRXMydzNjcHFzVWQ4RHJVbjBhZ3ZwTjVjYVVpaEp0OVU0RUE4cTg5TFVoZkxjS1V3V2xUYW1KT1BjUy1XUVZBd1Exc3ExUUpHb3ZiM0RrT2UyNnNCb3RTVW9zSGtIZ2tpSWlHV1ZCZ0xNSVNXeUd0Vkk1d21fcFJ3cndOWHBhbXNKRFFrU1dFbC1YbGFQUUV3VFhn?oc=5",
       "date": "2026-09-12T07:00:00.000Z",
       "kind": "press",
       "lang": "hi",
@@ -208,6 +198,16 @@
       "kind": "press",
       "lang": "hi",
       "match": "Sirmaur medical college"
+    },
+    {
+      "title": "4 Killed, 9 Injured As Bolero Camper Falls Into Gorge In Himachal Pradesh - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWFV6VDgzUWJZakFmYUhIWlFEbk9NUERmejZSYUpXUGpoODJXVkFBazFaVHpCSmVQUjBRdC01aEpmLW5BdDhJZkRKZERaUnNMVUJ0a2xmUU96Q1BqOHlCVklhNzhjLTVTd0xFSzR4Q2pTUWVISVpRQVV3MUlxYU83M2hjZGZKRXFxdHlRZnRqSTVEVUVFaFdjVXlFb2R5cC03SmFoUGFQZ1VXU0hha1BzMGtaX3ZhR2NfZEJLWXlqQk91ZF9xUWfSAcsBQVVfeXFMTnhrMEEwSTJ1NFV5RDhheXdOOEhUNjhaOW9OUldad2RWY2hobzVnZXQtNGtJWXVBUm5vQnVqMGo5VTRmeGEwaE9uVlc4a3pPdEVRQllWUTJORl8yVDZVeFNuUU5rb0RwX29MeDBzSGswUDBpNFFPenNWazZPUGdKZmxUNWtBUXNwMVdzWllFekZDeW1QVmV5SExfNzQ3MGoyR1IyVkYtRzdFZXBVZE9URUItajBucDR5bU1vN2RqQWdJTkx6Y3cwY1BxX0k?oc=5",
+      "date": "2026-08-12T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Nahan medical college"
     }
   ],
   "methodology": "Google News (India) en-IN + hi-IN + a small static publisher backup. Phrase match, geo-blocklist (off-region stories dropped unless Himachal named), per-project exclude terms, URL + cross-portal title dedup. No automated sentiment — open a headline to read the source."

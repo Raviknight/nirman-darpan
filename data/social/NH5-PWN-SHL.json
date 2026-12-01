@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-11-27T01:59:51.597Z",
+  "updated_at": "2026-12-01T08:47:00.989Z",
   "project_id": "NH5-PWN-SHL",
   "counts": {
-    "press": 20,
+    "press": 19,
     "gov": 0,
-    "en": 11,
-    "hi": 9,
-    "total": 20
+    "en": 9,
+    "hi": 10,
+    "total": 19
   },
   "mentions": [
-    {
-      "title": "NHAI to Survey 500 Houses Before Resuming Shimla Twin Tunnel Work - The News Himachal",
-      "source": "The News Himachal",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLU1yWW12RmlmY3NNMFNxbzhibV9iZUhZV09pM0FQeVJEU21SQU9wRk5BSkFwbFBrcGZING9Ra25rS1FiOS1HaWEwV19qdi1jYzFpTXJzaGxVbm9ZajRMTEI0c19BYUt1Ni1RSi1jMVVMM1dYbC1EZmI0ZUg2QXh3UW1WNkhHTXQ5dk5ueURHMzFfenBkbHRXOE1hZU4zN1Y4TExlcw?oc=5",
-      "date": "2026-10-10T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Kaithlighat Dhalli"
-    },
     {
       "title": "बालाघाट चावल कांड : दिल्ली-भोपाल की दौड़ बेअसर, अब भाई की गिरफ्तारी से सियासी साख पर संकट - Nai Dunia",
       "source": "Nai Dunia",
       "source_id": "google-news-hi",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcm1VczJYUjdHVnFNSmstYmRxVnlUa1E5d3JFVWI1Tm9yeVAwOVVjamxsT3Y3OWM3Vzc1bVJfOVZQLVk2WXBuWlB3YUk3MmNDQWxEbnpGc1ZEYlYyMElNSUdEQ3VZZkxRRm4tQXh6QmtzMEpCVy1TeUxGWEtfMl8wUHAybDFEYmZpcnlFTlVWOVh5MUdVS2Jmd2tIaktfam1maWQyYWptcEF2U19rQVhiQVhLMjE4YnRB?oc=5",
       "date": "2026-09-22T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Kaithlighat Dhalli"
+    },
+    {
+      "title": "Chandigarh News: यात्रीगण ध्यान दें... चंडीगढ़ रेलवे स्टेशन पर आज से 36 दिन ट्रेनों का संचालन रहेगा प्रभावित - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNNzFwYkFFcEdRd0ttUkw2bnhIY1k0VlZlZ1JGLWcwcFFtcE1FSTV0QVBqOXJMRUxRZjZIY0xjcjZPQ2djQVc3dVZqbnZoZW9FTFM2MFJ3c2kwX29nQWNxRzJUb20zVG5SWXBja2JJQTh6clRtWm9sVnNIWGxNVGp5OE1ucVVpQ1BxUy11RzhrUVZ6M3RZZHlfTGVGUF9Ockt5c05JV2FuR2x5R3IzdlNoeGg4U3hzLTZFNE5PdHR0VkhBSURDUXU2NnBRUFpjMFc0eG9fUHZmSTNHb2p4RFhjRnZrQWxoUGpqNHlISnRwM2VwOXBuLVdRUDRTX3RvR1hkeEp2ZGtYbDUwNy1lZHpaT2xBaUlZYVdxaG9semVjWElKQdIBpwJBVV95cUxOWDdDQWZkMVYyelhiTHprdnkwc2d4aEU1VWViU3Z2Y1hySVZvQVZwcF9YTzc0amhCUDBCVmpwNXRUTmRISmtKVm9kWXM0Z2NuS196ajRkTFloV3ljZjFoX28tUDlueTEwZW5pUGp3M3BucVhOd2ZpM0xDd0JwaVZVWXJjbTBoQjVBQlVPYVVja0FZODFJdGhkSllVU3hNQkFYcDFfQ0g1dnlnRzhqczdYRl9OVi1RT2lCRW5wNTBJWXpnTVBIUXFsQU5JNDRNRUJUdFluQXZteXM0dXcwWUhzaEJtaDZEZ0NkWDliRk9qcU52cFdLbnFYWk4zQ2Y3WjJTRS1vX0ZUa3B1SzVqeDcxa28zeGlHVzZVY2hEOHBTYTFSb0xEMUxj?oc=5",
+      "date": "2026-09-10T07:00:00.000Z",
       "kind": "press",
       "lang": "hi",
       "match": "Kaithlighat Dhalli"
@@ -100,6 +100,16 @@
       "match": "Kaithlighat Dhalli"
     },
     {
+      "title": "Highway havoc: Shimla villagers fear collapse as four-lane project advances - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQalJ1NVhKYzE0aGJRTVBIc2FqdUREdFJFVlBEakNRUjRaWVRnS2lINGpuRFpnNEt2aExESHRqdUNycWQ3ZF9ZSThkcV92S2lrYmhfaXpSV3hBX3kyMG1mLXFVTjNBQml4R0c0LWtKZXJ3OEhJV0JodnMzV2RnN1FnM0dnWW5BSXdET0FVU3N2eXY1QXY0NWptZFZJNUpuc1NDUmpwOU9Bd9IBqwFBVV95cUxOVDd0T3lZMi00eEV6T1h0YTF2bk1adm5ubUZfWDVVTGVvQ2MtekVxTnh2TmFmX0RCVFdoU3JzZzVwWnE3em1xNm9yTkIwS0RJcFJnVVJaSHc5bTY5V3EzT3d2Q1poRHRNemQ5aVRXQWJlZjhMSG4waVJfd0s0SHRBQjNNakpiMm85bzd5dUNmRDBEQ2NDVlNDSXlBS2J4aFVyUERXMXdDZXNUXzA?oc=5",
+      "date": "2025-07-31T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Kaithlighat Dhalli"
+    },
+    {
       "title": "Kaithlighat-Dhalli Four Lane: 4800 करोड़ रुपये खर्चा, 15KM और 1 घंटे की बचत, कटने से बचेंगे 22500 पेड़ - News18 Hindi",
       "source": "News18 Hindi",
       "source_id": "google-news-hi",
@@ -130,14 +140,14 @@
       "match": "Kaithlighat Dhalli"
     },
     {
-      "title": "Uttarkashi tunnel collapse prompts NHAI check, orders at Himachal sites - The Federal",
-      "source": "The Federal",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcW94YnVfR0pHeUVkZUd2WUV3U3VBRUlIc2l2allCMWtRUlNVdnJiLWNJdXVrbVl6UTl2WUllcTd0ZFdheC1ac0RHU2FpV1ZTWlZSNlN5aTRKSE9QSTViZnl0VGJEUVJMN2xpb1hwQnkwWE9Kd3Z5bmg3QktHOXVPZTFzTzZHR3pEOHhZLS1SaHo5ZmJFaVd0c25XMFh1blBSa0xsbFVyc19nWkRCUDMwaTdRdWstUzB3dmJ2UW0xb201cHF5MVJ1T000aEpHYVlmM3pfNzJB?oc=5",
-      "date": "2023-11-22T08:00:00.000Z",
+      "title": "Himachal Weather: हिमाचल में मौसम की बेरुखी, कांगड़ा और मंडी पर ही मॉनसून की मेहरबानी - News18 Hindi",
+      "source": "News18 Hindi",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOV2J2TVk3TURqR3ZDSEd1S3hZQVlaazB4ZUEyallTazFqbGZDOUcySzVTUG5rbjFjbWVIQjlndDcyRU4yNDQtX28yNDRENWt4VmZqb0o4NmxWaFJvcnNOOUpwcGJNczNCTVZPaTJ1Tm04eXBac2FzdnJVRG1IRHZqMnJ5WXpCejRCRWpuMWRjY0o0aTBLd0JKNktLZHpna04wcmZSSW5zT05vUHNKNFZkSzBJZVVyREJTZHlvMm9JRW9leEZPM052Tmd4aGhEZVA5aGdVQWlTQm9iZ0JrM3NNMVNpeUpSU2JXZ2ZNbFZaUXhVM0pkVU5LUTQ5dkY5MFdaaVItZktleFJVZ3FXbE1WQtIBlgJBVV95cUxPMnowMzV1SGR2cmlBSDEyVUQ4Ujlhdjd3R2NfeDB0M2k3Q2F4eVVXUUMzTFVGYm5pNS02Qlgxd01IWjZrZnhTVU16S0c1bno4V0IxTGNDN001eUVCOFdiNndCZGNmWW9LVnN3SWQ4a0ExZ01Cb1VQM3JDMUViNTBMd3lORzlvZExZd0EwS1M4ZUY5NTZpS3FaZUZUWU9Zc04wU3RZVC05QkRxdm9GLVJhX1pmc1ZJakY2bTl3VWtVMGg1Y21UREk2TEx6aUpaemNlMFpJazFRWkxQT0dTQnB2M0hzc3hHWGZqZDRaT0I2WmRicnQyNC1JT3JjbjZXNGo1R2hSNVBzTW85dGNFSFJydC1qQW80Zw?oc=5",
+      "date": "2024-07-24T07:00:00.000Z",
       "kind": "press",
-      "lang": "en",
-      "match": "NH-5 four laning"
+      "lang": "hi",
+      "match": "Kaithlighat Dhalli"
     },
     {
       "title": "Construction of Fourlane National Highway between Kaithlighat-Dhalli Begins After Years of Delay - The News Himachal",
@@ -180,31 +190,11 @@
       "match": "Kaithlighat Dhalli"
     },
     {
-      "title": "मेरठ से सफर करने वालों के लिए राहत की खबर, 15 और 18 अगस्त से दिल्ली के लिए दो ट्रेनों को हरी झंडी - Jagran",
-      "source": "Jagran",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSlBDMHZ0ZzcwQUU5anVRcGMzUmxHUDhyUU0za3lnYll6MWhDcU1fWUhyUzRyMHZlQVJjazA0TWhaaDRMYTNVeDZ5S2tITk8xZlpoSTM3SllSRXlCcDU3YktYaFdlZjRGaUx6eWl0R1NxYTY4bkd3emJvV2pUQWhXSDc2ZGMtZEFQNjhQemk1VFU0ZUc4T2tkdXZYZEFLeDdacVAwRUhMSkNPaVlaRld0dmVsM0l6MjBmUl9YdV94ZTJ3WS1fNGc1OWlCaDMydGxuUDZHVkR5SUFrZko3V3lDNG1R?oc=5",
-      "date": "2022-08-02T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Kaithlighat Dhalli"
-    },
-    {
       "title": "Tender awarded for four-laning of Kaithlighat-Dhalli section - The Tribune",
       "source": "The Tribune",
       "source_id": "google-news-en",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3Nfb2lHYXUtbk9Dcko1aVBiZUZ3S2lUT19NN1pzUTBSRUw0RzB3aGdXTktoSUFkTFllOThlYlRVNnRNQmp1LUpRRVRDazVyYTJQNUVmWW9CMkNqX0JHcWQwc0c5TUFmNTFpaGdsWFhqYi1aT18zd2REdXNuY2FyVWxyZWRRYUR2X1FoRUpwa1FLVkZfTjQtbXhGOV9fS1ZCa0F3d09aYnJfU3dHX21tVtIBtAFBVV95cUxOazB2NlhrTWZndS1ORzlRUXktLUhBOHRpbDZpQ0VpLWkyTjY5OGJyRVNQOVJLWjhlejNjaGU3Tk1CeUR1OW0xSl81cWhVRTZDQUVnRUQzTWRyckNaM19nSXc2VG5HckhfMmdXblJNUW1IaWdndXJPZUpKZzRyclNZVGFKZjNUakJYWm9qY2xyR3l2emQzM3ZnUnk1X1VVSUJaM1hRQ1hFUmo2M21iRVh4YXl0UVQ?oc=5",
       "date": "2022-07-14T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Kaithlighat Dhalli"
-    },
-    {
-      "title": "NHAI terminates Chetak Enterprise’s Kaithlighat-Dhalli road contract - Construction World",
-      "source": "Construction World",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSWdOS2RUQ3AtSHI0SHpNWHFVa1QyTEQtVmp1R0MtZFE4eWZjR0F0WmNhdVUzX0h2b011NURMNU8tVDAwdE9MV25TZHRMWGFUR0ZlTnl3QkV0OWxBYXJ3SVNpSHVoRWpoRkpVcUNIR0ZNT2xtbnFLZFhaVEtCZjd6eml5Y2t3RjFKQXpxSHRKMXdNaGttY1JJRlNvLVVKMk12UnNsSS1GdDFTS3AzS21oa1lCZVRpVDRuT2ZBcjVDOXFsVDhmUmxxMTFrLXoxMkRWOWkxM1VIMDZHQkpFUXVpQ290eFJQT1VqYW9KSFlYVDI3NFpGZmdWbjlNYzBtYWs?oc=5",
-      "date": "2022-03-08T08:00:00.000Z",
       "kind": "press",
       "lang": "en",
       "match": "Kaithlighat Dhalli"

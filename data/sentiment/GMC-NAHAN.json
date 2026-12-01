@@ -1,44 +1,44 @@
 {
-  "updated_at": "2026-11-27T02:01:43.753Z",
+  "updated_at": "2026-12-01T08:48:38.854Z",
   "project_id": "GMC-NAHAN",
   "press": {
-    "n": 2,
+    "n": 3,
     "positive": 0,
-    "neutral": 2,
+    "neutral": 3,
     "concern": 0,
-    "avg_score": 0.1,
-    "avg_magnitude": 0.2
+    "avg_score": 0.033,
+    "avg_magnitude": 0.167
   },
   "youtube": {
-    "n": 20,
-    "positive": 10,
-    "neutral": 7,
-    "concern": 3,
-    "avg_score": 0.33,
-    "avg_magnitude": 0.495
+    "n": 39,
+    "positive": 23,
+    "neutral": 11,
+    "concern": 5,
+    "avg_score": 0.326,
+    "avg_magnitude": 0.469
   },
   "overall": {
-    "n": 22,
-    "positive": 10,
-    "neutral": 9,
-    "concern": 3,
-    "avg_score": 0.309,
-    "avg_magnitude": 0.468
+    "n": 42,
+    "positive": 23,
+    "neutral": 14,
+    "concern": 5,
+    "avg_score": 0.305,
+    "avg_magnitude": 0.448
   },
   "top_positive": [
     {
       "source": "youtube",
-      "title": "Nice hostel lucky broo",
+      "title": "Nice video frnd",
       "score": 0.9
     },
     {
       "source": "youtube",
-      "title": "Good 👍🏻 Keep it up...",
+      "title": "Nicee👌 vlog nd keep it up🤩 awsm content 😊",
       "score": 0.9
     },
     {
       "source": "youtube",
-      "title": "nice talent keep it up bro",
+      "title": "U both are so beautiful 🥺❤️💋",
       "score": 0.9
     }
   ],
@@ -55,8 +55,8 @@
     },
     {
       "source": "youtube",
-      "title": "Sir hostel and mess fees??and is there any pg quota ?",
-      "score": -0.2
+      "title": "Di can you please tell ki hostel me washrooms room ke saath attached hain ya nhi",
+      "score": -0.4
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."
