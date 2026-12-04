@@ -1,14 +1,24 @@
 {
-  "updated_at": "2026-12-01T08:47:56.706Z",
+  "updated_at": "2026-12-04T09:51:42.820Z",
   "project_id": "GMC-NAHAN",
   "counts": {
-    "press": 84,
+    "press": 83,
     "gov": 0,
-    "en": 25,
-    "hi": 59,
-    "total": 84
+    "en": 26,
+    "hi": 57,
+    "total": 83
   },
   "mentions": [
+    {
+      "title": "नाहन मेडिकल कॉलेज के हाथ से निकलीं 32 पीजी सीटें, बिंदल का सुक्खू सरकार पर बड़ा हमला - Himachal Now News",
+      "source": "Himachal Now News",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQQndjLU56VXZkb3lKU3c2Q3dKMFJDYzJ2MDQ0MGdWVE5nUVc0OWxjNUlfQnlMRG80ZW9yb1A3VFdkQ2R4dVFlMWJGMzBtdlRtV29jVWxXbGVNcUw3NjBpMkZmdloxTXI4bTh1WnF1WGQ3VWhhTllBX2tNWnRYVGdsQWVWcXRGS0tubC14ZERBM3ZLZGNtbXhYWXVOa0JXaDRIQWw4azFEWlhFajhwTEh0WW9kNWd6VndCWlhxZVQyZEx0OTkxNzZCVm01N0o0VmVDVTAwXzZINjREWnZQSFFCaThzYmprbU5iQjNMeVBrSnNwdWNOU3ZpWFJFYlp3UXVKM2hDNFkyQllJY3ZNcERZS3NROXVVMkVTNXY5MWJhQW45b284Tl85T0NQY19aV2NfZ3BJam9RVnJ4dmJWN0xXcHM3djBHUlV5UmU5amwwdTg?oc=5",
+      "date": "2026-12-04T09:43:11.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan medical college"
+    },
     {
       "title": "नाहन मेडिकल कॉलेज की बदहाली पर फिर गरजे डॉ. बिंदल, बड़े जन आंदोलन की चेतावनी - Himachal Now News",
       "source": "Himachal Now News",
@@ -34,17 +44,7 @@
       "source": "MBM NEWS",
       "source_id": "google-news-hi",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOW9yNHdGMzBjRGU2RXZVbEVSd2FIWF9iSTBFRThfSWoyU2tuNTdBWjljNFMxRGhfOEFDYnAwUkxWN3RVTGNJMkJYZHBEM2pldU5Lbzh6ZkhPdExubGZSV3JRNUJaejBPYUhYeDdZcWExZUxmRUcyanhmMVJqSmtCWDNzMXNGUk9IV1Nub3VBem9XdUM0WmlZYVlZNXFSOGVrVlpxWlRyWF9neElET2h0OEw4RkRCcThBczFwR2t3ZWpCZ0o3Mkg5Nk5pNVN2VW42MEdrMTdLVW9US1ZIT1U1RzVJY09YSkJRZGc?oc=5",
-      "date": "2026-11-24T12:06:31.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Nahan medical college"
-    },
-    {
-      "title": "संजीवनी क्लीनिक में स्थाई डॉक्टर नहीं, मेडिकल कॉलेज के जूनियर डॉक्टरों के भरोसे इलाज - Patrika News",
-      "source": "Patrika News",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDh4VnQxQS1vU2dFaGh5Tl9yMnd5MHpzWV9LWmI4WGQxQjRQZ01kNDd1c0VqR05XZTJ2QzY3X1VpS3J2RTRvdThCRVVxaUQ3dE83Q195amRGZlNUakNGRzRTN2RORkJUYWctTUVDbjhYSFJXNW5uR2lBUFl1cnRPWS1QTE1PR01VTDFRNDRkSDV6ZWQ2ODZMLU51QdIBoAFBVV95cUxNT3dvNXZaWHd3NWVCVXZRQnc2REZ5ZFRPYXUzRUtJRmtReFd5ZWROTzR4OTM3SjBzSWpMdXVPblh4VTYxN2Z2THIzVFZaZFd4Zm9jRXVteFpNQjdhS0VlRENzRmRDeU4zbTVxT0RMZUJyMGNYcTNJcjY2TlRmMlE1SDlzYjlibEJVSTFIeXp1UXV1c3NtUl9TSFBUNWd6Q0Mz?oc=5",
-      "date": "2026-11-23T06:37:51.000Z",
+      "date": "2026-11-24T08:00:00.000Z",
       "kind": "press",
       "lang": "hi",
       "match": "Nahan medical college"
@@ -120,6 +120,26 @@
       "match": "Nahan medical college"
     },
     {
+      "title": "अटल बिहारी वाजपेयी इंस्टीट्यूट ऑफ़ मेडिकल साइंस नई दिल्ली से एमडी करेगी नाहन की शगुन - Divya Himachal",
+      "source": "Divya Himachal",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVl9XRklQVWw5VnFWWGp2aEhyeThCOUo3VkVrcUE5bzA4YVl2WWVjY1Vvcml0MXdWbC11ZXVaM3JkWXJLNkhMZGNPcFFUdjhWclZFQzdLMG9Ec19hOWFEWC1pLUM3dktqWWNYWUxZNDZHTmlYU0ZzTUVoamkwWVpXU0Y3TmdUbGYzbkdCLU9GbzNlNVA2MHB0ZkNYWGoxejR3VDRUSnM3bGp3dk9Xa09YZDdYc1d3RTBPWlkxRjlWMnhjd0xFRGl1cE4tSlhpeEN3bkZzR1NZNkQ3d9IB3wFBVV95cUxPWVc4UUozWDVHNlhTMEFmMElwQnlRaVVxZ0xxM25qcVF6eGFObmxnWndsTnJlQ09lMzQ0NG5ta09vOWZkQ0RHWmJuakJnNG9uUDJZNjB3djhmb21OVExVSHZrNk1FZFdBTTlFNXhzOWpJOUtLaHM1YWxWWFV4akxxWFJTandVS2lveVBNYTFWQ1BhV2k3MmJVeDZOcldlWVl1dWFVR0lQdTB3ZFFjRDhTbFl3eVVFVGlWSmY4NkpRTFdlcFNkQlVHaFZ3ZTkzRzFwUW56a0hZSHNKcS1Yd1pJ?oc=5",
+      "date": "2026-10-30T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan medical college"
+    },
+    {
+      "title": "नाहन में दो बाइकों की आमने-सामने टक्कर; लिफ्ट लेकर जा रहे 65 वर्षीय बुजुर्ग की मौत - himachaldastak.com",
+      "source": "himachaldastak.com",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeDgyaHdSc3E2anh3UEhnaXVDY1Y5NUNyaUVITTRwWWJjcy1Ga2FONzlwcW5XdkhKVkxtNGxIUFFsUkVXelFKbktZd19VSzJfRW5HTk9DcnF3eFp2eG82TGhpME5abFl0TW8yb2lTYmZKdDRTNjJBcG5KSFl2U1RwTEZldG1IY2pQel9YbQ?oc=5",
+      "date": "2026-10-21T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan medical college"
+    },
+    {
       "title": "'सरकार एक इकाई है, विभागों का अलग रुख मंजूर नहीं'; मेडिकल कॉलेजों में आरक्षण सीमा से अधिक प्रवेश पर हाई कोर्ट नाराज - up high court slams govt over excess medical college reservation - Jagran",
       "source": "Jagran",
       "source_id": "google-news-hi",
@@ -144,26 +164,6 @@
       "source": "Amar Ujala",
       "source_id": "google-news-hi",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOTQ2aXVwRWZZQ0dLdVpTZkljNHdIZGZaOERWT3NScnliNWVhV3FpNW92T1RwcTJOYmdxLW81SExvZnMyRkpvSjlVckJXS0dYWW5yZ0lCQWJDLXplR2VxdmxXdXhMS1paaW9DQXlEaTVqdEllajQ3T1VaTEZEQVB5T0dSQ2FyaXhfalhEcjFWWnNhdFgxNFJSWmF0U1Z4cG84bmNhVUxaMTRQeC1PVVZMM1ZIYzPSAboBQVVfeXFMTnRwUGVsWFRWdldSbEcxb280SDluNlVUMXBFMldpMnZSeEtDWDVUSHlIVm0zSUZvQTdDT25wSjNjQk01TldWcWpGOHZnM3ZnSWliZkxRU3VZakdXOU5iV0FhckRFWlpxZXV3MzB1OFJ3bzdEdTk4bTNzSW9vZkxhX2pMdFo3Rk9DSkFaOFhNT0dDQl9BYWNONm5QNUo2RGRTVFoxRzNwNlJ0SHFMT2ZvdkdGaHh0aTRzblB3?oc=5",
-      "date": "2026-09-12T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Sirmaur medical college"
-    },
-    {
-      "title": "ब्रिक्स सम्मेलन में शामिल होने वाले प्रतिनिधियों के लिए सरोजिनी नगर बाजार में 50 फीसदी की छूट - Amar Ujala",
-      "source": "Amar Ujala",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTzhscGNxRm02VUZXbmJDeE5xZ1JSaWY4NmpPWTdhYmRFTWFKb0hWNUdxX0o3ZWVVUERfY0xTcE52LTBlNlFoVjVYSjlCSDBLX2NhWk5uV3JIdkpSak5JSE9BWFd4VmNWLXJrcG9VLVh6M0Uta2hSZkxDNDBGd2pTeG9EZnRZYU5CUi05UWpDNjVFaFJJbWxTa3llUzcyOExpZ3RDZ3NCZjFYblZ3LU1QZDRfcGVYX0ZGZnZ6OXNXdUZHdURvdER5ZDgyQVhLVld3TnduNm12VdIB3AFBVV95cUxPcFhCTkt4dFhzQmkxMWlGalhkVDRGbWR3eXAxRzVOLVdiRTNPY0dLcWJFS2NRWlJKd2ViTXM1WVZXa1BwYTA0OGpsRXMydzNjcHFzVWQ4RHJVbjBhZ3ZwTjVjYVVpaEp0OVU0RUE4cTg5TFVoZkxjS1V3V2xUYW1KT1BjUy1XUVZBd1Exc3ExUUpHb3ZiM0RrT2UyNnNCb3RTVW9zSGtIZ2tpSWlHV1ZCZ0xNSVNXeUd0Vkk1d21fcFJ3cndOWHBhbXNKRFFrU1dFbC1YbGFQUUV3VFhn?oc=5",
-      "date": "2026-09-12T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Sirmaur medical college"
-    },
-    {
-      "title": "पंजाब में बिजली संकट पर राणा गुरजीत का बड़ा हमला: ‘15 साल में ऐसे हालात नहीं देखे’, 8-10 घंटे के कट से उद्योग, किसान और जनता बेहाल - Amar Ujala",
-      "source": "Amar Ujala",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQTGtLNjFFSEV5QzZ1QUJEZmFkaTlNOURiNlBWb3FLVUJZUWlabTc0OGVsQng1UDBMTlgtN201VnhYY25HTWNoYWxFRGhja0NtMUR6Y0NvRGdvdWw4SENKaGJETXFLVVFlcWJ6QjhWT3NaRmc0dy1TaDVwRnpLYmNaZjVqWG9uVmN4WVVzNHg3S05IOTFDMmlYbnJtSEs0bGFIdmZ4ekpUT01xRUFHcFhieklQMWZhVzlTQkFRZUkzUTlmQ3RIcjZ6Ykg2SDJIbkI2OG56eDBRVG1sNmZJc2xmTXJaLXRGWjhwZTM1azZnQkpJNmZfN1pRVDVwa2x4Rmswb2QxclpfRzV4Vmp0YmpURkFYb05LWWFFd3Frb09yTWJBQlVTbmhQXy1VNElRbFdpaXNxenVyYVdUZFRTM05KdFd5RU5KNDR1RGUtZVdBcFdPcGFzYVdwSE5pdXZiNjNCVGctYklQdk5wMXV6eGlZ0gH0AkFVX3lxTE10UU9UX1Yzd2N4LWhYNjdWbHhiZldnX1pIRDA1OTRxQWp0Rm9hbXkwUHNUenk2LVh4eVFPS1ZTeU5zRTBqeDh3eW1KekpOWnAtTUV0RUo1Umk5X3VSVGMyRUtHVWJyRmVSa2hUdlpyQl9GNUxOQXhHVzFwLUhSZ0RKM1ZHS0xxN0RvT2UyejFnZkt6dlFyN2s3aUk3S1NReVdadlA0LTFKbjNpUWZJV0RLNGF5cHd2Wm9BVDYxUk00N29jNlZvRGlFNU14UGZtV0FQeWFCQXJtZmZmbFkxYmZEeFV6UUdyT0VqdkxzcnhoT0VNUFp0d1pMTzlOWER5eXVQZXpLSXNEVUxpeE16Qm9VVEc4NHJVeGVPODcxWnVCd0pndE5zNGJUekc2MXAxdEZKNzZ2WnBETGpjbmNxRXItNDR4eUh1YmVrRzMtS0hfX2tJRk9vRjlhNEFNUkk1SmJFdGxZaGFpYkRfNUo3N2FYOXQxQQ?oc=5",
       "date": "2026-09-12T07:00:00.000Z",
       "kind": "press",
       "lang": "hi",

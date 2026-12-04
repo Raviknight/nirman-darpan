@@ -1,24 +1,14 @@
 {
-  "updated_at": "2026-12-01T08:47:31.073Z",
+  "updated_at": "2026-12-04T09:51:17.744Z",
   "project_id": "NH105-PNJ-NLG",
   "counts": {
-    "press": 29,
+    "press": 28,
     "gov": 0,
-    "en": 14,
+    "en": 13,
     "hi": 15,
-    "total": 29
+    "total": 28
   },
   "mentions": [
-    {
-      "title": "पिंजौर-नालागढ़ फोरलेन के निर्माण ने पकड़ी रफ्तार - Divya Himachal",
-      "source": "Divya Himachal",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mY1dfRDViaUx4X1ZwN3ZFX0NBYVZVZ0hGclpiMzluRlJCSERZZWRGUDE5eXAtY1d1ZDZlSkFPQjZhRk9IWVV4eU0zWVdNQ09qeWfSAbQBQVVfeXFMTzhRYms1UXVlVFJTZk9SMG9wc21hdnNaeGNJRnZ3a2I4dzBzOWhiR3NSblRtUG5hQncwWnVMZHotb2xCbGxTdjYyOWg2ZGxzRDEtWkdlWktULWxzM29lZmJBYWRyWmZoYUY4d0xsR1hDTTE0Sk1mSldUbEl4ZHpiUW9qbUJJTm5SUk5ZM1RCbHBscmM2YXBGaGhJcVFBY3dLU3NZVmwwVUduMEQ1S3pBdlpuZDkw?oc=5",
-      "date": "2026-11-27T19:23:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Pinjore Nalagarh"
-    },
     {
       "title": "हादसे में युवक की मौत, पिंजौर-नालागढ़ हाईवे पर ग्रामीणों ने लगाया जाम - Dainik Tribune",
       "source": "Dainik Tribune",
@@ -80,16 +70,6 @@
       "match": "Pinjore Nalagarh"
     },
     {
-      "title": "NHAI Fired the Contractor. It Took 17 Months to Find Another. - Tuskus",
-      "source": "Tuskus",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdmZ2dWtZRlVEaER3ZlQwOU5nRkRzQklYdmZxRUsxOFNTZU5wQjR0Z0JOdzRvNzhjUkxSbFhQVnJkSUZ5UXZ6ODdsdW1KRmhNaXRvcHpJR1pwcHdXaHZiSVBSaUZ1RF95ZHhXWFBCQ29hOW5rYkx4VUprcEdVQ0N5Sl9pTXZORW5S?oc=5",
-      "date": "2026-07-31T00:54:28.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Pinjore Nalagarh"
-    },
-    {
       "title": "Himachal High Court pulls up NHAI over delays in Pinjore-Baddi four-laning project - The Tribune",
       "source": "The Tribune",
       "source_id": "google-news-en",
@@ -130,23 +110,13 @@
       "match": "Pinjore Nalagarh"
     },
     {
-      "title": "Haryana MP Sharma discusses road-related issues of Panchkula with Union Minister Nitin Gadkari - ET Infra",
-      "source": "ET Infra",
+      "title": "Haryana MP Kartikeya Sharma discusses road-related issues of Panchkula with Union Minister Nitin Gadkari - ANI News",
+      "source": "ANI News",
       "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOU2xfNWJpMnVFOXV6LUVGRnVwZlI0S0RDTmlwTnJXdVY0Slk2cEVlekNYb2s4VG9QdXNiMGN3cHYtZVZxeWFfc1dKVjZOTGNjUkFHVEdsa05ZZ2dUTjlXRy1PZUVtN3h1dFlkSVFCb0F2bDZodU00cnJsbC1tdXZITUgyanZNMDNxaW5TUlZ4TXlDcDJQbmhhbmM0QnhleDZQd2J5WEh2N0Nsa3M4ZldidWtvZU5ma3QyUURobk1BZE9FT2g1OGdBNjQzVkZ6dm41ZDBxMmdZdlpKaGVvOEVtS0JLQ0HSAegBQVVfeXFMT21IVFF1NmE5cEM4Vm1UU0JxLTRJbHNaZFFlVXVHLXoxMW5zTU9xTk5oc1M4dWc3czJURlo4OVlubHY1WnktRDdHaVZPYTFEM0pMbjAwdmJfZF9rYVp6dVVySVkxZDJLNU1tZFVEMGNmTEQ3S2Rrcy03NG56dVRVaUw5QlR6RzZ2NUJjLWZ4UV9rT1pJcEtWcEVickxlOXRabEJCOGY4S0RYa1JhcFA5UjZCQ0F6OVQ4ODh2Q1BTbjIxaV9UcFZxZ01GRUJYTDdVbDJaUFRWQS1jbHZxYnFybVJ1ZmpXeklqeA?oc=5",
-      "date": "2025-11-08T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOTF9RQldYUmVnTnowLXVNSGhHOXlndmZnUnBqOG83d0tOeGZkQWRvVGZrV0lvLTdxSGlrQ2dPdS1uWm1TVTNaVGJKRnVPa0xFS0FObDA3U3F6Mk01SDlZYlN4dzJjblF5TmNXZ3RSRHVHR2pfaUh0SWVNd1RkSElteEJmQ1liekd4YVRQNWlWQzQxSnJWeVE1cUN5cjZleHpiUVpYcFhicHlNT1hFSzh2RG1OdGZ2UE5CaFR0S2RIYlpsdjJ1QzB1bS0yaWFLV1JxVXd2cUtZeERmMzdKTF9DVzVWaEFVRmJtNkNvQ09ZUmhVSGJqdkxlYTNYZ2E?oc=5",
+      "date": "2025-11-07T08:00:00.000Z",
       "kind": "press",
       "lang": "en",
-      "match": "Pinjore Nalagarh"
-    },
-    {
-      "title": "पिंजौर-नालागढ़ एनएच पर मरम्मत कार्य शुरू - Divya Himachal",
-      "source": "Divya Himachal",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81b0RRcDVEa004RkNZU3dnYzBYRmI2YldKc0Y2dWNtbkdmLTJKTDE5UFFmVkYwbm1KWUROb1hMTnBQekdpVTZ1RC1mV0JNUElIVXfSAYwBQVVfeXFMTUp6aWdPWHd0VWhyVmJDOThHb1hPUkhqQVM0QVdjSkdfUENvSTdld3NhcEt2YU5kTk5QUVZ0LXRrYXVCUVhCUm5XQ0pHdVJTVDR1Vl9rYlNUR1ZOazh4MWJwUzBmOUxXdDBEdGVjWnF0amV2cXZMeVlJVWFWMDhtam9VT2J1YW41TXNoNVE?oc=5",
-      "date": "2025-09-22T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
       "match": "Pinjore Nalagarh"
     },
     {
@@ -160,10 +130,10 @@
       "match": "Pinjore Nalagarh"
     },
     {
-      "title": "Bridge delay triggers accidents, traffic jams on Kiratpur highway - The Times of India",
-      "source": "The Times of India",
+      "title": "Kiratpur bridge construction delay causes traffic chaos on Pinjore-Nalagarh highway - ET Infra",
+      "source": "ET Infra",
       "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZlJpbHcwaEhDOVdrSjBVUko5VmFmWXhjMEVDcHRvR3FESVpFek40Ni00TjdxaS1Qa2RDc2ZzOUNXMl9jU2E5Y05LRWJ1bG51aHFBU1ozdXQ3RUQxSDd5aVNVWkRqSTE5RDc4cElZZk05cWVXSlBVYVF6MWJRZWZ0VUlfb1BUT0dPYnBqVm1iQV9BZ1g2U1JvM1dpUkZaUDkybHF0VllDR0p2YUVtalA3Q2JFSnBnc1I3ZXNkY1RiclpVa0dLcXNVcFdMdDZkcXNCeWlEenZSalY3Z9IB3wFBVV95cUxQX3VRVHBCeEVrajMxbzJWS2VoSlNhSURsdUF3emtmcFYtMHl2RFRsR0xYdEJLWnVua2IySlR5VTY2NUxEX3BzNXd1cFR6dkhXR01BVnEwZmN2NGU5LUZxY3J0VGt4ekJKYTNsZ3dBdlpQUDFicDRCVGs3OUk1T1hrdndfZmJxU3NMU2Q0YjVsOFBjLVJVWGt3dndLeE15N2JOS1BtQkhXajJoZ3VyVU1Hd2d4cWJnR1lKbHBoTWNBeVdXbEpvT2d6bVV2Rk1xa1lpQV8tQU10RHBWQUJaRVJz?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWmd2LXRfOWgyYlZUUW43aUdJT21XcklWaEg5a0h2S2hpNmJYazN5QjZZekdrRFlZdGZVMXRUZzZzWlpfaUl4cjAxdjZjZUx4RzNyR3lDR3BMeUdTZ2dwbG95MmF1aXJLQTVOTVI3eE9scFpuOXA3dEJpalF6RGZ3cjBHT2c5MkR3MVRvTWFoekN4LXd6Z0VPeXM0TmNGTjN3U2g3Q3pwQXNIeVdmcU4zdDhBTU1hTXBLWlZiM05KeXdoX1dncEFmZ0Nob2tMZFhROVlFRl9IOWt3TWpGeWgwWHJveU1FdDBHRWZNcQ?oc=5",
       "date": "2025-07-04T07:00:00.000Z",
       "kind": "press",
       "lang": "en",
@@ -205,6 +175,36 @@
       "source_id": "google-news-hi",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPNzFSdDkwUEloNGNmYUVReThmVmFnWXVfV003dEl5aG1vejVMXzQ4SFVtYW1vbUMtaXhJTGFySHFqN1ZhcENZNFJWZXVfREVaY0JYZE9JUktZekVqTndPQ3ZsTUVZY0o0SGZSRGsxTFZMRElRbXRacjV6TjItOENjNnAwd0U2clFvbE5aQ2d1RWk2MGd3S1VkeEFtWG9OX1dYWnZzdFdrc3dnRThjQ29ESmJNOEtCOWRJNW1HMGVGTGhEUmE4NTBweDc4OEhNbEsweThCdHdZQ2ZTZUtTaFd1cDAtV2x4c2RaemMwaE1yamV0U0R2WjNSUHl1QUFMdzNueHMxRGtVQ1BVcWpMOG9pa3QtNFBwSFRtZlA5aC1QLUdWc04tbUNfX1RR0gGvAkFVX3lxTE42VnN5V2xVdTd1VVVzd1ByNXg4UC05NzE0N0I4Z29HRkFzcWp3Q3dpa0RLcktsbGwyR3lQbHQyS25VdFJZZjg4YmUzeC1yTjR3RGZqaDNmcTJNa3FkUkFabE42N0FlRG40bk1xM01PRnB3cW9yVE9PZXdyY09ocFg3VjFwQ3dDLVFCLWM4cUVZbjRDc2twOWlUQ2FhdkY0V3k3d25aTnppSVdrLU5xNVhoeWdxUXhHbTZqWkNXNVBrUWRQcGhqRDd4NEpiR0pWOHJHX2RmbGlGeVRDbGZCRDdhY0lDMHNBQ2pBMkFZc3RDSEFKeElFS2xwLWc3T180amRkbTBLaDNQWVJNZndpT0hNd0V3OUtpTjdWZ3hnencxUkVWcXpEcU1mWS1sbVJabw?oc=5",
       "date": "2024-04-27T02:31:40.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Pinjore Nalagarh"
+    },
+    {
+      "title": "Panchkula: पिंजौर में पुल टूटने से दर्जनों गांव का संपर्क टूटा, 48 घंटे से हो रही मूसलाधार बारिश - Jagran",
+      "source": "Jagran",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSmx6bEk1M3RxY0ZUR1drWTh3QnpDOHZsVEFmSkZ1bTd0ejh3NEtDYTFGaTN4dkRuN051WncyWHFENFlsN0NIZngxbTh2QmN6SDRBVW1BcGlrZHhuYTM1R1dhUHhaSXlkYUk4WXJETmNVSVZ2dXF3OG5pY2lYR0hkdF96NGFtQnhhOEdJeE1iQnA3TXZLMmRRUFR2ZUY1Tlc0a2YyZHhmSV9BZ1d1TWY1QURtWkh3YndaaTRhZlBrQTRreG13YTh1ZWo0MXJnY2xnR1VXN2VZSHUyVkIxYWc?oc=5",
+      "date": "2023-07-10T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Pinjore Nalagarh"
+    },
+    {
+      "title": "पिंजौर-नालागढ़ फोरलेन का काम हुआ तेज: करीब 732 करोड़ हो रहे खर्च, 104 पुलिया, 16 छोटे व 5 बड़े पुल बनेंगे - Dainik Bhaskar",
+      "source": "Dainik Bhaskar",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVGpOd1ZIcUs2MG5BVlozc3RTS0hTQVlsdzN2YXQzc0toX09qYk8wZGJCaUtuVklpM19jV3pVclpXcU9IMjY4UWRPY01lVGZvMDdIUFNqaEw4T25qVmJFeWZSRlZFWUJuUXpzMzlUN2g2WWhlbE9PcXRTUTlQeWNVZC1pSXRVRHBPZmxUR3hiTmo5M3Z2eGdISGtGTExxeTlUVkRtanBGRlZQMEZJMFk4d19ZR2tFQmFm0gG-AUFVX3lxTFBsanRUdzZaLWg3LUVSOVAtNEZQem1wLW84eE4xMTdGamF4clB6a0FMM3dqOFF1YjNUWTZGNlN3Ry14TVNveVUzZVFUMVg4N0x1ZU12N0NWMkg4MWJIUEVyRnZxNm1yclV6RVhNQkhReGdXNHVNNkltTm9mX2l0RDY0WlY1Zm5UUFpHemxIMjdzeV80U0VYdG1hTHM1QWNfbHVXd2w0ajZXUHRfN2xoTkN1RkpKMmFoX1Y0ajdiaWc?oc=5",
+      "date": "2022-11-03T07:33:36.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Pinjore Nalagarh"
+    },
+    {
+      "title": "Pinjore Nalagarh Four Lane: 25 मिनट में तय होगा 90 मिनट का सफर, 30 माह में पूरा होगा निर्माण कार्य - Jagran",
+      "source": "Jagran",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT201dUxfeGM0SG5ZWVIxVXZrNkNtTG80bFZfdGVqVGV1cXdYRFNINEc0OWhVaHpFMEt6QWdkSnM4dXRiQlAyMXVrTUJQWWFxODQtT1htNlo2eVJhNmZZNE5Hb2tGckZqcVJ2S1pLT25qSjNnZEJvUGYxeVpxVHZGM2M3VWNkc0ZpelBCT1ZOeXFORnF6Um5sVmxDZTdGNkxQc2JWZHEtTGJrNlJqa0EzS295T3dvSXg3TmFLaWhPNE9WdThqQVExUUFOR2Y5WmQ3NVBjanBOMVJLZkFQ?oc=5",
+      "date": "2022-10-06T07:00:00.000Z",
       "kind": "press",
       "lang": "hi",
       "match": "Pinjore Nalagarh"

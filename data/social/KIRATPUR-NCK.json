@@ -1,14 +1,24 @@
 {
-  "updated_at": "2026-12-01T08:47:03.094Z",
+  "updated_at": "2026-12-04T09:50:50.609Z",
   "project_id": "KIRATPUR-NCK",
   "counts": {
-    "press": 176,
+    "press": 175,
     "gov": 0,
-    "en": 93,
-    "hi": 83,
-    "total": 176
+    "en": 91,
+    "hi": 84,
+    "total": 175
   },
   "mentions": [
+    {
+      "title": "Himachal plans Rs 188 crore tourism projects on Kiratpur-Nerchowk highway - The Times of India",
+      "source": "The Times of India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWHpXeHlQVHdXQkJTRFA2MDJ3MTFUUzBWMF9ZRlQtWEdvUm13bVQtdFdyZEhxdTVjSlF2LVJOcGdfUXhWMzdvbFBDak9GcEZCVWN2dnNlSkd1T0ZPaGFIbUJzYkU1b2pFNWtpMXpCTFhMTHEzSElka0RDWXloOUtkR01YOVlyT3JXaFQxVnduWXhzWXdNb1BOMDVYamo4Nld6N3NZeUF3Y29yN1NNaGJNQzExRnhDX3pKQXdSSnA2cXpwZUJhZUZNOHdtaEh0UFlfLUx2ZkwwM1lHMmhHWVJVaHFyckJtUHdmbmdB0gHrAUFVX3lxTE1Yeld4eVBUd1dCQlNEUDYwMncxMVRTMFYwX1lGVC1YR29SbXdtVC10V3JkSHF1NWNKUXYtUk5wZ19ReFYzN29sUENqT0ZwRkJVY3Z2c2VKR3VPRk9oYUhtQnNiRTVvakU1a2kxekJMWExMcTNISWRrRENZeWg5S2RHTVg5WXJPcldoVDFWd25ZeHNZd01vUE4wNVhqajg2V3o3c1l5QXdjb3I3U01oYk1DMTFGeENfekpBd1JKcDZxenBlQmFlRk04d21oSHRQWV8tTHZmTDAzWUcyaEdZUlVocXJyQm1Qd2ZuZ0E?oc=5",
+      "date": "2026-12-01T22:51:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Kiratpur Nerchowk"
+    },
     {
       "title": "Bilaspur News: कीरतपुर-नेरचौक फोरलेन भूमि अधिग्रहण की विसंगतियों की होगी जांच - Amar Ujala",
       "source": "Amar Ujala",
@@ -37,6 +47,16 @@
       "date": "2026-11-13T08:00:00.000Z",
       "kind": "press",
       "lang": "hi",
+      "match": "Chandigarh Manali highway"
+    },
+    {
+      "title": "4 Music Industry Workers Killed In Road Accident On Chandigarh-Manali Highway - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUVU1S0tGa2N3ZjR0MXRiSkw1eUxYQWpOSUMwaUtzYkFJLWt0bFh4UnAzZzQzTFM3aEktN2FRdVU2WExGcWFZOGNzS3hJUWxhZ2ZyNzVBa2h0MlFPQ3RCSmFrM3FnNUFheVRER2NIeHRlZmp2bllqQ3NmVmdmRFdINXB3NmprbS1TbUF1bUo5b2tCZ3lXSlZrY0lWbV8zdnNKdlRxRkVrUnZ1TVVoVmZQV3ViUWs1RTlVYU5jOHZCalZaWUxabHfSAcsBQVVfeXFMUEhIaGRMNHlQaDR6QVdHcUNua2dqSWNoV2JlaWVFLU1jWFJ4X1o3TGdrTmpHai1KSmJfXzRsU3pnX1pDQ1pJT2RvVmFJQm1JWmlva21vV2VvV2lDVFNlMG81am96SXp5dTQyZzJ2Y01iMkFrdUwxbkVpSkZfNzgzNFhzaWhnQkJMWml1NExKMnhQSExERGJTQUlWUFpQdmQ4emVvRkYwWGowd1gtVjRtSkYxck0zdmxoeDhFclFRdmc5WWU1Tld5S25uOXM?oc=5",
+      "date": "2026-10-28T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
       "match": "Chandigarh Manali highway"
     },
     {
@@ -180,16 +200,6 @@
       "match": "Kiratpur Nerchowk"
     },
     {
-      "title": "हिमाचल: सावधान! स्वारघाट-मंडी भराड़ी फोरलेन 24 और 25 जुलाई को बंद, प्रशासन ने जारी किया ट्रैफिक प्लान - Jagran",
-      "source": "Jagran",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnJBb01nTUV3bXBsSmVuR1hPMkxGWGRUQXlLS1NGWUJYQncySDR2cVdwQng5NTVqS2NXMnpLWDFaMGpDQnVGTUFpbW5OQUpKd3A2bHcwakRGS3BTSkhaaExxdVh0dktuWEVoV3hPMUtyTlloMEF4bElfOHduWVVMdVZQbTR1NzVvRE1zWXBJZ1FUQlRnYXplbmdfRWViSHFyMGlTNUlJZTRQLUVhblhaOWp1SlJ0ZlRSZ3cybFdBLW8wbHVU?oc=5",
-      "date": "2026-07-24T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Kiratpur Nerchowk"
-    },
-    {
       "title": "किरतपुर नेरचौक फोरलेन पर दो दिन तक बंद रहेगा ये मार्ग, वैकल्पिक रूट जारी - ETV Bharat",
       "source": "ETV Bharat",
       "source_id": "google-news-hi",
@@ -197,16 +207,6 @@
       "date": "2026-07-24T07:00:00.000Z",
       "kind": "press",
       "lang": "hi",
-      "match": "Kiratpur Nerchowk"
-    },
-    {
-      "title": "Kiratpur–Manali four-lane: When infrastructure becomes a perpetual liability - The Times of India",
-      "source": "The Times of India",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS2dHXzNxTlBYV200YmVTR1Zpb0VkeTdRRElyeE5pRmZqbE45b09yUHVsV3VvdXhDNXZqMFBjY1Rpa3pzYUl6aEpJRWFkZzY0cXktWTA0ekJIMnZFWXBhUXJQWHZiZDc1NWdrYzZHRVBSdmZ0MWRZRUZSeWFPNjM4YWh6MXBmSlJsN21qWVBCOTMyRUEtYmZ0VmdJbWZaV0xrN3luV0ZjcXpfMDVhenAyVUY4OWdVVXN4UkJCMlR1aS1nb2vSAcMBQVVfeXFMTUtnR18zcU5QWFdtNGJlU0dWaW9FZHk3UURJcnhOaUZmamxOOW9PclB1bFd1b3V4QzV2ajBQY2NUaWt6c2FJemhKSUVhZGc2NHF5LVkwNHpCSDJ2RVlwYVFyUFh2YmQ3NTVna2M2R0VQUnZmdDFkWUVGUnlhTzYzOGFoejFwZkpSbDdtallQQjkzMkVBLWJmdFZnSW1mWldMazd5bldGY3F6XzA1YXpwMlVGODlnVVVzeFJCQjJUdWktZ29r?oc=5",
-      "date": "2026-07-11T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
       "match": "Kiratpur Nerchowk"
     }
   ],

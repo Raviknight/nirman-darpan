@@ -1,14 +1,24 @@
 {
-  "updated_at": "2026-12-01T08:47:00.989Z",
+  "updated_at": "2026-12-04T09:50:48.579Z",
   "project_id": "NH5-PWN-SHL",
   "counts": {
-    "press": 19,
+    "press": 21,
     "gov": 0,
-    "en": 9,
+    "en": 11,
     "hi": 10,
-    "total": 19
+    "total": 21
   },
   "mentions": [
+    {
+      "title": "NHAI AND ITS CONTRACTORS UNDER FIRE: SUPREME COURT PANEL EXPOSES RAMPANT SAFETY LAPSES IN HIMACHAL ROAD CONSTRUCTION - HimbuMail",
+      "source": "HimbuMail",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT2FncUpUbUVyOUZDeEJwM2pWVlU3UHZrd29kajZNNXBoQkIySDE3M19JNmhTLUx6NnpFb3BFSlZxbXNmSUZtaEdlb0Z0T3RSTnVEeGZNZmprcnltV3hkZjdydVlTZkRQdmVsdDlKbG1RQlI1UG1vbWVKc0VwTV84VnhCcGRFMjVYQ0FnRmoyZXFnQ2htVDlfYUFZZFdhaGI3UHc?oc=5",
+      "date": "2026-12-04T05:08:17.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Kaithlighat Dhalli"
+    },
     {
       "title": "बालाघाट चावल कांड : दिल्ली-भोपाल की दौड़ बेअसर, अब भाई की गिरफ्तारी से सियासी साख पर संकट - Nai Dunia",
       "source": "Nai Dunia",
@@ -150,6 +160,16 @@
       "match": "Kaithlighat Dhalli"
     },
     {
+      "title": "Uttarkashi tunnel collapse prompts NHAI check, orders at Himachal sites - The Federal",
+      "source": "The Federal",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcW94YnVfR0pHeUVkZUd2WUV3U3VBRUlIc2l2allCMWtRUlNVdnJiLWNJdXVrbVl6UTl2WUllcTd0ZFdheC1ac0RHU2FpV1ZTWlZSNlN5aTRKSE9QSTViZnl0VGJEUVJMN2xpb1hwQnkwWE9Kd3Z5bmg3QktHOXVPZTFzTzZHR3pEOHhZLS1SaHo5ZmJFaVd0c25XMFh1blBSa0xsbFVyc19nWkRCUDMwaTdRdWstUzB3dmJ2UW0xb201cHF5MVJ1T000aEpHYVlmM3pfNzJB?oc=5",
+      "date": "2023-11-22T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "NH-5 four laning"
+    },
+    {
       "title": "Construction of Fourlane National Highway between Kaithlighat-Dhalli Begins After Years of Delay - The News Himachal",
       "source": "The News Himachal",
       "source_id": "google-news-en",
@@ -187,16 +207,6 @@
       "date": "2022-08-17T07:00:00.000Z",
       "kind": "press",
       "lang": "hi",
-      "match": "Kaithlighat Dhalli"
-    },
-    {
-      "title": "Tender awarded for four-laning of Kaithlighat-Dhalli section - The Tribune",
-      "source": "The Tribune",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3Nfb2lHYXUtbk9Dcko1aVBiZUZ3S2lUT19NN1pzUTBSRUw0RzB3aGdXTktoSUFkTFllOThlYlRVNnRNQmp1LUpRRVRDazVyYTJQNUVmWW9CMkNqX0JHcWQwc0c5TUFmNTFpaGdsWFhqYi1aT18zd2REdXNuY2FyVWxyZWRRYUR2X1FoRUpwa1FLVkZfTjQtbXhGOV9fS1ZCa0F3d09aYnJfU3dHX21tVtIBtAFBVV95cUxOazB2NlhrTWZndS1ORzlRUXktLUhBOHRpbDZpQ0VpLWkyTjY5OGJyRVNQOVJLWjhlejNjaGU3Tk1CeUR1OW0xSl81cWhVRTZDQUVnRUQzTWRyckNaM19nSXc2VG5HckhfMmdXblJNUW1IaWdndXJPZUpKZzRyclNZVGFKZjNUakJYWm9qY2xyR3l2emQzM3ZnUnk1X1VVSUJaM1hRQ1hFUmo2M21iRVh4YXl0UVQ?oc=5",
-      "date": "2022-07-14T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
       "match": "Kaithlighat Dhalli"
     }
   ],

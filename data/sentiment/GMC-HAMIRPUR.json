@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T08:48:37.725Z",
+  "updated_at": "2026-12-04T09:52:23.234Z",
   "project_id": "GMC-HAMIRPUR",
   "press": {
     "n": 0,
@@ -10,27 +10,22 @@
     "avg_magnitude": 0
   },
   "youtube": {
-    "n": 31,
-    "positive": 8,
-    "neutral": 18,
-    "concern": 5,
-    "avg_score": 0.055,
-    "avg_magnitude": 0.265
+    "n": 19,
+    "positive": 4,
+    "neutral": 11,
+    "concern": 4,
+    "avg_score": 0,
+    "avg_magnitude": 0.295
   },
   "overall": {
-    "n": 31,
-    "positive": 8,
-    "neutral": 18,
-    "concern": 5,
-    "avg_score": 0.055,
-    "avg_magnitude": 0.265
+    "n": 19,
+    "positive": 4,
+    "neutral": 11,
+    "concern": 4,
+    "avg_score": 0,
+    "avg_magnitude": 0.295
   },
   "top_positive": [
-    {
-      "source": "youtube",
-      "title": "Nice college isi me hi padunga",
-      "score": 0.9
-    },
     {
       "source": "youtube",
       "title": "Good going Girl!🎉",
@@ -38,8 +33,13 @@
     },
     {
       "source": "youtube",
-      "title": "🔥🔥🔥🔥🔥❤️",
+      "title": "🔥❤️❤️",
       "score": 0.4
+    },
+    {
+      "source": "youtube",
+      "title": "How was toxicity in department MD general medicine ? Planning to join !",
+      "score": 0.2
     }
   ],
   "top_concern": [
@@ -55,8 +55,8 @@
     },
     {
       "source": "youtube",
-      "title": "New batch ko new campus me shift krenge kya",
-      "score": -0.4
+      "title": "heloo if i want a single seater will they privide it? what the total fees of hostel",
+      "score": -0.3
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

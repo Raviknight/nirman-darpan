@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T08:48:02.709Z",
+  "updated_at": "2026-12-04T09:51:48.653Z",
   "project_id": "ATAL-TUNNEL",
-  "count": 2,
+  "count": 3,
   "suggestions": [
     {
       "category": "litigation",
@@ -30,6 +30,20 @@
       "lang": "hi",
       "date": "2026-07-02T07:00:00.000Z",
       "matched_term": "accident"
+    },
+    {
+      "category": "incident",
+      "severity": "high",
+      "kind": "issue",
+      "duplicate_of": null,
+      "first_seen": "2026-11-05T23:54:53.210Z",
+      "title": "Scorpio Falls Into Under-Construction Bridge Near Atal Tunnel, Tourist Killed - NDTV",
+      "summary": "Auto-detected from press: \"Scorpio Falls Into Under-Construction Bridge Near Atal Tunnel, Tourist Killed - NDTV\" — review the linked article and edit before promoting.",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcUFDTDN2LWc4WGwxX0VkeHBWbjN6Um9uY2NoMDM5SXVGVC1QOGM5QU1uVUEyV2RaMlpHODd1MGFPU042alFsakFUX1U3Nlk3X0hpUEJpa09VWWNEQVhDbUJiQktOSDYycGVCX3MyR2MxT3FNZGRqdlNKWkZyOXRpckt2Ukp5QUJvQmtMRURGSHRsNlI0OFBrUURIdDR3TTBQRUt1QU9JSElYRm1tR1BCeFJ1OF9qcHFm0gHAAUFVX3lxTE9JeHc0cHJkZDcxclVqN1h6RzdGS1I0RlBOVFRNU2EyQk9hZFVNNU85Q25vQWI0d2I0TmJTaWkwMGliT3Z4ZnR2V09EWXlCaUxTWVFjTnBrSkg3aGx5cWR3dVo0Mm1Lbk5BcWg0VUJNSjRWenc0a0NCdkQ3VjVLLTFTOW5xSHlBMk10eFRGR0FTSlFnTTZodEt6WW43ZU9jYi10R2cyRG9GT2NtMEhpNEZ0QTdEcDJ6bmY1anoyd3Vqcw?oc=5",
+      "source_name": "NDTV",
+      "lang": "en",
+      "date": "2026-07-01T07:00:00.000Z",
+      "matched_term": "killed"
     }
   ],
   "methodology": "Keyword scan of press snapshot. False positives are normal — a signed-in moderator reviews each before promotion. Categories: incident, defect, audit, grievance, litigation."

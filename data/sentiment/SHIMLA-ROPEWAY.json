@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-01T08:48:39.306Z",
+  "updated_at": "2026-12-04T09:52:24.777Z",
   "project_id": "SHIMLA-ROPEWAY",
   "press": {
-    "n": 10,
+    "n": 12,
     "positive": 4,
-    "neutral": 3,
+    "neutral": 5,
     "concern": 3,
-    "avg_score": 0.03,
-    "avg_magnitude": 0.27
+    "avg_score": 0.017,
+    "avg_magnitude": 0.25
   },
   "youtube": {
-    "n": 4,
-    "positive": 3,
-    "neutral": 0,
-    "concern": 1,
-    "avg_score": 0.325,
-    "avg_magnitude": 1
+    "n": 6,
+    "positive": 2,
+    "neutral": 1,
+    "concern": 3,
+    "avg_score": 0.083,
+    "avg_magnitude": 0.533
   },
   "overall": {
-    "n": 14,
-    "positive": 7,
-    "neutral": 3,
-    "concern": 4,
-    "avg_score": 0.114,
-    "avg_magnitude": 0.479
+    "n": 18,
+    "positive": 6,
+    "neutral": 6,
+    "concern": 6,
+    "avg_score": 0.039,
+    "avg_magnitude": 0.344
   },
   "top_positive": [
     {
       "source": "youtube",
-      "title": "Awesome",
+      "title": "nice video kavya keep it up, you are doing good job thanks for this video for himachal pradesh",
       "score": 0.9
     },
     {
@@ -53,13 +53,12 @@
     },
     {
       "source": "youtube",
-      "title": "I am from Solan. I can tell you this is just a false promise. \nGovt had promised a ropeway project in Shimla more than 5",
-      "score": -0.5
+      "title": "This will be not gona exact future, future will be only destruction",
+      "score": -0.4
     },
     {
-      "source": "press",
-      "title": "Amid Shimla Ropeway Facing Cost Rise Over Five-Year Delay, Himachal Pushes Air Links, Clears Asia’s Longest Adventure Zipline - Swarajya",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ3pmXzF2eExEc1V3WGN3RWsxM28yRF9zd0pUOW9mWEFodVpjMG1wUDdwZW85Qm9LX3RVcmFoNzU0YlMtTFF3dGN4bWYwQ1pZTmt5ZUJad1Vid2kzcWdYakJORnZ1elptNGN5S0wzSFJORHpWTHh4SmhtT09jeTAyNFk3S0dtcGNiOVdmdG9rbkJka0NCemVaUDA2UFJLNzRUQjdRYnVUQ0FRdGQtNTdpRGZyMjNlRWNOOVlzTGlHY3JDRW1fSDZEcnVzMlZWM2NMRWtEQkh6c1FEU0dDM2N4Qm5mT0NTUFRLZ1pLUWlR0gH-AUFVX3lxTE5TcVNiYkxVS09SZTJlM0JSbzlLdW1TejNzcll2QnhsZXFxTXhxV0RuaEdKa1JkeFRJbzRxUG9pWFBIaHV3MDJnUjBnaEdRWnRETUVjU1ZucWRYSjNVRnUyY2FRUm5OSmNWd3RvTXRDdk5MQWtsTFoxMHBGWHZQQ3Yxc21XM0VuRHpxblpZbDdZNGxMY0NhTmJOaG91aHpJdEdOSEp6TWllZzVPVzBuSEc4ZE5WMHNtaTRtUTg5MVhVVW8zd1Y4OXZmVmYyS0I1clJXY0lLVHpCdG5JbEpMcVVyS015SnRxUk9Yekl4bXdTZjBlWG1DS0ZkcGVud01B?oc=5",
+      "source": "youtube",
+      "title": "😂😂😂 Himachal nhi bachne wala.... Bhai its time to leave india",
       "score": -0.2
     }
   ],

@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-01T08:48:02.701Z",
+  "updated_at": "2026-12-04T09:51:48.641Z",
   "project_id": "NH5-PWN-SHL",
-  "count": 3,
+  "count": 5,
   "suggestions": [
+    {
+      "category": "litigation",
+      "severity": "medium",
+      "kind": "issue",
+      "duplicate_of": null,
+      "first_seen": "2026-12-04T09:51:48.640Z",
+      "title": "NHAI AND ITS CONTRACTORS UNDER FIRE: SUPREME COURT PANEL EXPOSES RAMPANT SAFETY LAPSES IN HIMACHAL ROAD CONSTRUCTION - HimbuMail",
+      "summary": "Auto-detected from press: \"NHAI AND ITS CONTRACTORS UNDER FIRE: SUPREME COURT PANEL EXPOSES RAMPANT SAFETY LAPSES IN HIMACHAL ROAD CONSTRUCTION - HimbuMail\" — review the linked article and edit before promoting.",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT2FncUpUbUVyOUZDeEJwM2pWVlU3UHZrd29kajZNNXBoQkIySDE3M19JNmhTLUx6NnpFb3BFSlZxbXNmSUZtaEdlb0Z0T3RSTnVEeGZNZmprcnltV3hkZjdydVlTZkRQdmVsdDlKbG1RQlI1UG1vbWVKc0VwTV84VnhCcGRFMjVYQ0FnRmoyZXFnQ2htVDlfYUFZZFdhaGI3UHc?oc=5",
+      "source_name": "HimbuMail",
+      "lang": "en",
+      "date": "2026-12-04T05:08:17.000Z",
+      "matched_term": "supreme court"
+    },
     {
       "category": "litigation",
       "severity": "medium",
@@ -43,6 +57,20 @@
       "source_name": "The Tribune",
       "lang": "en",
       "date": "2025-07-31T07:00:00.000Z",
+      "matched_term": "collapse"
+    },
+    {
+      "category": "incident",
+      "severity": "high",
+      "kind": "issue",
+      "duplicate_of": null,
+      "first_seen": "2026-07-13T20:08:04.964Z",
+      "title": "Uttarkashi tunnel collapse prompts NHAI check, orders at Himachal sites - The Federal",
+      "summary": "Auto-detected from press: \"Uttarkashi tunnel collapse prompts NHAI check, orders at Himachal sites - The Federal\" — review the linked article and edit before promoting.",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcW94YnVfR0pHeUVkZUd2WUV3U3VBRUlIc2l2allCMWtRUlNVdnJiLWNJdXVrbVl6UTl2WUllcTd0ZFdheC1ac0RHU2FpV1ZTWlZSNlN5aTRKSE9QSTViZnl0VGJEUVJMN2xpb1hwQnkwWE9Kd3Z5bmg3QktHOXVPZTFzTzZHR3pEOHhZLS1SaHo5ZmJFaVd0c25XMFh1blBSa0xsbFVyc19nWkRCUDMwaTdRdWstUzB3dmJ2UW0xb201cHF5MVJ1T000aEpHYVlmM3pfNzJB?oc=5",
+      "source_name": "The Federal",
+      "lang": "en",
+      "date": "2023-11-22T08:00:00.000Z",
       "matched_term": "collapse"
     }
   ],

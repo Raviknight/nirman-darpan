@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T08:48:29.382Z",
+  "updated_at": "2026-12-04T09:52:13.520Z",
   "project_id": "AIIMS-BLP",
   "press": {
     "n": 0,
@@ -10,39 +10,44 @@
     "avg_magnitude": 0
   },
   "youtube": {
-    "n": 26,
-    "positive": 15,
-    "neutral": 10,
-    "concern": 1,
-    "avg_score": 0.292,
-    "avg_magnitude": 0.327
+    "n": 44,
+    "positive": 35,
+    "neutral": 6,
+    "concern": 3,
+    "avg_score": 0.434,
+    "avg_magnitude": 0.52
   },
   "overall": {
-    "n": 26,
-    "positive": 15,
-    "neutral": 10,
-    "concern": 1,
-    "avg_score": 0.292,
-    "avg_magnitude": 0.327
+    "n": 44,
+    "positive": 35,
+    "neutral": 6,
+    "concern": 3,
+    "avg_score": 0.434,
+    "avg_magnitude": 0.52
   },
   "top_positive": [
     {
       "source": "youtube",
-      "title": "Toooo addicted to this college😍",
+      "title": "the song.....omg it's so nostalgic of 2020 era , every tour had this back ground music......btw the campus is soooo pret",
       "score": 0.9
     },
     {
       "source": "youtube",
-      "title": "AIIMS Rishikesh & Bilaspur offers amazing scenic beauty.",
+      "title": "Ya Allah help me getting in this institute its my dream to study in such nice college and full fill my dreams.... I want",
       "score": 0.9
     },
     {
       "source": "youtube",
-      "title": "❤❤❤ so beautiful Bilaspur",
+      "title": "My dream college Very beautiful aiims",
       "score": 0.9
     }
   ],
   "top_concern": [
+    {
+      "source": "youtube",
+      "title": "Bhai is saal milte hain\nMay be I'm coming in 2026",
+      "score": -0.2
+    },
     {
       "source": "youtube",
       "title": "Ye aiims ko dekhte hi pyarr ho jata h",
@@ -50,13 +55,8 @@
     },
     {
       "source": "youtube",
-      "title": "Iam  joining ❤as nursing officer in AIIMS Bilaspur",
-      "score": -0.1
-    },
-    {
-      "source": "youtube",
-      "title": "Bro how is the department of pediatrics is it worth taking in bilaspur",
-      "score": -0.1
+      "title": "This hospital is just next to my house like at a walking distance like it takes almost 10 20 minutes to walk to this hos",
+      "score": -0.2
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

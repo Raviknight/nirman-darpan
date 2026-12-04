@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01T08:48:31.745Z",
+  "updated_at": "2026-12-04T09:52:15.735Z",
   "project_id": "SMART-SHIMLA",
   "press": {
-    "n": 14,
+    "n": 13,
     "positive": 11,
-    "neutral": 3,
+    "neutral": 2,
     "concern": 0,
-    "avg_score": 0.25,
-    "avg_magnitude": 0.443
+    "avg_score": 0.277,
+    "avg_magnitude": 0.469
   },
   "youtube": {
     "n": 0,
@@ -18,12 +18,12 @@
     "avg_magnitude": 0
   },
   "overall": {
-    "n": 14,
+    "n": 13,
     "positive": 11,
-    "neutral": 3,
+    "neutral": 2,
     "concern": 0,
-    "avg_score": 0.25,
-    "avg_magnitude": 0.443
+    "avg_score": 0.277,
+    "avg_magnitude": 0.469
   },
   "top_positive": [
     {
@@ -48,12 +48,6 @@
   "top_concern": [
     {
       "source": "press",
-      "title": "High court seeks report from chief secretary on steps to unclog Shimla traffic - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQelFXT3FwdmJaTFBpRVZBVVdFckpDSnVqT05JUkV5MGRXTVhiUVA5UEJPZWlEclpGendlc2RyREFiM2N5TUg2LWVobTE3TDY2S2ZPMGdhVlR4Rmh3WE5WZXpTUW1ZT2MyREw0R29nMVg0cUtTalFOVXFINXFVdkFweG5ZT2RwXzZrbmNudjZteUJYajh5SXl2bzNwVHB0Y2owMmFMNE84OFVIc21HZlZUMlBFY1E1RXlwZGpxYXdyWkNPRXJGbV9XQ2FZMDQwR3FHSlNXV2t4RDBlU1BLN2xF0gHkAUFVX3lxTFBTT3poaldUSGp3VWJXV1ByUVVCeWQ0djN2MGVqZVhHVUs5ZGdMejRfb0M3cGc3R1JOaG1Mb3Fkd1hBdDZ1dEMwWW9venhwSU5QMDBteDRfUXNqMENTQ3N1eFBsd0NYaHhlcU9TWTVpVjdoQlhCRUNtbFlwWURWcmFQVGVOTWFJVWJ1LVN2ZVlpOTR1ZWlNbXU1UlBmZllHU3dfcVdtcWh6MnBQYWFoQ1FwYU9uT2hYZUo1dVRuNTQxOXFyQmM2Mnp6UHh0Wk53T3hSb1RoU2h6WTRhMzZBbWNhRlhRSA?oc=5",
-      "score": -0.1
-    },
-    {
-      "source": "press",
       "title": "Explore multi-storey parking at Lakkar Bazaar amid rising traffic: HC to Shimla MC - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVjhaYnN2WUtPQTZNTkgtQlFOeHpGNkJNWEViLW5MTGxTa1RJMjdyTGNtSWIyRWtmQjNNUmxDVDR6Vkd5Y3NvNDFjeWc0eDRUdl9JaUZxQ3RKOG11ZmUxYVp4enZLaW9VblhHOHZQN193UkotMDJZZjgyNUhBUkZFYlNRbmprSDRjLXVZQWtUdElacXZqYWNXdE1kZkZOcDcwdkc5d0RqYml6QlNZVFRsa3QtSEwyOUhxZzQ2TkEwSV8xVzZDa040WF9CX3V2TXRWSUNHVF82VU04TzNlX3ZFYWFyMDVfR2xiOEVEZHdXNjPSAfYBQVVfeXFMTzBzRGxEcDNmVE1IVFpMM0JhU0JwYWFDQTdUXzlad1NzSy1aRVJNMWc4UVloYlR3NUx0dkFPX3JHTi1NWVNvRHkzcGdBRlE3YkdKSE8zZDdnYlIyWUU0WDBGYjlmY2ZraGQ1TkNFcm50ZC1BVmVKaVFMeU1JWjdacndfZGlPb0MzUWg2ZkdFenlSdmtNZ1J6VEdjSDFCVzdxQUJMcUJiU0RQdGJIU2ZlNkRHaFFSaU14d1V6dm1xMkF3cGtsMGRIUndvdDlLTlY0Nm1RVWhSVGRiMTRZYnBsOUtJa2g2VmVBXzRrT3RRbnJ2bTBLNnZR?oc=5",
       "score": 0
@@ -63,6 +57,12 @@
       "title": "10 एकड़ में फैले स्कूल के लिए बहन की हत्या: भाई को रोहतक से शिमला ले गई पुलिस; शक न हो, इसलिए दोस्त को सौंप... - Dainik Bhaskar",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaGxJZFdMdV9aS29JZVp2WFFQaVB3cEh1UkFZVXItMkp0ZGxncWZiUDFBUXlQMmxwVWhLdDFWVHRBcXRDdFV1SGxIUFpCaW1LZzI4NHk5NENpY0tqd01RN2k3eUpsUWU0VS0xVk81Q1pBQUk1T2xOcG5OaHpha0p5ZG5tWDVjTTNCVU1QVVlWSDJWelcyUFhvZXZjc2xWY0pxTmlvSFY4aW9ZS2tSR2N5cUhXdGJBSlE4NkNVY9IBwgFBVV95cUxNS1dTMFRRLVlmVjZuUl9WRk5NM3B1cUN4NC0zZVdwR2JZcTFoYTZfbkJVYXB4TEtwZkhrX0Zta2Q3NjJkbmh3ajdQQVdQazBvcG1SMDRRU2VCRjNmVHlnak80TDd0YWFVYkdlYUhSN1VsRkdqQnZIRVAycUdwYnQxc2NuMzVSelVDU1g3aExxTmFJSGYtb2JGTElwVWxYTTB3eUptMnB3ckNmb250WEJXU3p3Y3JmZ3BlRFRQZjNiRWNSUQ?oc=5",
       "score": 0.1
+    },
+    {
+      "source": "press",
+      "title": "शिमला स्कूल संचालिका मर्डर केस: चंद घंटों में शूटरों तक पहुंची पुलिस, हरियाणा से दो आरोपी गिरफ्तार - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZnR2TWhhQXlfTEJFSXFaMElTY3hvVV9lQWc3a2NkRGpwN2swSkNuNlljU1hGbmpwajdrVTNSWno2dVRQUjh2UjJ6NTJZYVkzdmRsVmlKOXFXOE5rSnFmWXRpY2VkNkFtekFDcUozME5Ldno5RnJIS1JIS2h6b29Fd08tdjNTNDZCVGo0TjBLTHFYazVac183UGRENXpPb1NMWGdKSm1xbF9nMm1HVnk4cVRoYkpMSk10UHRuc1k1T0JHSlhBUzd2ZUVrNkEtbzJWdi1YeVdsWVFwQdIB3wFBVV95cUxQYkxJN3Z2aGFmU01RTTdnc1JlWGluNGpZMVk0UkpEVjJFeEJUZGp6eUtHQU56X0hnWTZiOENpd3AtSUhIdVRkZTBfTFo3Q2RoYXlXRkMxV1VXaTgxMjdoREtwMDRsaFgwT0RQNUE2SXZoVDNwenZYMHVjRWdOMS00Qmgza3JBRm5sUGJBN052Qy03TF9rMExrS0hiRHMxV2F6dFBoeHVZelpVWXZBSnRiZExvTWNRMVJ2S1dVQVpQNm14aDBFT0pGNGlWZHNTQVpVb3IweF9hbjZCTkQxbVo0?oc=5",
+      "score": 0.2
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

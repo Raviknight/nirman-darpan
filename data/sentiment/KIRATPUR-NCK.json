@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-01T08:48:22.885Z",
+  "updated_at": "2026-12-04T09:52:07.257Z",
   "project_id": "KIRATPUR-NCK",
   "press": {
-    "n": 14,
-    "positive": 9,
-    "neutral": 3,
+    "n": 12,
+    "positive": 8,
+    "neutral": 2,
     "concern": 2,
-    "avg_score": 0.164,
-    "avg_magnitude": 0.4
+    "avg_score": 0.183,
+    "avg_magnitude": 0.417
   },
   "youtube": {
-    "n": 11,
-    "positive": 5,
+    "n": 12,
+    "positive": 6,
     "neutral": 5,
     "concern": 1,
-    "avg_score": 0.264,
-    "avg_magnitude": 0.473
+    "avg_score": 0.275,
+    "avg_magnitude": 0.467
   },
   "overall": {
-    "n": 25,
+    "n": 24,
     "positive": 14,
-    "neutral": 8,
+    "neutral": 7,
     "concern": 3,
-    "avg_score": 0.208,
-    "avg_magnitude": 0.432
+    "avg_score": 0.229,
+    "avg_magnitude": 0.442
   },
   "top_positive": [
     {

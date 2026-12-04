@@ -1,20 +1,80 @@
 {
-  "updated_at": "2026-12-01T08:47:16.464Z",
+  "updated_at": "2026-12-04T09:51:02.997Z",
   "project_id": "AIIMS-BLP",
   "counts": {
-    "press": 99,
+    "press": 143,
     "gov": 0,
-    "en": 44,
-    "hi": 55,
-    "total": 99
+    "en": 41,
+    "hi": 102,
+    "total": 143
   },
   "mentions": [
+    {
+      "title": "Bilaspur News: एम्स बिलासपुर के फिजियोलॉजी विभाग को राष्ट्रीय सम्मान - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZDlhM1I3SzVXY1dVQUFaNWIwdzQ3MHhJSzJDTzNLLWhNWHlCd3A2Y0UtWng1WEFUY21qMEVNVmNRb1ZoWU5sczBMMmVlZkNELWZhdUhON0lTY2hBS1NyUGQ5V3I4emNMdDNON2lCTzA0a3VONHJsaTQxN3ZWajc5b1VOSkdFVmR3T0NXOU92NkRsOGNZNHFON0ZDWFA1cnEzTW1DbTFSTUdxemw2Wkh1Wjl1U2k4cm44T2tOYmtIeGNFZWJ6dHdma2dUWXBuVGpvRzZXMFJiX3F0anJTQ1V0cjJCLUppSTdpcDVFVEV2SzU4NlZJR1V2ddIB_gFBVV95cUxNNlowdXVWdEo5QU8yTmczcUd3UldDVDlocWVZWnJIdnJZVXN1NGNCUzc4YWdUWmJyOGg2MHJkSXZ2Z3BTSm5hVFBvZXZzQWtEUVJnSi1PR3dsZnNGakVFN2tSU29IS21RZ3E0MUxxTmdZbUZRQUdyZzhNU3pRZ3Y1bDRTWHhQZGZHb1dEcEhCWmJ0azdiVkVOQnFqX2I4OVE4Q19KSjlCNlBadGNwVzZEZWJMdnZna2lYSm1OZ2dtakJLa2p1b0FGTnFycmdlUGk3OXU3Q083UU13eHlyR3ZjNndkVDI3SlVzTlB4S2hQYnoxN3FQMjluN18zdzFRQQ?oc=5",
+      "date": "2026-12-03T19:20:27.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "AIIMS Bilaspur"
+    },
+    {
+      "title": "Bilaspur News: कार-ट्रक की टक्कर में एक ही परिवार के तीन घायल, एम्स रेफर - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNR0Y5bDI0cVpnR0p1dHNhZ0ZPNjdqb0Zuejk1NGQtVnhlc0F1R1JCbG50ekZvcVh5Nlh6c2s1dHo3cFB3X1hta3pnNllJcUI1V21nVHlDc3BnLXhaaW9pWm02NDM1TFRlejFTX1ZTU25YTXVRZEVVTFdUMFlMU2l1ZV80Y2hVcGN3TWF0cGJXVXlDVlh3ems2QVl5X2o2RHJaa2ZJX0Rpa0tEaUYxXzFXVV9PZDJoUXRiSzE5T2pXWmZGcWlnay0yUWczMnNtZ0FJTjAweUFwMWFsNkV2MkdFTVJ4eWRHT0YxS3VPV2kyNWk2LWNGZmkzc0NEdUZHZGN5LTh6R0U2VGJTdHpPRFczQ9IBlgJBVV95cUxNZ0JHbS1PZS1nd2tJVjJBU1U3cFJHT20ybGRlTFRZZ1JxSndkZTZwS19yN0dlTXZXOW1fMko4ZG4tb0t5cjd0cm92cVFnZVZSYUV0V0p1aVdqMkVZMng3cldJRDE4WGg0SzdPbkRjSHpJX0NLeG55NklfS1NBX0pwZVNKekdwWHZRbkpVNmR0WExEclM1NkozUU5Eb0pCNzF6dEV2SFYyVWI5Zmp4dktVTU5UQzRCR1lHNWxvYm9qMzUwd0NiWXQ4M1RBT2RlVGNSWWZKaDdUVm41MkVJQ3EtRXFTTmlEb0Q3eEE1NkpLb3JhOWNjZWZQbTBOX3ZoWmdBekVHd2RWZVp4M21sUEFkbDcyUUthUQ?oc=5",
+      "date": "2026-12-01T19:08:23.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "AIIMS Bilaspur"
+    },
+    {
+      "title": "Bilaspur News: एम्स में अब थायरॉइड कैंसर के चार जीन में म्यूटेशन की होगी जांच - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPM1BGNHlOWEhZOHRxMFBkS2JWM3NWemtBRVAySVNoZ1ZlZWVUYUswZDV3aWczYloyazBEd0Z2OVgtd2J5RnVXUmNkaVZPNmNWYWFvbUt3XzRDQkZsbGFienJzNlVmWkZIN3F6T3IxS2pfX1dkTVAyQUMyRVRiMVlSbkNrZ1lvUURpMVJsUFR3bGdsdG9IY2RpM3ozNDFBUkZnYlNnTHdwbkVYeEwwREVRcm5WMjVlUC1FWHg2X2Vqd3B1NHhJUklwV2pSRlVaMEMyS3EwVzdkTzQ0T3hWTkRfVjdDTTRkLU8xVGNocThidkI1dXpEZFh2d3ZyOExXblh6Z3h4Z1cxQkt5d9IBjwJBVV95cUxQMUF5d0tvZlFJN3I2VGd2TnJUekFjY1ZSTlB5cDgzSG95eDl4RWY0RHNHdUp0dnhPQUZDS3EtNVlmTS1RT1JlYmxpdWZzRFFOdGtGU0hXWnBjRmN3YXp3dkNGS3JzbXYwMklpQlAzdEdLSG1fbVRiTWl0YlB2clZZaF94cjRWWWxMdlRfZ3ZHYW01REFsV3BPOWFJTGpnaFNDdGl4ZG43MjdEUk5aMTZVMTR3UnNvZjZsUkVSWnppb3FzQmFkdnh2Y0ZGSzF6bGNabTJkZlpOVmkzdHpZNWQ5V2ZONHJCNWZuQVg1aVBEaUxSM1hmTl9FRm5udTYxZU8xN2JjWWxuRENhZFJlaHJz?oc=5",
+      "date": "2026-11-29T19:00:23.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "AIIMS Bilaspur"
+    },
+    {
+      "title": "Bilaspur News: एम्स के आरओ प्लांट में लगेंगे 12 नए फिल्टर, डायलिसिस के लिए पानी की गुणवत्ता होगी बेहतर - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQb0REcHVGVHNIcjRNVXdsRy14Y2ZlaUd0R3NvT2dtQUdwMEw3ak9WLVpoS0NCVmdEdENudjNBYnh4TG5nQk1uNGs3QjdvckV1aXdQLVZLX2J0MjhfY2NLbVFzUTB2WjBXOGhHUEVLMlE2Rzlack5JSlRjUlo5R1NrWnl3ME84WklwLTBhamh5VWI4SG5LYUV5eE5aNktyd1ZPUGF3Wkh0ZzFmZy1ta2FTNWtVa1E5cmI4QS0ydVA1X1h3ZDhUVHFlNUJKTEh6RndvVTZqaGZQbUpIVFpLckhRUGo2dng0cU54VWdWekVlOGIxSkRUTVRRSGlHd1JvdmJDYU1oZlI0a1VldzBaX3VETkplZTh0a0RF0gGeAkFVX3lxTE5QczBvNzZFTVVobXN0NkZmU2tjQTNDUU9WU3gzb0gxNHdITG1LZjdsZ2JKRktqZTk5b3E5SmhhRGlMdHNSWVA1azk4MWExTlhlS0pKM29Rdy1Idy1fRjBqdk9Da2hZUUlVQTBEd2lfZGExU2Ztb3lvQlpHdm1KQkt1djhHeTl6Vzd1dXo1bzBvZVF0NUhrS1F3RzFJZUs2VllrSlB5SnQwVzJidWtTRmI3cmdTOFVITUs4cjYyc3BrWTBoVk1HcEoxR2VQY1RkeHVYT2E3RGZMZ3NXSEp2S1NibmF4ak14YW1qZkVLaU9rR2w0X09yV3NyVXctMF9oN3pnVWUydGdBbTI3Tk4wZllGd3FQaWh3cnlqVkV3cFE?oc=5",
+      "date": "2026-11-28T18:49:22.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "AIIMS Bilaspur"
+    },
+    {
+      "title": "बिलासपुर: एम्स में फॉरेंसिक सुविधा होने के बावजूद सिविल अस्पताल में क्यों हुआ बच्चियों का पोस्टमार्टम? विधायक ने उठाए सवाल - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdW1VMWktRXBRTWg5bmlyWlhnMERCX2pTcm9hZ2NZamZsdkFjX0dDUDUzVDR1NlRqS0NfRExfbEhmUDlPa2VDelBvODkyUzUzUkZ6RkdCYVpwZnMyM2dMMko5QWktNndNaW15TjhNSzJPbjM1Mlh1cVZJeUxFVWw5Y05XMnpGMFlkdVZ2R2VlZVE1dGxyekNjaFZ3WXgxVFV2alBUa3FMM0tXdERXT0ZDLTY0MUpCX29vUkdmRzZ4ZTB3ZGplZkd3cEtkdTVibG5tTjR5VDVNT2tXLWxJZFHSAeMBQVVfeXFMTXRnTDNDWnlpbVFyZWhkd2dOS3RFd3EzRVh6Q0lyQWpJamVfcHk0WjY5MzFXX1MyZ1plb0g1M0RyYWd0M0oyYU5rZlZOVDh5Nl9UR0hPUVdBenhfdHpoY0ZHQnV6eXdDNndlSDVZbGhMamxpU1g5N3BvWmtXN1djNEZ4V2wtSVVvdGpDQ0gxY1E5MHdPVmN0YldZMlQ2OW5SdGdmR1hYOFJQWGdTRkJkUFhrbkpvSnNkZ25zZ0RMendBQVV4b2hGX19HSXltRHNSaFpQSjNUY1MyOGNoaVJEeFpqbTg?oc=5",
+      "date": "2026-11-27T10:13:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "AIIMS Bilaspur"
+    },
     {
       "title": "एम्स बिलासपुर में पहली बार ओपन हार्ट सर्जरी, इस जन्मजात बीमारी से जूझ रहे 11 साल बच्चे को मिली नई जिंदगी! - ETV Bharat",
       "source": "ETV Bharat",
       "source_id": "google-news-hi",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOemh4RDJWd3hmM2x3a0FscWIxR3JGR2ZlbVQycEVaRldoeTdHZnJkSEktVFp0YklmangzbWZMZm9ITkJmd1RYblByQnFGTFRyNEQ3RnpVYVdBMzJIbkN5MVcySGRiSFBTZ080T1N1c2hKWmtSc3N6SDVmUDkxcGdmdTI0YmY3T2hYbkQyU2Q1dEZQMmphS3M2VXo0SnlfVnBXNWtZOFNsZVVCU045dG15T3RGUzNJLWlJalpyTlVfV3BzekFETWYxVnRjX3ZFM2gxR05qV3F0cVpQUlhiTG9iREJtSFhvcGPSAewBQVVfeXFMUEgwRkl0NVZwWGRiX3ZXX25WLU1jeDRtQk1SdVJYbmtoYlVWUVI2VmFra0Y0c3RPRnhkNi1oR0wxYURFYVo4ckhLMEVkRkhtUmxCamZ0R2ZtQUNBbHJwa2F4dnluNUVKQ3I5NFg4RHM2Z3o2WmZkdkNtM3FmemtKLXdBa2MxUjlCZlNybHRwV2VaWGIyeUF4NGg3cUNqZmYtc2lxSlFWQ3BzeDB5cmVWOXdHczJEbGVSakZYZGRURzF2dDJETnNFRlNhbG5HdzczNndFeEk4RUZ6bzU5UEw1MDZTWUE0UjM3NnRHcW4?oc=5",
       "date": "2026-11-27T04:06:36.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "AIIMS Bilaspur"
+    },
+    {
+      "title": "बड़ी उपलब्धि: एम्स बिलासपुर में पहली बार हुई ओपन हार्ट सर्जरी, 11 साल के बच्चे के दिल का छेद किया बंद - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeGNNeW5fQXkxckw1TmlhYnFUNXpKeUlzRkh4UGxNVDVKWXRsdnRoYWg1d1U5U3NTbDNBaV8waHdyd2FSWlRYVGVVZ1pnd3k5MXgtMjRkRGg5eEVfOGxFampRSkRaTVhwNnZVamRTOTUzRV8zUjB1dmxPREtYWU9uV1NTbldUZzBpNDBJWi1RWVNTTTlVZlQzR1piMEZ0Vm5Ua0NFTnJHTXY0Q25WRUtOS00xRnk0SmJLZmk5SENIbE1yOExBZzFIdnJHbE54WG5LUFJKUjZmeFNwUy1TUk40N2ppeWIxLUXSAewBQVVfeXFMTmxqRHhLYkxuV1k4eDQ4MDZFaFYyb1o5Yk1PYzBNRlM0dDgxTnA5bmxmRDVPM1lqSjVpUzBhT3Ntb2dhQ0NWVDhfY0xpYnBzc0VBSzRaa0h5Y3M4aEcyVU1naFAxTmpTQndDeTBrTlN6TG9FWDFrWWdFYUQtZTMwblprMUJtLU02dlZGM0d4WktrM2RncHVuYS1ReHlvM1JPUHJPSHNvZlUyRC1TdDJ1OFJfTWp4V1BORnc4VVBiM2R1YnlDLW54dGl4bGNEYlBfbF9EMjVELVVlMXhnLUZtVWNkZVNOS1lOSU1iaUY?oc=5",
+      "date": "2026-11-26T15:17:47.000Z",
       "kind": "press",
       "lang": "hi",
       "match": "AIIMS Bilaspur"
@@ -30,13 +90,113 @@
       "match": "AIIMS Bilaspur"
     },
     {
+      "title": "Bilaspur News: एम्स में मरीजों को किडनी रोग और बुखार से बचाव के बताए उपाय - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNSGNsUzNVMGE3eHJuNU5YdjVWcVBlVDRQa1N1by1jaWl1M3NCZ1dUbHlMTG0zT2RIQURjMjhpTEVpenBtRzgtenFEX3lTb2VwQzlweFdwQmdfMURQOVU0VTJ2dndvU0U1SkowMmx3V2FTaTlYUDdQOUpucHpCZm9jMUVId3FwQ3RnSHFMbnBXMEQ2bVBhbUpWUjdrWFRLcm9OTHNicjRfQUIxUlk2WEVDTlV6R2hjdU5JalFUWEZJREpqWlNiWjRXTmtzN1ZNTmpXV3VxVnlNc3UtazhsOE9BaWZ0d0dVS2tMR0xaM3pnUC1WbTdLN0xaaUd0XzZZZENyUUpINFhYazFBTnFwMmZkeNIBlgJBVV95cUxOVjJMd2NNbHFkS2Y0WjRKMzNOV2REYlFWWmt5UDhWNXRXVGpVZGZfYmVNV3dnM25NbU5sSVJkTC1fVUd1Snh3QnpyWGpIWDVTQzN1S2MxZnFxQTdrekE2R3JiejNxV1pFa2l4T3pfR01TeGptbC1YSHdBYzF0cS03ZjN0U3lkVmQtcThRTVk4YVh6VU9taHhlbUpndVhwSklSTWhXV05yblBRLVlSNjhMbTMtbHdxSlZXc3lHTWhrbTZxbjNoZjZtSzAwLVk0bDlhd1E4QUdZcEoyVE5XeTQ4N0xlYzVUWjAtdG9SQ1FheklxVm5kMWdmTkFteUVJR2VFRW5JeXBCWWdEQ1BoSEhVNXh3dW9Mdw?oc=5",
+      "date": "2026-11-25T18:54:47.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "AIIMS Bilaspur"
+    },
+    {
+      "title": "Bilaspur News: एम्स में डायलिसिस मरीजों को मिलेगी उन्नत उपचार सुविधा, खरीदे जाएंगे 600 एचडीएफ सेट - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOV0dKSV81RG12Nmo2ZEY3Q3R3bl80aXdxckNxRjZ3SmVPTmpSdnpiamxYZFBjdG1QMzc4WHlKSk9fb2R4Q2Q3QUFYYWdpbmNJM01VSnFZbmVKcVVEak5DYjBpMWlmcmhlZjJWS2FrdE45bjNsQTFoWjAtNnRla1N1S0Jaek55M0N0eFpaaFcxcTBLaGdpN1ZFTG1vRTFPSmN3UTI1RFJIZEFBVEJXQjN3THhNYUFMNVNUVl9DdWlKcFJpRkNhLV9HNGI3OUxSeXlxeDgxRHBhNDZTV09ycHktLVJRWVF1N1FLbG82YURseVVudjBLQnNpaXVtYmFHT05YMUZmYXdIeVBUaUlKbVpnMmxEVEhQY0pfSV9mSDM3VmtWb1VIM2fSAasCQVVfeXFMTzJoZHk2dGJsTFNFYldjeWZwQVNPVEhVT1VaOTlfVmZianNuNERFZkVnc2NZcFVXaUlsT2g2WWJBRU5rUHQ4ellmMGFscEJfaE9KRjg3SE5qcW81V0VwY1VRUWlMMVhyS2d6X2ZqUXlKMDg2XzdlZkhJTnVTUFRBUDRTaXQ2NV90T3FURUpTSzFObkFXNllfTENXZ0JDUmVnUU5JQ3RvZEVxQWJ6MWhjSHp3RUlOY3VpWjVYUG5ISFY5MEF6QTJ2THROZEROamg3QTdwV0NzbkluRzVYVjM0aHB4R2xkQktVcnl2VnMyU1dPd1JmUkFqQ1RvOWJxRVUydmRCU1hOUVZzaU5oRlRIS3RYejByV3dfYW01bTF2bi15THBjNFEySDYyZUE?oc=5",
+      "date": "2026-11-25T18:51:50.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "AIIMS Bilaspur"
+    },
+    {
+      "title": "Bilaspur News: झंडूता से एम्स बिलासपुर के लिए सीधी बस सेवा शुरू,मरीजों को मिलेगी राहत - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQdjRmY3hTZE1fNjU5bVUtaU5qbnkzTkt2YU84SUVRTXBrU3ktbUQ5SUdjV3VmcXlEcURUS183TV9VZ2pBZ3FkTHRxQzZVSnJnc002aDk0QWpSd3ptVTIyd0xqNXA1dGJyWFEtbVo1QzREcEZRZ0s2SjdJMGdFYVE1a1l0d2RGV2pyN3A0dERMUklRYTV3eHNidDVHYjNIS2JsbmxsMEVpNTdvdm1IVDlqVVpVczBoNExYTDY0dl9CZFIyd3VuU19NZVhLMTBMdXRTZi15Z0pDWjhsOGdwNC1rN2ZTaUEyNWIyeHl2SXRKVHdrM2h2T2F4bk9HcUVHOTlzd2JOaDlaNjFvZ3I0bHhjYdIBlgJBVV95cUxQbUtrcjE1dkVOZnUtbWZyTlZsOXJoV0ktb2RwNURoeS0zQ2dOWTJqYTRnUUpwRUY4SzNDRG1xaERIUllfUkxUNWt0bktIZ3dZNFdSLWwtXzI3dnNVSFc2a2pLSW96akxDbmpiNGxwUHJKU1g0ZjQzS1NkRFBKTEczVHBicVdlNks5bFVCQ3VQUXdpbXVsLWlDM3pDaHBfOHd4UW9ZdnZmQ25PdG9YTHZBZ1h6WnpPYmd5bGpaT21VWEtUdUJjMVJFOVhsTWxpcjNoRUNkMUcyQmdDRnlqSVNhbVNGaWZJQTcycEwxdy11enF3X2MySTYyRDFKTGJfajc0TVJFVmpTcjk4dnk4cW5IcG5WR3RwZw?oc=5",
+      "date": "2026-11-25T18:47:38.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "AIIMS Bilaspur"
+    },
+    {
+      "title": "एम्स बिलासपुर में फैकल्टी पदों पर भर्ती: 2.20 लाख तक मासिक वेतन, 14 दिसंबर तक करें आवेदन, कौन है पात्र? - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObVd0UnRzQ1lPY1hKZUVycDdTbUZDYzFwMTRKdGEtd0RJbDB3OFYyN0x1azZiSGtXNV9LanZkUzR4amNsMnE4MHNnQ05nYlBQZC1IaHlrTGl5QlExNnZQY0sxYnJ2MVFwdVA2UFFGbGdTV0NfTjhqWUhOU09QT3Z6SVhMSWprNUxtY1BpN212WUxMUWh2TllaOEplNlJBY3lLRHBvU2xNT2JmRmc3YndMWUNSVlhXeEswckRJRzhhWm5PeXJTcFQxMkZPWWxUTXJLWW4xdDhPTVZPVEh4eDREenZUZ2NTNVVxLTczdNIB8gFBVV95cUxOSHpTYkpxdUtVVFl5M19OTzdFVVJUd2xfX09iMTBzUTZ4cUlPVHFtMExXMmJiVXFpNzFYYnk0akhFVWVDSGtsaER4T1d2VnVDZjFRaGNrR0Y4WTFwQzRJbGFaaGhVMTBUOFpkNkVFdmlGZndyblBTZWRpcy05OUdjZDF4UDZ3YnNKbEMwY3hIdXlhdm16WkRHcnhyb293STdQb1QzS09qbjVzX1J4TzNrZGJSdHhLcG82V2x3TzEzREpYd3hwMGloV1RsMS1VMFliamR6ajNhSDRMTmNnejJvRTVPSlRoaU5jbXlHRzdIVFJFUQ?oc=5",
+      "date": "2026-11-25T10:35:16.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "AIIMS Bilaspur"
+    },
+    {
+      "title": "हिमाचल: झंडूता से एम्स बिलासपुर के लिए सीधी बस सेवा शुरू, मरीजों को मिलेगी बड़ी राहत; जानें टाइमिंग - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMk9tRFZwcjhsb0x3ekpuVHVQQU1KV2FpYkgzZEtDTHlyVjRRS2RydW1QenQwRjlNOWw0bEdFTE8tVjFqNnNfYURUT0NKeEN2LUVYZjItUHZwLTJFUWlPQ2Voa2I4SmdlVm1PT19ycUJfYlRmbkgwR1doNjlUUDEwZVRwYlFGTUF0VmVyZk1tQVhHT3RMTS02Yjh1aDVuRTJOdTBpNjVFYjU2RnU3bGNfelZMV1dVcDM20gG-AUFVX3lxTE92ZFNYZ1Rram84N2N1MDA0T01WU25TT0Zmd0tTcW1BZ09hRFYySlpQQ0VsR2VnR3RtaXh5MU9lemlCSW9NZVBaNl9wRzN1NjB2OERWY2dIUWpBc0NES2U1dUU4ZDFZVFIwUlUtRHBYZkx3X09iUUxDWkY5S2pRdHp5QnlkdzYxalA2QnlwcFY4a1pXYnJqMlBMMGE5bk15ejJNTy1QaFdDYVJCdFZYT0NlanlITXVaMkxzTHc5dHc?oc=5",
+      "date": "2026-11-25T05:55:38.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "AIIMS Bilaspur"
+    },
+    {
       "title": "AIIMS Bilaspur Recruitment 2026 – Apply Offline for 73 Professor, Associate Professor and More Posts - FreeJobAlert.Com",
       "source": "FreeJobAlert.Com",
       "source_id": "google-news-en",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWFFqalZSdVdvcFlzMUpGQkNZZDdZRmp4eVpBNVdnXzJwYnJMeHJzb2wyRk8ySjBLQktiS0YxX2FyRUFubHVLQXV3dmd5OFF3cGNhcUNOZGdLeTA0RW51RGxCVHQxLWVnREtsVTdsVFdTV1ZwRGEwZjNBQ1BxVEtfUlg5QUNKQUczdnIyM2FGSGNxNnlwSExqczllTGNPeDZwTHlsN24ySGZqV1JwN1NYd1pjOXJvVFB3QTlrVzNkdGwzTXhEUFg4VXVNQkl1RC16aV9xTU5lTzYwX1E?oc=5",
-      "date": "2026-11-24T07:41:54.000Z",
+      "date": "2026-11-24T08:00:00.000Z",
       "kind": "press",
       "lang": "en",
+      "match": "AIIMS Bilaspur"
+    },
+    {
+      "title": "Bilaspur News: किडनी और फेफड़ों को प्रभावित करने वाली ऑटोइम्यून बीमारी की जांच करेगा एम्स - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNMHRoQ2w4SHFGdUpac3JhWXBQLThValczOWhCVkg5dTdmN1d3cDMtZlZGVmdUcHdmd1lqVUhYY09lQUh1bm9BM0w3XzlKWTdLMzZaRXMtbUJMZlg0TlAxdG9JOVJZNl9KWGhOektub21hUF9YMW1CQ0diNWtDNzV5Q3o4cFVTTjJCcDNRaGJWRHh1bGUzQjlaRTJNWGQ2cTk3MHBiaGtSNmFNanVmREV1Q3p3SFl5TGk5MllfcDE5RTY1OWRMcWo3WDdWaFVSSzJoaEpVb1RjQ2J6Z05ZLTVFV0syWnRjQzNSOFhxSm9MaHJLY05kd2hpMWFCU2dkR3MwWk0zcll5VEt3d2fSAZACQVVfeXFMTXBLcjZjVjRFd2k0MHpLTjR3RlVxU0pOVzRhUDJxbWx2d1BxMUhXZ2hyRjY2U1UwSnBBY3MzU0tiNmxVbkxKekZHcTVLb2M1dEs0V1FwZlQ3aTJGSnE2a1RvZnU1NHpPRm9BWFhMdEhyOGpWcHFWVktHVlhaSHc4eGo0YWJPb2pCV1hXclhfXzlBSFBlSEFra3ljQnNla1E1VWdnZUdzWUtjakNEQXVDUXZmVl9qc1drTkdEbzQtZmlBS01zTU9FZFByN09uX1YwVTRUU1pCUS1jTG00cnRHelEwSVNidGpqTTc3dHZTZVl6SDlOMHVsQWxxMGhzaDVBdXA1ME5IeWtWUHJFYlAybUc?oc=5",
+      "date": "2026-11-20T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "AIIMS Bilaspur"
+    },
+    {
+      "title": "Bilaspur News: एम्स बिलासपुर खरीदेगा 600 नए मेडिकल ऑक्सीजन सिलिंडर - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNelJSS0h2NV9MWjJ5Q0tSYkFrdGstWXFRZmRvQjYxMGUtTFE4TjJpSU04cUp4d2lSUU15TlJCUjVGcUNWU2w3bjlsdVNUVXlNR2M4M2NUelFMNnJ2X1E3YThRRms1QUVNOFl2NmNmVk1oa3VzQ2VJUDY2WXV6dE9zTU9FM0lIandTWDNSMlVrY0dLNko3Q3VFc0Q1d0xIbnNuejl2RE1SMm1OWkV2MFh6M2dqVDVFakNoT1RUdm0ydlk3MFFBNHFNckFVQUNIaVVIRDNBdGluVV9kLTd2dE90VUc3TUhKVDFNNmNmOXAxSFJIOVnSAfgBQVVfeXFMTWVTVjBMbVBld3pnTUEwSWdlc256WlM1ME9pYXBEQWxVZWVjcG1qbXlQazBuTDYzSGdFYm1jTXZrYWNwSG5PeEZMTlJnalNxTmxyNTE1bkpjYURRelZNRThiWVlUb0RTLVlwYmNzYUZBaUtjRFRNTUhvME1BRHV2NGUteUJicW4zdVFIRjZmQWozOUJ3RkgtN2QzOUlEaXdhejVSSkF6dGJTWkR4TThyWkw5YmlHQXNlZjRVczFPNndZMk1jX0szeVFJczJTMXRGWTM4bjFwLTEyZFh6TXJvSGc5YWFOMEE2MndDWUE5eTlKY3NlSENUUUc?oc=5",
+      "date": "2026-11-18T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "AIIMS Bilaspur"
+    },
+    {
+      "title": "Mandi News: नौ मील में कार की टक्कर से व्यक्ति गंभीर घायल, एम्स बिलासपुर रेफर - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPVWU2eTJZci1LRHJvTlBLYXFUUmthS091SWxWU3M2cm5hNjlOUjBSYzdRam90X3Zhd3o0UHc3bnl3OU5xd1hjRzNsUXQ4S3VQNzQ4Zld6SVRxQTM5aHdTbThPZUt1MEItaS1wZlU5WlBETjhYdjNUUEFFMzl0UmwtTFVBaTlHeUpNcmxRc2prY3lQN3F3eDJfNl9Bb0Y3YW9nOTlNYWd4b1U4bUh2QnhFRGg0aXhld0lEcWhHdFUtd2hfZXdNNTZhYXdQclAxQXlnYjlvT2ttT3UyUmo5RkI2bklOZ215TkNiRkFZempBM2p3azhOQ290SExkMnJjZlJyLXhpcVo4dHdsb1d50gGSAkFVX3lxTE5sdzF6RE5yY3Z5YWhnenl1NFJ5VmlnVnN3eG55X2xENGdJQkdQSS1lRHdsSHc1Y00wb0N3NlZTNFpMRUI5TXVteW9kZ20zMlBQcmNqaXQ4ODZZcXVHU0dOUEwxdFpYaFdGdGc2aWxPdlpsTWNJSVM5SnNkczE4X1ltYnJadjRDdGh2U1RoajBRTkJZZWEwUklRQm9CSjF2eXg4Q29zNGhjRy03akk0aDR0QTYxQ01iQmlnX0pzR25YN25ENHFBQkQ5SnY4RjNEUmZvXzRjMUtDZTRad25BTVlxR2p5UURIQV9kbFZHLVZzckE3Q1VwSmVoRldaT01MSnFnc2ZvQ2FvMnQ5dkJNN21RVUE?oc=5",
+      "date": "2026-11-17T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "AIIMS Bilaspur"
+    },
+    {
+      "title": "Bilaspur News: दुष्कर्म के मामले में एम्स के वरिष्ठ रेजिडेंट डॉक्टर को अग्रिम जमानत - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPYnZYVWxZTmVMamRzMVhMVWpjdlEwbi01SFNFOHphVEctdnZtZG9tVzZyeTdFUFRzUjNOaUMyTWV3WGh2NTNyY3ctTWRaU3ZLOHpNNndSbFJ4QUg4UmZXQ2EtODFESm00OFVKSTZ3TTA4LWlRcE5CeFhxVlRYNzZ1cE5pQ1dRUHVhZndHTy1fUzE3cXBnNk45RnR0eGpac2dwei01eXFiMG1oQjZYX0hpUG5XLXc1UVNsTnl2aDJDUGdwRGZBUUxUZHhkWWhhelY1eERJZDE3cWVlb3lqdmxra1l6RHBjSk4wV1JpeEliYi1BeTlmQ0pTLTB2Z3B4bEF5c083OVZ30gGLAkFVX3lxTE1PVVYzaHVnUDdUUjhIaV9yZWVfcGJsLXU3blg3MVVQSWFycF9hdnNFcHFFcGdBdFJoU2kyNFAyVzFFUVFVUUR6bHFseXFFZDNDYm1ucnVWMHUzVWZKanBzbzVOZ1Z5cDJ3QzRUYjdYNk5GYUVQdWlTaGpCSjEtMF9sZW9oeWxIaTQwSlU4N0tzc2prek9tYUdfLWJzZkxxZ0lCaXA3cTg0d3VQc0llUTlnd256Zm10YW1XVG9LRkd1QVAza1phWHE0NTNPQzBSeWhOUmNMYWV5QnBSd1FOZmlKX2VDN3hjQ3k2U0NBOW9mSkN2cFdXNzVRMU1XQUU3NDh0SnhUdHQyLVdaTQ?oc=5",
+      "date": "2026-11-17T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "AIIMS Bilaspur"
+    },
+    {
+      "title": "Bilaspur News: आधुनिक सुविधाओं से लैस 40 रिकवरी ट्रॉलियां खरीदेगा एम्स - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcS1XVTVjMXZYNVN2emVhbmZsUjA0WFJObXVoUjBIYmZaQXhHcWp0WGxuNTdrU0RUUXBMUE9taXNoaF9TcjR0Y3BYNnJLQUlrXzZnTXVZVGN3Rkg4YlV2V1JWZUxlVjlkRlppSmNINGRnQU81cjRpZkhXdUtjbUlXVmlQQjBuT2FrZEt6WUV4dGVjZzRpaTZmMmduaHpoZW5nUkFiblFhSUZZTk1jYl9VcnFOemhRSGNhYTdqQkwtc0E5dW1GRVFBUjJPcURkN0pjQVVXU0Q1MlhQa1N6NHZxMFp6Z0l5aDU5RUNIRDExcHRjcjJfWnl6bVd5OHJTQmU4eWlFNngtNS3SAY4CQVVfeXFMTTU1WEJDTHVDWVYyY3hkSTRHeG91RzJzY3ZGaGpwdEhaTF92YkhERDVSdC1nSmNCLVg3cWhNNFBmWFVzM3l6UkVDZG5qaEtjY2pVblI4eTA2RFF4cmlTUFpydV9uZWktWEVZQnB2X003LTY4a29meE8wMHBOYkQ1Vnd1ZTN5dVoyd1dIMEdoRUdwNmVrWFNuSG85THZzU1JpSWVDUlNaR2JSUnZOZU1JbzBzcUdZd1BEMlRkTEdyZ3ZVQ293MFRQX0hCanN0cFk5REtjVGNla0NBQUNnaktTT2UyajBpZzJTR25pZGJSOExGRDI2YXlyUkpJMVFIVVFKU2JVT0xIYlZUR2N2ZG9B?oc=5",
+      "date": "2026-11-08T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
       "match": "AIIMS Bilaspur"
     },
     {
@@ -47,166 +207,6 @@
       "date": "2026-10-09T07:00:00.000Z",
       "kind": "press",
       "lang": "en",
-      "match": "AIIMS Bilaspur"
-    },
-    {
-      "title": "AIIMS Bilaspur Recruitment 2026 – Apply Online for 16 Project Nurse III, Project Technical Support and More Posts - FreeJobAlert.Com",
-      "source": "FreeJobAlert.Com",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbDBwdXNuNGZiaVp6NVF6MTVKX0psMF8ybk1BMDhPd3JkMUZJUUpvbnpfMzNVU19GMFJDaXQ4ajZreG1saEhSeG1qLXdqOWprelJMcHZXZ2h2ZDQ1ZmV3NThLUHpOV0RId1h3VFJSOTgwMEdLVk8yenM0ejBDb0lvYnpqTGd6RnZ4S2Z3aEJLajhxVzVlNnJ6dVllclItMXVEam9pU0VUWHNYN1RNUzRKbnF0ZGdHMGtOUy1QcGgyMHUyQV9GOTFENjlxSjJtcjYyR296d3RqcDhmeWVkcGJzQ0FvYnU0dS1IbUtReQ?oc=5",
-      "date": "2026-10-09T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Kothipura AIIMS"
-    },
-    {
-      "title": "AIIMS Bilaspur’s first convocation puts India’s medical capacity push in focus - ET Chemicals",
-      "source": "ET Chemicals",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZHpsNUpucWhORWQwVUNtVjhEdTdxQ1VXcHhRdk42WmlYdmkyX0hYX0JiMFlQYV9CYWlJOGZOc1ZkQklVTTVOZFYxUHdQVjVGTEs2UEV1UW0tTDBCLVRmM2FTU1MyU3VTbk02d0dUZE1vVG03YUdtN2JjR05YQl9vdVBVbGdqSmtXTTlleEFZVmpKdnBrR25ZTzdYX3lRS0VGcjZROS1heHd2OEtVakp2M3dYUVVzQnJZTWJlb2hiazZyRlNsdWtFaWFyWXc4SmFjcUJTUDVvSkVXWm9wQkdXUWtWS3VrSmxKSFRzZTJXT3l1dXhJ0gH6AUFVX3lxTE16M3ZJbW5GOUhaRy12RjdMQlBRdGhsVkRyQXlzcXhWU01ZdHNlWGs4THpsRjd5LTVIenp0NTJEcWZRMzA1NjJZckJtcjlESzlQTGNtMC1GSG1kVGxZUW9ZMTFFandUN29NelhCZ0JFbVJNdE1JMnh0N3FUWGdzazI3dlp3MkJtT3ZsNjhpUEx5VWFfZVpwcDFNU2hENVU0dHRxNEs5OEFqb3JXVTh0cnlNbHBzYTd4QjZQT3AzVXR6Qkh1bTV0bUJQZ2hPMGZIaVpHTVBSSmtNb0xFTzhURDNhOG13M1BDeDNULWc2cU0teXZCZFVTQVBJUkE?oc=5",
-      "date": "2026-10-08T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "AIIMS Bilaspur"
-    },
-    {
-      "title": "AIIMS Bilaspur Project Technical Support-III Recruitment 2026 – Apply Online - FreeJobAlert.Com",
-      "source": "FreeJobAlert.Com",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT2dWcmpnRWlrV2trbzl2Wk5LN0FkcjBKZEY5di05aExFT3doa2dYREtMQ0dXbjE5d0hRODNFdC1hb3l1akFfY3AzeWo1Y0hmNGRjeE45UFV5ZjRWS1d0cHJWRWZEaWN1NVFLbEhYbFAxY1hISHNUajFBWTlLVGwxUWZnVkQxOHFDRWJxRHJkR0lPMFNROXE4UXV4bjIza0Y4dVNqVXBrVEpnWTA?oc=5",
-      "date": "2026-10-08T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Kothipura AIIMS"
-    },
-    {
-      "title": "AIIMS Bilaspur Convocation 2026: राष्ट्रपति मुर्मू ने ग्रेजुएट्स से दूर-दराज इलाकों में सेवा करने की अपील की - Careers360",
-      "source": "Careers360",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTFVCVUU0bUtBdEpnaExhdUZ6SlN6bTAzNk5DSXcyZC05VFZCODNLWl8zdDFRNjF2a3RUUXhUSU9RQXU1VGtkMFFOaHVpdmpMdXI2dWw2REd1a09lZHloaGlxaXdtcWNQdU9WOFV0QTdQTnhrMXJvN1NKcUR4aXlXb3dKOFZ2Y0dEVWhDeTBvMkpXV2ROcF9DbVgxa2IxalEyVEtyaWswZlJ4YnFpUU0xVHExeDlGTDVRX3o5V2tIUDRnWmxfcEx0a09oN2ZhZEhtLUNR0gHYAUFVX3lxTE1XSGpWallZeHE3SjIzSjV6elQ2eEpuT3hXc2ZQYjFyVkd5azdJT01yTWdXc3pBMFZ5R0NZVWZlQm1ETkl4QkgyVmxqdmFja05rc0tQYlM5LWw4RHY2YUllVGQzeFI1RVdFckU5bm04ZTNjRlN4SkJUaWZ1ZEZVdkhJMVpxWWxvWGgyMjZ1MVJ0TFZELWpFVWV3T0ZnOFNJbzQtekRvTzh2bEcyOHk5dk5vS0hRd2EzUEJDVWVmNk11elI4R2pCMkI2a1NVVW9PcVJLVU1DRER6ZA?oc=5",
-      "date": "2026-10-07T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "AIIMS Bilaspur"
-    },
-    {
-      "title": "एम्स बिलासपुर ने विकसित की तकनीक: कैंसर को खत्म करेगी शरीर की ही कोशिकाएं, नई थेरेपी की तैयारी - Amar Ujala",
-      "source": "Amar Ujala",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQd0hzVzdaT2lZQTc3UVFmejVXNTJSd0FhbDJ0RF9aOHpaeXlwZWU0ZmpibHBvRXI0dFlBNFZrcEFkTy1OOGliYjVoTFp2VTY5aTBVX1doQlpzZ0FMdUMxRlhUeUQxVzhYTlRQUnF2REhIVzF2UE9KZHVUMFU1X1htS2lBVFloTDYzR3lvWEtta3otUkh3OE5hSXk5VzI3RmUzem9tN2hjQWFfTFJCbHNLU0tEd0NGOTZwZHBTaHFNd2RCc21tdDVNWXdnQUVmZ2F1blVYZFNTZWRzT2xXX2Y1b1hXVThiQU5rZ3FnWk5kbkdTZjVN0gH6AUFVX3lxTFBOTmtPOFhCZFJGZkg1SnpaVm5fOFV2VWZCeks5RkZfWkF1ZExYakdCRFNGMm1SSHZIdGRrb2JOWENsMkFDOG9oV2xnX0NYZmdqNHVnQVZHek16MmN4UzNFM1JmTDQ1cUF6eFREZTU4VWpGWk9jQURiTGFJTDNzeENhVVhjSFBNeEQwR2kxYzl6MUFCY3Brc0czSG1FbUJkSnM3VGgzS3A5YnUzWHM3OHNMUENzR0gwRmVJTE5SWVVTMWw4bmo1RE02aTBNOHlFUnRaWm5UUHpPLU5rT1g5amd1X3d5NUJRbW12OXdMQTctdk4xT0wtUHdCcWc?oc=5",
-      "date": "2026-10-07T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "AIIMS Bilaspur"
-    },
-    {
-      "title": "Nadda Sets 2-Year Target For AIIMS Bilaspur, Says Institute Must Compete With Established AIIMS Across the Country - HimbuMail",
-      "source": "HimbuMail",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2xhdEY1bm92YlAzN1RtdXE4aS1jYW5tZEFWQ0NwS0Z2eHdNVnVTQ09ZcEF4ejlKYWZOblRFQmdHMTZEWG9BaEZSSE5jZ2V4N1lrTGNBaGt1d1ZYSFdiTjRaT2tPS1ZyMDk0di1XR0JvZDZLYmlhcFRjcVVJV1Zpa3RlUDlFZE1Ud2g5cVc2OE9sa05yWXo1aS1CRTRpazU4Tk03LURxd1pYdm96bmNEWWROZjlmdkNoRDRNWWZqemFQZw?oc=5",
-      "date": "2026-10-06T08:18:06.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "AIIMS Bilaspur"
-    },
-    {
-      "title": "At AIIMS Bilaspur convocation, President Murmu urges doctors to embrace sensitivity and compassion - The Hindu",
-      "source": "The Hindu",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVUhYZzdhSkxRMXp1ZkFrMFJ2ejV6SDVCOHVzcE9QVHR3YWllNjlVUGFwWDNfSUN1NFFWcE1aMTlSWDhMQjJudF9xZldPNlRfMk1vQ3dHcnhzamFDN2hHQld3eHJVTmhyNWZ2YlUxSDV1aVVDZ3lQQ3ZzNy01eGF0eDRfMGc3UWpqWHYyeW5XUFpMZzE3cENhWW51ZkZzQnhKZ1MyVHZEM01LSnBPcC10emp0ZUF4S1RwMVV6M0JTS01TaHRPVGxlcTRiTDE3ZjZkTkRfNEVWOWhPMjhXQUszdV9LWmwxQW1iRXBCUNIB8wFBVV95cUxPOHkxckdfdjJnVTEtdnVBLXdROHZoWlVEYUFJZ01VV0JMUkN2MFZWUENYVGM3ekVRS0hqWGpVNHhkVHhYZWpXd2pOVmlIelgzNnk2M01EZUFUaUpFLTJDVE8zei1jbjNoTnVtT0V4bm5UX2xHZHBKRFBpaFdwcXdORTlxR0pJUkU2cmVETzBOaEl0Y0F5YmVXaHJXbFFqR2RJaUFBeVJjeXhqVTBVeWk5aTBLRG5kQ0ZhTXh2b1FHbXF3WWpfU1pXdWJCa2ZodWxPSzRuMEVrTVh4Zk5GSGFmUEtES3doZVozVXZIc2JEZFptX1E?oc=5",
-      "date": "2026-10-06T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "AIIMS Bilaspur"
-    },
-    {
-      "title": "President Smt. Droupadi Murmu addresses first historic Convocation of AIIMS Bilaspur in presence of Shri Kavinder Gupta, Governor of Himachal Pradesh and Union Health Minister Shri J.P. Nadda - www.pib.gov.in",
-      "source": "www.pib.gov.in",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY0hsMjBoUjk1NXNUbFRBUnZDSnNyNHNRNlFaMWxuazZQazYyRWNxamlzdG4xZjczZTFwOEgzQVc2eTRsSXRMQ0tSdkVCVjBNNHdpNGN4TlNzRXZCU1Y5SlZHa0VVbDZTbTlFaGFTcUJaLTcyZDhYYmp2d2s4bU5mbg?oc=5",
-      "date": "2026-10-06T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "AIIMS Bilaspur"
-    },
-    {
-      "title": "President Murmu confers degrees at AIIMS Bilaspur’s first convocation, urges graduates to put compassion first - DD News",
-      "source": "DD News",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWWtlYUlJS1ZSdF94Qi16TWM5dExRcjBERVNTMVRqRWRiYkhtUEpiZm1BUDkxQkpWdV9rZmdpR2Qyb1hLWmhwLVpCVnUyeGdxUHBMVmMxUk9kNXNlcmlpc0FIVjJYZzFxM1BReDgyS3ZBTFJJVnhtNHZOSnQ2bzRub1phWjZlZFVrOEZ3Wmd3anZXZjZva1ZnQWFzNVhDbU5CYTBIdHB6cU80S290bDZUd2gwOU83a0hPWUU4S2l5aXpvcjJZcUMwQmY3YUV1bG8?oc=5",
-      "date": "2026-10-06T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "AIIMS Bilaspur"
-    },
-    {
-      "title": "President Droupadi Murmu graces the first convocation of AIIMS Bilaspur in Bilaspur, Himachal Pradesh on October 6, 2026 - presidentofindia.nic.in",
-      "source": "presidentofindia.nic.in",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vLWJQM2tsT1JKM0lOejZXVnJYQ1RaQ1h0bm8xR3N4WVcwUGJ0VVlMdVAzM0liOFhjaWc1R3hEaGQwby1OOExiSndGNEV1bVU5N19v?oc=5",
-      "date": "2026-10-06T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "AIIMS Bilaspur"
-    },
-    {
-      "title": "PRESIDENT OF INDIA GRACES the first convocation of AIIMS Bilaspur - :: India News Calling ::",
-      "source": ":: India News Calling ::",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcmMzdVI5UkEyTE5RbWZtTGp3OHNiMFhXdmxRVGl6dTk5alBrYVFVSU10S1JsVUx2WTltNlBFUk91X1JlN09wdWltX1J2b0VnUzVyYWF1eEpMbGZFZTBrcWNuX1hHOWl3dEJuVG9TVVlHV0k4ZEthd1JNWEZDR3ZqQmJyWnhSTkdXekl6VDF6NWIxQ0cwR3l4VURoLU1maXZrXzJzcXh0YkhnMVZERmd4TXRZNHZDZw?oc=5",
-      "date": "2026-10-06T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "AIIMS Bilaspur"
-    },
-    {
-      "title": "Docs duty-bound to display compassion towards patients: Droupadi Murmu at first AIIMS Bilaspur convocation - Deccan Herald",
-      "source": "Deccan Herald",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeXpYR2tndnRPZTMwZHJ6YVFHbW5ELVR0TWFWZXE1amItNXpuUTdVNkxOYW16eTFHb0F3eU4yZDByY2pocHJBMGVMbUN2eFd1QUpPbVUyaXZCYXdsazhpMGp6Rzg2X2wxVVIwSjMwTGlINmh2bUFxMzVuakVFQ21ZTXBCMFAxUURfS2t3bjl6Q18tUzV2cUdDZzg3WURTWE52Ymp5Y2ZpVTFJem5fYUtRWkYtMUxtRXRTa0JGeDc0RmhFeDlEUTdWLUtGX0FkY1JjQkdRSzhUWDhYMERkSG01QkdUWGU5bU95TWhuOXN1Z08xYWc5aVJDWQ?oc=5",
-      "date": "2026-10-06T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "AIIMS Bilaspur"
-    },
-    {
-      "title": "AIIMS Bilaspur Convocation: 'ग्रामीण क्षेत्र में सेवा ही हो मुख्य ध्येय' राष्ट्रपति का संदेश; 5 को गोल्ड मेडल व 89 को डिग्री - Jagran",
-      "source": "Jagran",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTkJEdzM0WTRsRmFTcUpEclE1eGRGbWo2eTFPOXhBbWlhVW5ORE5DTHBJcm1YcHFsVDRRZHlBbG5LS1E4cXlYYlpKQXBPZEtmRTlYMmNFV0R4NGlMZkNBazNpZ1prY0NEQmltdEhxX0dvcVFNUnNvdURmbWZZdjBtSXBJVE5fZXlka1FOcnpodWNTMDAxUGVMS1FSVTRHUkFJSnRzc1hHVmVBUTRQN3QzS1dsX0dwMWpXMU5lWDdydnhyeWF0VTJzcg?oc=5",
-      "date": "2026-10-06T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "AIIMS Bilaspur"
-    },
-    {
-      "title": "राष्ट्रपति द्रौपदी मुर्मु ने एम्स बिलासपुर के पहले दीक्षांत समारोह में 92 डॉक्टरों को प्रदान की डिग्री - DD News",
-      "source": "DD News",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObm0tSE45RFJwcWp0MlJPMFhiM3poZkhWaENtRlRfNElkN0hJWFBLR3lpOVZiX01PVGpBeEVyYUlHdVl1MWVHQmJ5cm9iRXZKUGttMmJiRk9GbEEtd3k2RUFpWEc5V19HQ2l2ZHV5YnJWdk5aNnpIaDRzdl9GN1h4VkQ4ZElpTExvbzVnN0FUOHlTRGRBMGc0aUxNMVNwM0JLY1JBR2NJTE9QVHo2bzNoRnRjMjhLcjM3MTY4OW14aw?oc=5",
-      "date": "2026-10-06T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "AIIMS Bilaspur"
-    },
-    {
-      "title": "President and Governor confers degrees on first graduating batch of AIIMS Bilaspur - :: India News Calling ::",
-      "source": ":: India News Calling ::",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZEJyRmRMemtsQTFtZzZncXVDa2ZrMW94Vk5zZHR3Mnh2UnVVaHpfTzJ4V010aXViR1g3WHpWLVB3ZkNPcl9XbnlLZ1lDQmZzVEl1Vm9UMml4ZzRBRHJhVEJ6U2dIZFZfQXBKa1N1V19SRDd6LXo4ZUpKcGpfNnUyMzlNUkgycnJhTzVYdno0ODBWdlNFNFVKR1ZJM09yaVJqOFAyZlF5aW1FNV9fcHVqczF3OXpnWjRUOVNGS0lOeXozWmlVYThuUzR3LV8?oc=5",
-      "date": "2026-10-06T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "AIIMS Bilaspur"
-    },
-    {
-      "title": "एम्स बिलासपुर पहला दीक्षांत समारोह, डॉक्टरों को प्रदान की जा रही डिग्री - ETV Bharat",
-      "source": "ETV Bharat",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX0ktWGRuZjJaUS1Nb1pDbzNNMHpDUUE5TkFwWHpham96QlMwb1dEdXYtanlwb3hCQjI3S2NyWXFvMFE2dm1rbDIzQjYzeTlNZGp2d1YwbmJrLXB5VmdvSUxpSnlNQmhoeWh0SFpMZEU2amNwa3hQNjFNZ0FQS3VRMU5XN0pEXzJTN0tZS3NpUUZvWUhzUTZ2SU5ickN1OEx5cmtkZGEyQ3lHRVRsX1JlRTNSdVFVcXhJQ0pia1pldUR6eEJhNUJLOdIBzgFBVV95cUxQVTMxR0wtQi0zVkxwci1oRkVjY3M2LVlvWHFOZEZTMFVSajBtTGRnWEpIN1dKeExWOVJBdm03YjBlWnJKc1hyYm40ZjdlamM1T0RjRDVsWnk3MklsMkczbWRqWDJSWmNhajQxMC1JRWtoZHZOekt6ZWJnb1hjOVotQXdMOGZsWHBDdmo0Z3Jac0RJUjdKNXBjSUFiSVBIWjVhTmpTU0VOd3hCbm5wYWpXZXVfd0NmUUIyWlItaDZGTjYxaVlmb0JJVnB5cjJ1QQ?oc=5",
-      "date": "2026-10-06T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
       "match": "AIIMS Bilaspur"
     }
   ],

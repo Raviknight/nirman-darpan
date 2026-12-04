@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-01T08:47:54.650Z",
+  "updated_at": "2026-12-04T09:51:40.804Z",
   "project_id": "GMC-HAMIRPUR",
   "counts": {
-    "press": 83,
+    "press": 88,
     "gov": 0,
-    "en": 40,
-    "hi": 43,
-    "total": 83
+    "en": 37,
+    "hi": 51,
+    "total": 88
   },
   "mentions": [
     {
@@ -14,19 +14,9 @@
       "source": "ETV Bharat",
       "source_id": "google-news-en",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOb2hNYzgyTEd6RmZxUDJMVkk3bmNZWHhpNWdXVGZGa0d5eWREc0JaOGZzb0JneVhNTlhianB5QmNnY2RRWnA4THZGbi1lQ3dhV1lJcTJheWIxSmtfN3JVck9WUDM0SHVCVGxOUkJpTjFGWHNaTXAtZHRYLVlsUlFNempSa3MyYUxMQVRaWUdrdkRKb1drTWRQR0k2dWhiLWx2eFpYUmFVTFVudEZYaHpXWlFrN1dSOHZhMHoyWkpSRHpabk5vdkg4UFZNY3dhUy1aaXU4WllUSkFxVnRK0gHiAUFVX3lxTFAwUGVqTlEyMTZBM1VDXzNjODFoQk0tUWZiLWlkeDdhdWdGVG1CTElralh3cHpaUlZMUkFMR05ta29fRThHTUpNTEdhVDZRQnkxbndMZnlCdmt0WWlvWE9aT3JoWlI1eXAtMWhSOWxFRDBOXzVJQ05Zdl9DSkxpSDJjaDRiZ1Z4amVVdGNadjB3eWMxMUdCUm82bVIwMUkwRzdsS21KeGptM3E1dk95MWtRUVE5Ung1eGtGTWlqZlJwTjdPdTZwaTJyMU8ybHh6b1JraXpFNU1fVjUxZ1VKTHFvYUE?oc=5",
-      "date": "2026-11-20T11:38:40.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Hamirpur medical college"
-    },
-    {
-      "title": "Glass Stuck in Man's Throat, Doctors Save Life - jeevanutsahnews.in",
-      "source": "jeevanutsahnews.in",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZzBvSzJqYnltYVNPZ3ktZUt3Wk1Ma1ZVUkdMb29jSFRaeEpDa3U2Nk1xcjBsUlFRQkthRXVtMlB2bXQ2QmFfWm9iNDNzUGtGeWhycjAxVWlzY2JBVzh5V1ZfYmhQcThHWEJldDN1a0J2bk54dHZ0Y0FNRU9PWlIyZnJnTWRrRkkzTnVnV01ZSVR1Q3JvNHhiSXNZbw?oc=5",
       "date": "2026-11-20T08:00:00.000Z",
       "kind": "press",
-      "lang": "hi",
+      "lang": "en",
       "match": "Hamirpur medical college"
     },
     {
@@ -40,21 +30,21 @@
       "match": "Hamirpur medical college"
     },
     {
-      "title": "हिमाचल के तीन मेडिकल कॉलेजों में खुलेंगे वृद्धावस्था चिकित्सा विभाग, हमीरपुर और अन्य अस्पतालों में भी बढ़ेंगी स्वास्थ्य सुविधाएं - Himachal Now News",
-      "source": "Himachal Now News",
+      "title": "Glass Stuck in Man's Throat, Doctors Save Life - jeevanutsahnews.in",
+      "source": "jeevanutsahnews.in",
       "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNW1yLTdiSTdpS3RxMm1veElhcm5XVGRsRjVMeGU0aGdGZl9DUXhzbHJKdDQ0Vk0wVERhR0NUdlFRZ0kwYkZ4b3FjYjNCLS1MZVNCcEJ5NXJjWm16amhrZ3NfLTRPRUNHTkx1OU85VHVuN20yWGp3MVRFZ2xXN2VhN1RjNHQtX194V21CSEp0eHE3WTZmOG9PcVhKVlpkTE1M?oc=5",
-      "date": "2026-11-14T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZzBvSzJqYnltYVNPZ3ktZUt3Wk1Ma1ZVUkdMb29jSFRaeEpDa3U2Nk1xcjBsUlFRQkthRXVtMlB2bXQ2QmFfWm9iNDNzUGtGeWhycjAxVWlzY2JBVzh5V1ZfYmhQcThHWEJldDN1a0J2bk54dHZ0Y0FNRU9PWlIyZnJnTWRrRkkzTnVnV01ZSVR1Q3JvNHhiSXNZbw?oc=5",
+      "date": "2026-11-20T08:00:00.000Z",
       "kind": "press",
       "lang": "hi",
       "match": "Hamirpur medical college"
     },
     {
-      "title": "Hamirpur (Himachal) News: मेडिकल कॉलेज हमीरपुर में अव्यवस्थाओं ने बढ़ाया मरीजों का मर्ज, बाहर से खरीदनी पड़ रहीं कई दवाइयां - Amar Ujala",
-      "source": "Amar Ujala",
+      "title": "हिमाचल के तीन मेडिकल कॉलेजों में खुलेंगे वृद्धावस्था चिकित्सा विभाग, हमीरपुर और अन्य अस्पतालों में भी बढ़ेंगी स्वास्थ्य सुविधाएं - Himachal Now News",
+      "source": "Himachal Now News",
       "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNWHNTXy11ckd6ckpGZG5hdWlnQVpHVVE1MVRKTjZncW9oTVNwY2hjQjhLN0NmX0dIQWJLMl9mTW1zZWhjOU5YZEtNQ1JBWWstYTlaM05Sb2VYOUtGYWFwWHFkRHlEbG0yMWExUXlxaHFnRmUxU21oRGU2U3ZZWmJCX0RxaE5pVFpLUnhfaUZraU05al8tNGxDRVU2eTRRSE9kNmlMVEtJRW52cmZJNzlJSjczUmJUbWdVSV94OWRPX21aMzhyYnAyOEtNTGJoRjhtb3lPOG5MWWR6TGdXVEtKZWdLUlhDV2taV3huUUZvM0pGdlRWVC03MVBlUVhaNzdBZ3o3NkxYSU1KUUZVSTgwbklhOUJVTTUwVGRmemtSdXdaWTRwb1BwRGR5MGVqSzNwcVhkdEZlblB6ek1NbzRZMHFaeTR2M1cwakNJa0VpT014V01aRl9ZNy1RbkfSAeICQVVfeXFMTk9tUFVWUTZLeVViQlFZVkxxQXZfVFVjNkVqZXRuSHNMbVJsaHhMbTNHVjlIOGZrSWx1Vm55ZDJnOFpuaF9yb1pLNlpaeHVhYVAtTExTeG9pUkZOMGZyNDFWT1NRQWh1Tnp0cjV4Q0JzYUZlMEt2U0tUaExucDR4LTBRdlRMTzlKRGo1aVZRNFVVc0wydFh5WFRKVTJzSDgzVzhBR1FhdGZGWUlLMWVDM2Jic09ma19BbW9fT0JQRDhvZGhFbG1GdzFZd054RHpsSUhuRGNvaDc3LXNKeHVOS2tZUlh0Mkc2QzJoRzZYdEJNd1htNTlhTmxRdFBNNjlDbml1RmVfanNFMTEwSWhzekF5R2oxUGF1TGh6TkM5T0NHODlVblM4Qi1TSFotYjFJNVpEZUs4cjNpeXdqdEVFeG8zWU9oY1hESEFva3R5TzhBaW1VZHN6ZWdyTTJrcHBnWmJ3?oc=5",
-      "date": "2026-11-01T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNW1yLTdiSTdpS3RxMm1veElhcm5XVGRsRjVMeGU0aGdGZl9DUXhzbHJKdDQ0Vk0wVERhR0NUdlFRZ0kwYkZ4b3FjYjNCLS1MZVNCcEJ5NXJjWm16amhrZ3NfLTRPRUNHTkx1OU85VHVuN20yWGp3MVRFZ2xXN2VhN1RjNHQtX194V21CSEp0eHE3WTZmOG9PcVhKVlpkTE1M?oc=5",
+      "date": "2026-11-14T08:00:00.000Z",
       "kind": "press",
       "lang": "hi",
       "match": "Hamirpur medical college"
@@ -90,6 +80,16 @@
       "match": "Hamirpur medical college"
     },
     {
+      "title": "हमीरपुर मेडिकल कॉलेज बजट पर राकेश ठाकुर के सवाल - jeevanutsahnews.in",
+      "source": "jeevanutsahnews.in",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRTh3OU1mRU1mczh1dFk1RFVWcTNKV1UwQldjc0VHWHRKTjMtdkp1ZHZkcGlQUWotWVZNM1NVZHlpaFlUTnZDT1c3NEo3WHdBR3pHNGFoTHFoTExDRV9zc0J5YXpWR0V5REdxeG1Yb1c0em1PblFqT1FHM0paeWc1VkFtMWxSMWdG?oc=5",
+      "date": "2026-10-27T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Hamirpur medical college"
+    },
+    {
       "title": "हमीरपुर में एलाइड हेल्थकेयर कॉलेज शुरू, CM सुक्खू ने किया उद्घाटन, छात्रों से भी किया संवाद - ETV Bharat",
       "source": "ETV Bharat",
       "source_id": "google-news-hi",
@@ -115,6 +115,16 @@
       "source_id": "google-news-hi",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRDhWUmRkM1c1OFhyR3dRS3FQREtxY1pWX3ExeEJueVg5RG1Db256bjNoQTJ3ZVJOQXVVdi1NR0RfMWo5UGxJUEZHZFJMemdyclRxUXd2SkRaOUlvM0U4N3dNeHNWdGM3MGw4Qkd5TnZCbXR0bjVGNXRvX1lVQTVqWGd5blY3bnhqS1FDM0FBWWNJTFRtcEVhWlgzUXllMjJIN2JEVmRidkR2OFJtY204NG5pbnBsZFByRjFKQ3BRRnFobkJobl9kc0p3dDRnU0J2bVHSAdcBQVVfeXFMTWx3TmZrMUlPYjZfdUFGTGtLR2NKV1JXck1QZFE5TjE5RjhNVURsZ1pkdEVxa0ZSaFp4V3BLR2xtT01nOGJJU2hqZUNlcV9oX01zaFVHLVhsQy1uZE1hT0puRmtiM3Y5Sk82a1VEU0ZOMXhxT04tUVFfRG5IenVXWlRwLW5YLU1zQVV3aXNhSTNwd2lYcUQ1eEtpTjExWnpTM2pGS0RkWHYteXVNVmF3ZE1qRHlicjlqSEVRRm5YNG83R3Z0SHpGaDdEVTNUU3drZHJEcE80U1E?oc=5",
       "date": "2026-10-25T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Hamirpur medical college"
+    },
+    {
+      "title": "हिमाचल के छह मेडिकल कॉलेजों में पीजी की 320 सीटें बढ़ीं, 597 सीटों पर होगा दाखिला: CM सुक्खू - HIMACHAL DASTAK",
+      "source": "HIMACHAL DASTAK",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc0U1b1VhZUI5SXpzSXVSbnUweUxqME03R1pYV0lUdnViUnZXOUctbkE5YnJ4TE5TRUJoTHhqTXh3S0dBQjVOYmJGb3h3LWJpZWs3UDIyeGpyZllWOWdaUmN4NkpyV29RLTNSRlRaWVRLMjFCRFBWRURmYjVoUGE0MEZoUGdlZ1Ux?oc=5",
+      "date": "2026-10-18T07:00:00.000Z",
       "kind": "press",
       "lang": "hi",
       "match": "Hamirpur medical college"
@@ -180,30 +190,20 @@
       "match": "Hamirpur medical college"
     },
     {
-      "title": "हमीरपुर मेडिकल कॉलेज में रैगिंग की शिकायत पर हड़कंप, एंटी-रैगिंग कमेटी कर रही जांच - Jagran",
-      "source": "Jagran",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWmtXZVVuLXdwdlhhb0NRbVRZUlZtaG5HMXVnTS0zNWNvajZFQjVKMVFTcExEZ0ZxOUdBazI1dWs3OWFwbHJkLW9XNHkxU2lQcnZyUVl6ZHhaT0dPeE83cHdTYVBfclhLc2p3bFRjcjc5T2J4VUNDbnlhTDhSWlJWLWFRZjdWa2x3dTRfQmh1bnpNSnZsTHJSS1hNMWkzTWo2SUY1a29xaVgybnR5MzFmWnlDMkJxcG9USDV3MVpZbVNPbGxFR2N6bGk0bU5TVGtoYl9mOU11YXZlellXZ0ZB?oc=5",
-      "date": "2026-10-13T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Hamirpur medical college"
-    },
-    {
-      "title": "हमीरपुर मेडिकल कॉलेज रैगिंग केस, 7 सीनियर छात्र जांच के घेरे में - Khabargaon",
-      "source": "Khabargaon",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZlJOV0RnYk9tdG41RlhURmRCLTlCRjNqTU1GMlZ3OWViaUlJNXE4NWUtb0Z0bHIwZzhXdW13RTVtRkliU09pUUdMZGVaUlFOcDEwUEpNYzlRajh0RXhjb3JVckdfQldIclVDNVFwQkZKVTFTWjROT2hWZjlOOFBNa2o0SlRQVkpJN0JHT1FGblc1WmF2QVZvRjNWOWxCdTRoYW1vedIBsAFBVV95cUxOSk9MTTBubHZkU0pjTVRFcjdCMFVuNGxGVHpmVkVfNDhqdEtzSjlIdzRaYWhHQUl5UzdYaW8xQkIzRzB0SjBBOXhUcmFKd2xmYUd6T0doMk1aRGdpcll6TEJVUVVQb1doQW1BLU9IUjdiQ1h4UE16S0MyeVZyakZfY0c4Vm53WE5ma29CbWd6YnZuZ3V0TzJCWmJOR0JsWHBXVmhGNXctQWZHZ053bW9sOQ?oc=5",
-      "date": "2026-10-13T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Hamirpur medical college"
-    },
-    {
       "title": "हिमाचल के मेडिकल कॉलेज में रैगिंग, MBBS छात्र ने की शिकायत, जांच के घेरे में कई सीनियर - ETV Bharat",
       "source": "ETV Bharat",
       "source_id": "google-news-hi",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTDFOUFBnVDZaVVdIVXVGdUVPV0hJQ3RWRkFZR0VNb09VM1VNVG1wX0lvVGo0d21RZXFlbjlPVElROGlRbWVfZ0kyQmVZai1SbDZ0eEYyVW84c1R1TUJsX1B5UWhGcTJUVGF3YjdsSFZrNHJYTkc1T3hRSzZWRDJPUVgxaXFIRXJVZndVM25XcmtTN1plR3dWdnFUYi15M1d3S0FoUEdQcWlNQmdJWTBER1NkbVFxaktsMVdZUFljSFNLcHF0dUtCYVBCVXR5R0dERC1iSEx3SzNfTGJ6R2hwR2lfZHBXSlF4YjJ6TGFCdjBERUnSAfgBQVVfeXFMTTRPOGpCa05LRVJlbXFOTTY0WkdWQmktRmpqRkxzUkhBckllR3VhOTBfbWNLSTViMGw4dlMwVE4xMHhuTW9od1hvdUlzWXFNVjVlQVVkUk1RZXpHc3V1cDRGdnphTnp1TUNsY2s0NjRYTnljNGdkMFdUTlRVSFEzU0RfOGtId0xJd2prWXhrN3pmdDBkcGtZblR2b2o0QnNjcWFrX1lNSVpiZXhzNV9LTmRTQ2RUOUZaVnBjMWtMelEwMDRfWDBSUi1Wbjh4M1FuOFBabTl4Uk9YT3ZTR2RyOHpJOENZNWxxT0VPMHE4X3lHY3RxTFdiNDI?oc=5",
+      "date": "2026-10-13T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Hamirpur medical college"
+    },
+    {
+      "title": "हिमाचल प्रदेश बड़ी खबरें: चार दिन बरसेंगे बादल; हमीरपुर मेडिकल कॉलेज में रैगिंग, छात्र की ढांक से गिरकर माैत - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZEtPdVRZNWhoV2RpQnBYUG4wQTFla3E1LVkwZ3VnVDBjd1UxOVVRRXhXeVU2RGN0bTV0RUwxMUdPM05xcm81VEN1eE9GUUw2ZTRHZlJTLWE2ZDUzT2tiUDZ1ZklIbTFSSVp1bi1zaTRDN3pRYVV3eTBHX0NLTF9HT1g1M09HaGpMenF2dk9rbGxyYmpTcndPOWo4WERLTk9CczhDaFp6VzZNR09xSjdTMm1GaF9PdlpaYlFfa2FSNzZmdC1JSnpxRGswYjVtQVdTQV9mcUMyaFJrOFXSAeABQVVfeXFMTXpiemNaWDZLUGs0VWhhendzdnhyR293aXRiekM2ZG9LRWp0bWp6X1VHSXdvU2FBTjN1anNSUWdqcW40cnF4bGlVSVdrbnY3ZG5wMGtFWGtTTlVqYWZUamk3SGU3MlVLYUk0dTZ6bFBhdTZpdTJoMGp2ak1fdkcxRW4xOXF4bVBHa3RjSmZCMV9jN29RNkpHckMtVXFMcUZKZzJzUGQxRnZuQlc3elBQX0FMZTNCaVZER2hGNWtSZjVvazJrYkJfNnhkeE1SR2lyZHJTdzlsNXVQbEM3UzZ0eXg?oc=5",
       "date": "2026-10-13T07:00:00.000Z",
       "kind": "press",
       "lang": "hi",

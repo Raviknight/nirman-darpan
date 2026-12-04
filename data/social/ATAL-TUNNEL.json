@@ -1,33 +1,43 @@
 {
-  "updated_at": "2026-12-01T08:47:14.929Z",
+  "updated_at": "2026-12-04T09:51:01.455Z",
   "project_id": "ATAL-TUNNEL",
   "counts": {
-    "press": 191,
+    "press": 221,
     "gov": 0,
-    "en": 138,
-    "hi": 53,
-    "total": 191
+    "en": 93,
+    "hi": 128,
+    "total": 221
   },
   "mentions": [
     {
-      "title": "From 5,450 to 28,210 vehicles a day: How Atal Tunnel became Himachal's Christmas bottleneck - Business Today",
-      "source": "Business Today",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZkZuaExqbEdBdUdwWHNlVFUwci1SNWxnRUtYTWxCVGlUVVZpdVVOOWM0OXlJNVJtOGVGblkwalJmVTJnRHBFZm1JWVZzQ2dIOEFTaXlmX2RwQXE2MWRldGhLLTlCQ25vZGhJUUo1azZsY2Y5SWd4OFVsSXFYdVAzTjZEck1nMDYzOWJEdHUwc1ZSZXJYb2dia0xRYXFsTEVXQTdTc2ZyU3Fvd0toVElKcHZaN1cwd3UwTUFENUZFWEppT05rLWQ2bFlYdFFCQzNDTGRPZFdZa2UwLTl4WElXbmpFb1ZwMF9XOVHSAe8BQVVfeXFMT2tNQXdaT2h0dzNzbFV1RFJlbW12QWRabEE0NGltcHAzNGRLTFEyd0lEUW1JUTM2WVNueTdobnBuYXFyaXh3LVZrNlF2YUc5NVgzNXNrLTR4YlpoeG9uVVlxTHRTcGd1RUZNSnJhdERndDZfenNyTW5peHRRcWxaMVF1VlpxVFB4NzNCaDdEcS14Smw2Sy1qSXVBaEU0NG1FQUdkYUxyUHM1cVpsZ3ZjTjRWYUxFMUNxYlJFdGYwYUdOOHNVblFVQ0dkLWhIMFVOTzhWeEVPUzR0TzlyRjVLT1I3QjkwcnJrdzVLZktUbmM?oc=5",
-      "date": "2026-12-01T01:30:07.000Z",
+      "title": "वीडियो: अटल टनल रोहतांग के साऊथ पोर्टल पर बर्फबारी शुरू - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZGZFTzBibzZqdFJwaGNGQ01idUdaUXFQbWRWNG15eEZOaklOcFZFY3BONFR5VTRwUzN0bEN0ZmRvX09qckdzQmlaS05SVUhvOFhGUlB5UVZGd3lLV2hOQVlEbk5PV2hDOFNMdzYzazEtaDU2QldmZzlZTTM4d2ZDMGM0eFZSSWoyZC1fQ3p2SjRoYjA2cWFTbFlMUnVwQ1FLV1FHSGNvOTJKd21yV2JHdnUyRXVaRGRJSkZRU3V4Q1otRXNiY3NCaVRhNm9aUTlsaWdVdzhwM3J5V1F1Z3Uw?oc=5",
+      "date": "2026-12-04T08:53:09.000Z",
       "kind": "press",
-      "lang": "en",
+      "lang": "hi",
       "match": "Atal Tunnel"
     },
     {
-      "title": "Gateway to the Himalayas - The Hindu",
-      "source": "The Hindu",
+      "title": "वीडियो: अटल टनल नॉर्थ पोर्टल और मढ़ी में सैलानियों ने बर्फ में कीं अठखेलियां - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY1hYdHYtLVdmRkR0M0FlMjVrS3NzMGlnZ25XRFlUWHIyaTZzNC16N2sxcDV3dmI0VkZIYWVhbVdVQy1fcUtoUjdiTzlXUktwVHE2VXl0MTdOVVFTa2cyOEZjWlo1ZU81SlR1ZXZPWk0wMDYwRGpFZXd0OXd1cWxQeU9RVmZmRXF4NFpOWFRjX2lsSFliSGtZYnFMUDRYTVItSDM5QzhHZ3pnYkFPQm13SUt0WjNOSFlvTENrckU2MHhUdmc3UFd0ODJlYmRuRUZpM3pheVdxazlXMnBBWEVtMThoby0?oc=5",
+      "date": "2026-12-04T07:53:08.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Atal Tunnel"
+    },
+    {
+      "title": "Himachal Snowfall: 3 Major Passes Shut For Tourists, Manali Sees Rush As More Snow Expected This Weekend - The Daily Jagran",
+      "source": "The Daily Jagran",
       "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb2p6MnJaaktvSmlLTkhKLTg1QkwtTjZ1RjAwcUpObVNQMElGQXNYTlZCbFN5bHA0TFBqYW1FTGN4NmZFSkwxUlJNcTd4bWVLM3BTc0pUSXlDSlpxSTM2OElITktMaHR0d3VVSmhFSnNvWkxsTWUyQXN1c21xNzRYejNuWjPSAYsBQVVfeXFMTWNtVjdrOVUxdUZrTnpLUFlPMS05R3dQQW8yUWtyN0YzTGNKVVpzaW9xVThwempaQUlETEM4OHItWGdHNFhTTDljRlozMTFxVk5zQ3paR3BIYWlsV09lRVhrekhyaXhORXFNZ2xRYmpzRlBySGl1RktHaFZMaDFyOTkxUHJockFGUnpWOA?oc=5",
-      "date": "2026-11-20T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLTlPZ1lLNnZpb3FNcnZlMzVnM1Z0RUp2MzJKMnk0ZGdfMHQ1YlBKRVVRNWxkdGNQaVVMalprMGNVdFA1dGVkWGowQk9Fbm5RLWtBTjBFNnVNQzd1WWlGbW9TbUVPVzFEZVUxMVVYSHpOLTdOaHhKNDNCWEEtMmNlRmo4Vi03YzRva1BmZkhtem5mQjY3QjlXX3RVVXE1WGNfS1dDNEJVaTJQMEJaODdtNTRNbkVqZjA3cHItTHdHRE5Rbzh4Q0N2QXV6QnlnRXhkYXRLTmN6eVd5Y0paSmRtZnMtcjVWbFlK0gHvAUFVX3lxTE9JbEFiUTlNV3VKYzRxNzItYWZ3Q2ZXbzgxMlV2QWs0NnJNQ013Q2hDTFhBZkhTTU54U09wZElCM3g2a1YxXzVIWU83YVc2VDFUSllLTkpWdW80N29BcHpHQ2Q3dUtkTC1jVG5saUJySE9qanN5RjhlNThfNEQ1NUNWTnFsV2lkaTlXY3dWbjNJZkRodG9ldVo4MzlWdzkxdjZwQ2JlYVZkV3ZkMHRFZzNFOC1FT05vVGIyUHVwVTA2WUdBSlhIOEpjcklMd3lUR01jdDJNN0tIYnJiWnlmMzVZRmV3MFJjVEJLYjNQYTc4?oc=5",
+      "date": "2026-12-03T07:54:00.000Z",
       "kind": "press",
       "lang": "en",
-      "match": "Rohtang Tunnel"
+      "match": "Atal Tunnel"
     },
     {
       "title": "अटल टनल पर क्षमता से दोगुना हुआ ट्रैफिक, अब पहाड़ों पर मंडराने लगा खतरा; CEC की रिपोर्ट ने उड़ाई नींद - atal tunnel overload environmental threat in himachal supreme court cec report increased tension - Jagran",
@@ -35,26 +45,6 @@
       "source_id": "google-news-hi",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVF8zMVppMlRIRzJOSlpMM0JlMGhLX04xZXROYzRHQm5nVFl6aUIyVTYtVUVrV1JpWFRxSlcyelZaOXlkTE03X0hEWW1Pbl9xV2Vpd3JtY3NQN2R1cjlkVEV4YWV5UWxURWUxSDlzWkZiaFM3WEUwRFN2cjhUMzBVUmVnNGhaWGhrUkZrN1c5OVFxR1QtbDBWNU1kb0V6bHJmQjdrRnU0QmNfWVpyWDZVUGhDTW1xZzlubldwMTQtU3VjZURGWUktUTUwaWVsZklpdDJCX1lZOFFseEhXRzVCbVVJZWRwclYxSElaRw?oc=5",
       "date": "2026-11-04T08:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Atal Tunnel"
-    },
-    {
-      "title": "President visits Atal Tunnel -President and Governor pay obeisance at Hadimba Temple - :: India News Calling ::",
-      "source": ":: India News Calling ::",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb19hMWRXU08zVUxDVDFuUXZMd1YxWU02aWI5dXk2NDZ1ZV93aGdaWm92VWp1V2E0S2hFWXhWb21FMzQyMDFWQ0dQSWtYTGNOLVRXWUJKcXp5MlpBckQxclp2UFlmUEJ0bnljUUZFX2RobGNIUWdWZ0J6UDIxM25ENzBNdnZ1Q2xkWVV6V3FxcHMzdGNyeFJXZmlyTzg4YlNVclVyUjJ3NktPaG9odHFFMWZ0elQtMnNraUF5allLa3NiZ1FzaWg2ZjJ5WDM3dw?oc=5",
-      "date": "2026-10-07T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Atal Tunnel"
-    },
-    {
-      "title": "‘ये सिर्फ कंक्रीट-लोहे का ढांचा नहीं...’ अटल टनल पहुंचीं राष्ट्रपति मुर्मु, बताई भारत की ताकत - AajTak",
-      "source": "AajTak",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUzQtLXpzX3NaQXR6dzUxdHFQOUN0c2hfRGFORl9EZGxiUS1QVFNQUnVZR0d6UnFmLUc4bXAyZ0Y1Q1J0dlNnNEJNYzg1allJZXM3MjF3LU5IOFJUbG8xNlJ6NmNoUjhIQXNaeV9IWEh1TE5uX2hjRG5VeGpwQUxEMEpBMm92NVF2MTliZVE1OUVnd3diZUE3eEI0bmxwY1gyV002LVV6UUJkcUZiWEFOb01XRkp4NVFnbnFRUWd5Sm1Rc3BaVTEweEVGQVJuUdIB0wFBVV95cUxOZXBucnFnYTE3MEc0OHZqU18tVlV3dS1HaDRvWWJzWGFfbWp1andVRXRiaUFqUkkyN1lGRGF0SmR6ZW0xemZRMHNZeV9DVkwyNWhkWFhVaGZLNVp6T0hiSGJLLXlydm1NcHQ1RHVHMDNidGFWcEFQT3pNVkNKS2dyZTF1ZGg5cTFtQ1JDbmZ5eGI3WGI3elN0azdIUU9SOVdiXzdwSmVhdVd0VTVIR3dBTVhJREJqcXVXUWNFb1pXdF9jX000Vk5yOVJaZnNTbFVfR1hB?oc=5",
-      "date": "2026-10-07T07:00:00.000Z",
       "kind": "press",
       "lang": "hi",
       "match": "Atal Tunnel"
@@ -70,14 +60,14 @@
       "match": "Atal Tunnel"
     },
     {
-      "title": "PM Modi to inaugurate Atal Tunnel on Saturday - BW Businessworld",
-      "source": "BW Businessworld",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0ZRR20zbFhmTERvcTUwX2FrRjRsSEV4MEMtdVRLVmxGVmFFeW55M2I5ajU4RTVyMFFhQmlYalZELWdKQ01GR0RNN3BjWmtkNnFCVFYwUlhRU1VNcjM5bHJaZkV0dVdQcWt0NTk2RVJJMGNJNkVjQzhCMTM4bzNJRWVFN1Jjc0tQQV96ZmktT3Nuejg?oc=5",
-      "date": "2026-10-02T07:00:00.000Z",
+      "title": "President visits Atal Tunnel -President and Governor pay obeisance at Hadimba Temple - :: India News Calling ::",
+      "source": ":: India News Calling ::",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb19hMWRXU08zVUxDVDFuUXZMd1YxWU02aWI5dXk2NDZ1ZV93aGdaWm92VWp1V2E0S2hFWXhWb21FMzQyMDFWQ0dQSWtYTGNOLVRXWUJKcXp5MlpBckQxclp2UFlmUEJ0bnljUUZFX2RobGNIUWdWZ0J6UDIxM25ENzBNdnZ1Q2xkWVV6V3FxcHMzdGNyeFJXZmlyTzg4YlNVclVyUjJ3NktPaG9odHFFMWZ0elQtMnNraUF5allLa3NiZ1FzaWg2ZjJ5WDM3dw?oc=5",
+      "date": "2026-10-07T07:00:00.000Z",
       "kind": "press",
-      "lang": "en",
-      "match": "Rohtang Tunnel"
+      "lang": "hi",
+      "match": "Atal Tunnel"
     },
     {
       "title": "Jairam Thakur recalls Atal Bihari Vajpayee's role in Rohtang Tunnel, PM Gram Sadak Yojana - ANI News",
@@ -87,6 +77,36 @@
       "date": "2026-08-16T07:00:00.000Z",
       "kind": "press",
       "lang": "en",
+      "match": "Rohtang Tunnel"
+    },
+    {
+      "title": "अटल बिहारी वाजपेयी की पुण्यतिथि पर जयराम ठाकुर ने किया याद, PMGSY और रोहतांग टनल में योगदान को सराहा - Patrika News",
+      "source": "Patrika News",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTGdNUFhiMXJpVnhTMHA1d1hRM3JLRFJmdHVNNVI5U3BEZFNiZ0d3aFpEcENLQ1dEUjUwdi1Tc2Q5dDQydlNHWnhZX1FXVE4tSlNVVVVzOThsc3JVWGFmUmNvRkVsV3A4WFM3UndZTk9BWUpiSmZQcUJYblg3X0VvX3BXcHQ1WjljQ3FCalVBU1dkUEtxbFR2Q2dKNkNscGpZX3FrUkt1QmNNS3VaX2NDQTNJVmpwQdIBuwFBVV95cUxQc29MSGV2WWlWVk54NlVvZzJQQlRiMy1NYXFTWWJZSDlJYjRqNG44enhWNXMtSUpvcGo0WTIwN21xVHNwTEl6UmQ4S08tRElZRk1yeXhubVk3YUhLM3ZYQkJMV183NExSXzMzcXdPTzlLTHhYQzI4dVFTTkVTdmxRdFZRTGhTT3pFTUY3VUU0UDJVSXpYZkNMRVJ3eGM1d1ViRHFXbGlERmRTblFreU1WdGJURkNYcEF4YmRN?oc=5",
+      "date": "2026-08-16T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Rohtang Tunnel"
+    },
+    {
+      "title": "बरसात में पहाड़ों पर जरा संभल कर, अटल टनल मार्ग पर सफेद आफत ने मुश्किल किया सफर; पुलिस ने जारी की एडवायजरी - Jagran",
+      "source": "Jagran",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOEtCVlIwUF9DeXlzcndiOEFSTVlOekRmUFRUSnQxVzZibzBiQnFUdEtxUi1zNzVEWmVmSk5yZC1UUG5lZmt5Z3B1TUVNVVdJTlFGOEZzc3VNdGdNVlhjNnpMTUVTbThxalpLdV91aDNNZUJscTRodFdWTnptM25fS0VqeXU4bndaaE96S3pINXpSUjBieTBvaVdqbGpNenZyTTZ2a1BTd2lGeEhqa3Y2dDZoV01hX0RpME1Nbkp5UjI?oc=5",
+      "date": "2026-07-19T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Atal Tunnel"
+    },
+    {
+      "title": "Indian Army Sets World Record in Atal Tunnel With Daring Motorcycle Feat - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNb0ZxVG52cmFqeDZDalAtWUw2RW1JT3QycVN3Y2xkb3BCV0hHQ3lPSm1ISkF5SnRoTGRfWHl3ZHBrVmpqdjNkZlBDUWdmZWNITENkZFVGZEdONlM4MUVPbG5PQ3VjZzNkempsWWlqSkZxUlNULWFYMTFKQVBFcGFFX1Qzejg5Zzd4NC0wYVozTGozTkl2S1lXTkI3U01EaUYyM2htZG1DMUpOdGktMkJuNl9lelE3eXh1UW1ZNFoxVVFSWTloSTFjNEp6b29uT2lUUnNQbW45X0cyNVhLV0tJ0gHkAUFVX3lxTE5idmI0SWhhUGE4ZkcydUxvQkpPaUF2Rkxmc2lfb3dnSW1sTnNWdkJyS1N4ZHUwNkZPRG5qbUJrS2lHU2prTTEzLWdITEFkc0w4ZWgxT0R6bktyaUdMLTdCVlVQY2pwamZfM3cwd1djZFNpdlRMMVVvT3djTURBOFV2RnF0V2NzQklHQ3BwaU42eVRTSUg1V0dycEk4UVpxVzNPZkJPVGlFWi1GNHJYbkVnVE1LZ0pEQThUUTV1cnZzVGxob1FYZjZvMFhrSlpxVzdSYUh4X18zMzRja1ptRnJFbjdleA?oc=5",
+      "date": "2026-07-03T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
       "match": "Rohtang Tunnel"
     },
     {
@@ -140,6 +160,46 @@
       "match": "Atal Tunnel"
     },
     {
+      "title": "अटल टनल में भारतीय सेना का कमाल, 10 जवानों ने दो बाइक पर बनाया ये रिकॉर्ड, रचा इतिहास - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc3BEZnNUNTlzRkdVVXFJTmVXVUI3dXF4LVFaQ1E1MGM5TzJ1aVM2NEk4Vjk5LXljTWdVQmtRelI2QUJaT2dyeUNlaVJaSkpiZ1ZKbmlLT2luTzhfSVdMWWhZS09yR1JST1dhYVFkQkhYR1NwUmVQbGNtbkJDUV90YmtyOXhrV2pNMHpna2RfRWtOSllIX2R3VXRvcG5HNnIxLWw5VU9aUC1EZ2NmSmZJY2drZVlxX1NYU2NXYVZBb1ZYeU85dmpybk45NGRRVEVmTUQzSU1WenlSUmk0cmfSAeMBQVVfeXFMTnpYMjBpMG1CaG45MXg4SThSQzFOdHQ1VEUwZFF6dEh0a0ZLemlBclVvX3M5VVljM1hyMk05NXk1VDUxcGpsckJUanFZNnAwVUs3VUZuTzBjeHUxNERQWEdXc1dyZ0pIYVNhWHFHYmE3ZGh1WVE2YndWVnVfcE9qU0VjTndqTU9wa1BvMklFZXM4UmY2YWZpTHh2Nlhfb2didnpqQUI1TTJCUzNMU29NdEhpbTFNTDhzUXdhdFBNdEt4RXN3WU5Wd21kVDVhajdrZDNXQzRWc0ZObnRyNFQ2ZDRDaU0?oc=5",
+      "date": "2026-07-02T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Rohtang Tunnel"
+    },
+    {
+      "title": "Manali: राजस्थान से लाहौल घूमने आए पर्यटक की मौत, अटल टनल के बाहर बैरिकेड तोड़ कंक्रीट पिलर से टकराई स्कॉर्... - Lokmat News Hindi",
+      "source": "Lokmat News Hindi",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTFBTVV81ZHotRUJXOHVUazFzZE14bmRDdEZmR1RnZm96VjJScnBCcmszanVZejhmQjdVdmJNT0wxLTRNRzBiU28wQVc4ZWRJY29fQXpfVVBWT0JRZEJNY3Nuc1ZQTDVOSVpSMTBMcmFrREpxUVp2Z0dXZUFQQ2htUG1Bamh2OTJUTU9EQ3JDaktOVU9hU0ZKclZvZU9LSXZsTGNKa1pxYTdzWDhZXzZGanpiREtGYU5OUTV5ZGlobTNJbHllVDhZazBYV3RzdkIxYkd0dTYzX0kxNVp5RXlYOXpMZl9MYnRIUzIzMVdxWlFCYTVrNVlXWUd5OGNWRVJTMWFUU2FTQW40UdIBjwJBVV95cUxQMVloZUpBRTZyVkRjWE1WQlRpXzFiZThGbkU4ZWs2SFdMRUZ0c0hoVFlhUndmN2czSlhaMmx0S3dsenF4ajh0ZFVYUVpuYTMtcVNSNnhrMWc1UXBneDZjYmx0eVFOUF8yencwdURsVlJoYnRKWUhqLWNNQUowb2t3SXA4M0ZWSkg3MUxpalhEYWhVLUxfaUNTTFJ5aFpacndZUFhoNnJKSWhtMVFRMkZBdFNSM0FIX0xqb1RCb25kRk4zRUNsdmE0S1ZfOEplOVVXclR6YWJxMnU4bnhYbVRjMnktQ0tuQjhRbWVQVzdleE1oUkU2bDhzMzdsaURGSnRqcTBLSGZCTU4zaTNGUHlB?oc=5",
+      "date": "2026-07-02T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Rohtang Tunnel"
+    },
+    {
+      "title": "VIDEO: अटल टनल के बाहर भीषण हादसा, तेज रफ्तार स्कॉर्पियो पिलर से टकराई - Lokmat News Hindi",
+      "source": "Lokmat News Hindi",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOE5ySHRsZF93Y0V2YVhaLTZ5Q1NrWEVfVlBuRzdqQ2lsR3R5MDhYX3J5QURrb0pjQ0FnWXdqbW0taE1PdFVaNHdIdUl0OUs5ZExxMUhGdGVCR3lsOE1TRlZyajB6VHE0S3ptUEFyUHBCekR3UU44d0IyQmtmUnU4UnRpdUVvM3AyeXhfdDVWV2N2QQ?oc=5",
+      "date": "2026-07-02T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Rohtang Tunnel"
+    },
+    {
+      "title": "Scorpio Falls Into Under-Construction Bridge Near Atal Tunnel, Tourist Killed - NDTV",
+      "source": "NDTV",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcUFDTDN2LWc4WGwxX0VkeHBWbjN6Um9uY2NoMDM5SXVGVC1QOGM5QU1uVUEyV2RaMlpHODd1MGFPU042alFsakFUX1U3Nlk3X0hpUEJpa09VWWNEQVhDbUJiQktOSDYycGVCX3MyR2MxT3FNZGRqdlNKWkZyOXRpckt2Ukp5QUJvQmtMRURGSHRsNlI0OFBrUURIdDR3TTBQRUt1QU9JSElYRm1tR1BCeFJ1OF9qcHFm0gHAAUFVX3lxTE9JeHc0cHJkZDcxclVqN1h6RzdGS1I0RlBOVFRNU2EyQk9hZFVNNU85Q25vQWI0d2I0TmJTaWkwMGliT3Z4ZnR2V09EWXlCaUxTWVFjTnBrSkg3aGx5cWR3dVo0Mm1Lbk5BcWg0VUJNSjRWenc0a0NCdkQ3VjVLLTFTOW5xSHlBMk10eFRGR0FTSlFnTTZodEt6WW43ZU9jYi10R2cyRG9GT2NtMEhpNEZ0QTdEcDJ6bmY1anoyd3Vqcw?oc=5",
+      "date": "2026-07-01T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Atal Tunnel"
+    },
+    {
       "title": "अटल टनल रोहतांग के अंदर टकराई पर्यटकों की गाड़ियां, 4 लोग घायल; CH नंबर ट्रैवलर के ड्राइवर की गलती पड़ी भारी - Jagran",
       "source": "Jagran",
       "source_id": "google-news-hi",
@@ -147,66 +207,6 @@
       "date": "2026-06-14T07:00:00.000Z",
       "kind": "press",
       "lang": "hi",
-      "match": "Atal Tunnel"
-    },
-    {
-      "title": "Plans Afoot To Cap Number Of Vehicles Crossing Atal Tunnel Daily - ETV Bharat",
-      "source": "ETV Bharat",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSjZVeC1pZFhPZDZ2Q3hSTi1GdmhOWU9pLVdpNEtXM3UwMkx1OFZpN0RXcXFDTVZJMktvemJLQzQ0d2tXOWZpQVFURmtwbEVqa2xiMU9DMFdsZFlHcWc5V2hfR0M3Zmg1RW44YTRiY3lHTFhPTWhtYklhRVZmRFhQb3kxT0p3TDBycmxOSFVfSlhIRXNXcV80Ql9iX2lWNmtzMk5UZllhVDZHM1BSbzUzRFo0UUIyd9IBuwFBVV95cUxPNWdaMFduaENGdGVEc1R6d0oyS2VZUTJsNWU4Wlh2MWgyVnBHT0V4UGNudFRGa1ZiWF8tS1NmRXZFTFpaZWRfR0FIWHU4aGFvWXF2UjEydTYyN3lWdWM5QVNGZFQzZUxmY2pkUnZJRjRXN1VCMHdxNHlIdkRRblEtQzRFRFgtdEtUN05QYjBfUjFadzY5RWhsVU1UQ2ZtckNuWHhmVENKaUtfb19LYnFiRnB2MXRrQmhFdlFn?oc=5",
-      "date": "2026-06-09T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Atal Tunnel"
-    },
-    {
-      "title": "अटल टनल में अब गाड़ियों की संख्या होगी निर्धारित, भारी ट्रैफिक दबाव के चलते सुरक्षा पर हो सकता है खतरा - ETV Bharat",
-      "source": "ETV Bharat",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPR18wQVBHdTlrSU95TVRHbi15aEZ1WEVZV1psR3F3LVA3RFctY3p2TEtwNVZCNWI2cC15VGtFRmx5NTlTY2dYZlpYd18wM1k4RGJOb1hvdmhWOUJFMTc5Q2JHamRmUDdlcWdTTDRQcURoX1hSVW5ieXVSallpaTgzQS1xMWNuOGI4Nl9rUE1RXzRFajhaVUxzc1BRODhZTWRtOHZhQUtQdWRRR25KWHk5NXZWYUw5aEhISzBaYkotbTY2WHFtMmJrRngyRdIB0AFBVV95cUxPVWRnNThaS05HMVROVW1NTVl3dWhBZHVRTGZUbm8zOG5qQVpZdUVZbERQMTRxUEh4ZE96SlpnY3FuUWdVV0dBVmRLT2NuNWhYUFA4S2R4YnRxN1BPakE0Z09HNUJHbnJXazlKelRQaXhrQjN3aUlUZ04yOGhHQ2N4YVpzSUduYWo3TlFGV3JMNUJzU1UzZVVDWkN2NVJDMUZYcHRCQ2g4STBfQ2EwRVpNRmJOWHRTNnNOVVdwRnRYeFllT1BJZzNuZGcxUU13b3It?oc=5",
-      "date": "2026-06-09T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Atal Tunnel"
-    },
-    {
-      "title": "हिमाचल: अटल टनल पर क्षमता से दोगुना ट्रैफिक, दीवारों पर जमी कार्बन की परत; वाहनों की संख्या तय करने की तैयारी - Amar Ujala",
-      "source": "Amar Ujala",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcHlBRUxEeE05RzZ1V1dBN3d1Q0NzX0plNHVpSVVMRkpZWDdXSng3ZjlFOG9QdVRvLUlDMkFoZXVfTHc3Z0FrUGc1dy1GTlAzdFU1Y1ZDV1JzQnd2OXI0QUJmTW5PQ19oTlgtU2RfRjJ2ci1ZWnhOdkpVcmJXaUo1ekpXVXRCOTFGeEVZamtuN2xFNG12bkFmRlk5d2VwQWpWYnZoRTNkYW5iWXVKZVlkRzZEeS12RVljbzI3Y0QtdEdkNVRkZ3A3T3BtdmxwdlAzREpQa081eFfSAd4BQVVfeXFMTXBnUEJnVDVOY2c1XzZrOVo2ZWFnZ3VmWWw5XzQ3ZWFDTno4R2JUTlc4c3kzMklhNW12WU9icTFOR0RWdjdxV2hXUkZMeWtDTDhYZllVUUE1STMyUkRZZmZLLTJKN2pOcHJUaWtlUVBlTVFLT1lXQWxrOUxRSTBfNXVEUHRnX1liMmxOamg3OHplamFHaWh2NlFHdDNWNW5DSVVKcXdhaXBYcTBYaVhkV0lJNHlMemlmSy1HWTdBeGpUUHhGcnI5MFNyZHVWcHVVVzZpNmY2WnNFaEl2dVV3?oc=5",
-      "date": "2026-06-08T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Atal Tunnel"
-    },
-    {
-      "title": "Heavy traffic flow at Atal Tunnel amid tourist rush raises safety concerns | Hindustan Times - Hindustan Times",
-      "source": "Hindustan Times",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaVpfc1hyaWZ3cmNVSFJjN2VRVjhzYjZIR0Z2VHRicURXYXpWbVpmSE16Z1N6dDA5WEdpWE5YTTJRYUs0NUpIUzFUYzdFVmNONUpvUEtkMFAyN0xScUNFeUExM0dadEpnSVZpdkdmTUZwOGtmWGlzamxSSGRmcVM3SlR0UW1XRDBnQzZJa1pmQnhfdXZrYXBveHMtVU5RNUNSVkpDa3NEMEFwMkVNV0tjcEduMkNuMmVjWHY2TkJWejVGOTdSdzkzYWE4Tk9GbW9JTXg3SHB5YXF6RVdMVzl6bW0wONIB6AFBVV95cUxQQ3gwZjVQVV9sOWd6aDdQVXZsUC16VEV2VW5YYkVEYTRES1FUMFphY20ycVFIb2VSaVFlYmQtblhZTnNBWXlZTjdKS2tRNzZPazI1eE50OHFiRFFuT0t1eGlBajdxNXdzdlJPeUhwU2hkNmI2RWd3MllobXJjb3BlQjVMMl9oT3B3NjkzbnFXZ2I3MWtRQlNUdXdtYmJoSzdFVDFYOWRnZHpOeWoyWjB6M0ZsNDVGRFBMUGR4YllBY3p4YkJ5YnFTY1NZb1puRmlWQmVKTDFzRVFVUWRFODczdGdCb3lzR0Vm?oc=5",
-      "date": "2026-06-05T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Atal Tunnel"
-    },
-    {
-      "title": "BRO to conduct first-ever safety audit of Atal Tunnel on June 2 amid tourist traffic surge - The New Indian Express",
-      "source": "The New Indian Express",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSFE3SG5rZkZlWkxldUlCMFY2dGctTF9OQkxUQU1EUnExZ0NtclBuU0x3TkJnVlN4STUxblZnbkVya3YyVzJoTl9LTC1TVUh3cTJXQVJEZ1UyQVFZMGRfazdJOGpGajZOaUZvMzkxMGwtV1hQWElIOWFUakREMFk1T3V1Mmt3bDVmRVg3cVZVTmEtUDZrOFJjVkNPOWQ3Ml9UbVRRWkE2UlBpR2FxQmZrLVBsbnZCZTRYbF83U215VFVXRXQtQ1NUUU9CLXI2VzU0c09jYkZIVmzSAeYBQVVfeXFMT2dfeGhfZVo1eExPenZPLUhNQ0E5bGpsZEU1NGQ2T2RWd1lHRl8wLVBPcGlBZ1Znc0dHU2U1akozbTFud3VOb24xaE9kUnROTnBVLWVKVmlHMmdsWmpTelRxZ2lsWHVvVDNzakxVMm4wNDN4eHZyWnR0ZEo2RTZudXdoMUZWSFZ2TWx1OHd1WkJUYzFobHM4bmFLNk1IRUltaWI2Mk9UekhKSi1XWFdZQkUxRGwtSGFBVnkwU01WU0JCXzUyY2ItX3VEcWM2RE9uZWhNelRCa2FHOWxIem9NdlQwYVF4bUE?oc=5",
-      "date": "2026-05-27T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Atal Tunnel"
-    },
-    {
-      "title": "President’s proposed visit to Atal Tunnel, Rohtang cancelled due to adverse weather conditions - News On AIR",
-      "source": "News On AIR",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMGVrNU82aVhuVGZoOG1fZXlhSDIwY1JJalNHMDg4cHE1NU1aMnhzd25sc19odXpWSnUzSFBYX1ZVQzNEWHoxTGRJV2ZiNW1BY1JVOEhUeDVrcjUxMG1RaGRNN3FIME52RmU2QlhCRnA1eXdDMDIweURiRDBnOURKbzFZWWhhLTJDRF9JZzZGYzVxNUQ4VW56N2dEOFZHSjZyelA0TWNWVVlUdlpSdDJXdDZsR1dlZ09jVFE?oc=5",
-      "date": "2026-05-23T16:45:47.000Z",
-      "kind": "press",
-      "lang": "en",
       "match": "Atal Tunnel"
     }
   ],

@@ -1,14 +1,34 @@
 {
-  "updated_at": "2026-12-01T08:47:23.295Z",
+  "updated_at": "2026-12-04T09:51:10.100Z",
   "project_id": "SMART-SHIMLA",
   "counts": {
-    "press": 57,
+    "press": 61,
     "gov": 0,
-    "en": 28,
-    "hi": 29,
-    "total": 57
+    "en": 29,
+    "hi": 32,
+    "total": 61
   },
   "mentions": [
+    {
+      "title": "Shimla News: छोटा शिमला स्कूल के समारोह में मेधावी विद्यार्थी किए सम्मानित - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOXRLQjlfb0t3cHR6V2tNOXhkT3FXbHlhd21mUzVnS0pfZnAyeGE5Uzk4WGJmVUozd29lcHQ2czZyV2JwNDVFR0c2cUhXclNkb3hfeW1YRWdCQjJhb1R4bXl1R1NodlN6Qld1bWFUV1NQeHBIeXpVNURXS0hNaUljemM3b3BhWUlaZ0RHeEtmb3JQZ2xsQzNCSTA4NE9NbW1DVWplcWRicEhNdzd0V2JHa1hNZkRGVy1OX2VQMmFNbVc1b2REdUc0ckFlelVYMFZhX1FBWEE3Y09BQdIB3wFBVV95cUxPbHZjeVJhOGxWemZfYXV3cG5rUFFsQ1NnYU5hM1pUVzQzRk9SOXZacnUwaklHUVE3cnZUa2o1dlVKVFRIYXBlNFF2NDdBX2wzdm1fbjFNa2EzX1lVNHR2UVI3RFFxYzhjUWpkaldTVjJrR0VCOVVyaGtUaUlCZElZXzBkN2ZYRU9XTFVlU1RwRmtZZTlUWENsNUYyb2p2clVHSXo1cFdqWmpSZVRYc3VpOVZmQWlxa2JqeF9VcWZ2aFFydUoyS2puLVlRdlR6aXgzemxNLTVxYVkyVmdmWERN?oc=5",
+      "date": "2026-12-03T18:29:03.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla SCL"
+    },
+    {
+      "title": "Shimla News: यूरो किड्स प्री स्कूल चक्कर में विंटर कैंप 9 से - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSGZUcks1bWRiODlPTXRSQlJ5QWQ3d2FxaDBwZUJDNk5ESF9rMDRiWFBVQmV4SmJmTkt2Snh1dURiREc1cmhsMWxZaVc2VGV0QlRqdjA0VE9yUmhhR21hOUV0VEIzcml3U3dQZTEyMU12UzZPd2tDbzJhZGsxUWQ3VXpYczBGdFM2QmU2U2toSDV5Y2VrblZPbFB5TlFzSGc0OEpsSGFicm5nSlFlazV2aUxtQkdUa2VWM2ppMkFmRW9adjhDUi1xRENMRU5YazZo0gHWAUFVX3lxTFA4bnBoZHdfdnRtU3R3a25xQXdISHlwRW1PTGp0QWFpWC1yMmdOcE00Rk1QZnJYNU5kVXpST3JaTTZ3U21IUl85Y1VZVGdwZXJYMUxZTWUwVXpGZVVrVXJFNDNia0M2VmYtTzVPOFRXWEJJTHhsT1Fxei1pOUVRNzJCQWxINEVmVGthYnA5cy0zTG96WEVIV0FWQ0JjZDdlWU5wNDNfNFNYNVVxQ2Z5a0h5dThNeEVEQXpJa2NMalZXekpRaVJPZkl0WGhGMWt3bFlGNDN2NXc?oc=5",
+      "date": "2026-12-03T18:29:03.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla SCL"
+    },
     {
       "title": "Shimla: Lifts, funicular rail to ease access to The Ridge | Hindustan Times - Hindustan Times",
       "source": "Hindustan Times",
@@ -188,26 +208,6 @@
       "kind": "press",
       "lang": "hi",
       "match": "Shimla SCL"
-    },
-    {
-      "title": "Shimla: स्कूलों में छात्रों के मोबाइल फोन उपयोग पर पूर्ण प्रतिबंध, शिक्षकों के लिए भी तय नियम - Punjab Kesari",
-      "source": "Punjab Kesari",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeUNDNEtPUjhvYlkxRDVUQ3l0QWRhTjJhaThndjdPdFNwTlhDNkk0RmxybGYwdi1VdkJNNHF0cTU3RUMtaHRlbncxM05SSThPZ3Q1dDZnUUFTXzZMTE9mNHZSdnhvN3JtdnJfcjFyWnZEbUtUR3FxM3FRZEh4Z3A5bFpsczdhYUpNN3dnNXgwOW0tRmhaMTFIatIBoAFBVV95cUxQWHJJdEhJLTVQX0lLVlJYQ1dLQUdtaE5HNmllR0E5OVZueEE4ZFRhOWNPV1F0R0g3elBIN1cxRXdMZHJoalJ4U2tYaTc1QkZtdHluN25OU1Mwa0ZjU196V1lPVi1CVmdqakRrWXhOekVQYk1vOEp1SmRHTXFjU3NQM3BPNE5jSnFKX090LVplWno0MlNTVXJWTXVFVldmay1D?oc=5",
-      "date": "2026-02-11T08:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Shimla SCL"
-    },
-    {
-      "title": "High court seeks report from chief secretary on steps to unclog Shimla traffic - The Times of India",
-      "source": "The Times of India",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQelFXT3FwdmJaTFBpRVZBVVdFckpDSnVqT05JUkV5MGRXTVhiUVA5UEJPZWlEclpGendlc2RyREFiM2N5TUg2LWVobTE3TDY2S2ZPMGdhVlR4Rmh3WE5WZXpTUW1ZT2MyREw0R29nMVg0cUtTalFOVXFINXFVdkFweG5ZT2RwXzZrbmNudjZteUJYajh5SXl2bzNwVHB0Y2owMmFMNE84OFVIc21HZlZUMlBFY1E1RXlwZGpxYXdyWkNPRXJGbV9XQ2FZMDQwR3FHSlNXV2t4RDBlU1BLN2xF0gHkAUFVX3lxTFBTT3poaldUSGp3VWJXV1ByUVVCeWQ0djN2MGVqZVhHVUs5ZGdMejRfb0M3cGc3R1JOaG1Mb3Fkd1hBdDZ1dEMwWW9venhwSU5QMDBteDRfUXNqMENTQ3N1eFBsd0NYaHhlcU9TWTVpVjdoQlhCRUNtbFlwWURWcmFQVGVOTWFJVWJ1LVN2ZVlpOTR1ZWlNbXU1UlBmZllHU3dfcVdtcWh6MnBQYWFoQ1FwYU9uT2hYZUo1dVRuNTQxOXFyQmM2Mnp6UHh0Wk53T3hSb1RoU2h6WTRhMzZBbWNhRlhRSA?oc=5",
-      "date": "2025-12-21T08:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Shimla Smart City project"
     }
   ],
   "methodology": "Google News (India) en-IN + hi-IN + a small static publisher backup. Phrase match, geo-blocklist (off-region stories dropped unless Himachal named), per-project exclude terms, URL + cross-portal title dedup. No automated sentiment — open a headline to read the source."

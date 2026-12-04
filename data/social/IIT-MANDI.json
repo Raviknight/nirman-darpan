@@ -1,32 +1,62 @@
 {
-  "updated_at": "2026-12-01T08:47:18.774Z",
+  "updated_at": "2026-12-04T09:51:05.321Z",
   "project_id": "IIT-MANDI",
   "counts": {
-    "press": 211,
+    "press": 218,
     "gov": 0,
-    "en": 103,
-    "hi": 108,
-    "total": 211
+    "en": 107,
+    "hi": 111,
+    "total": 218
   },
   "mentions": [
     {
-      "title": "IIT Mandi Showcases 75 Student Prototypes at Innovation Open House - SMEStreet",
-      "source": "SMEStreet",
+      "title": "IIT Bhubaneswar signs MoUs with IIT Kanpur and IIT Mandi to strengthen joint research - prameyanews.com",
+      "source": "prameyanews.com",
       "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObnZRQzBSeWpMX0ZNTmFfOVZwajRjblNzeGJkZktfcWlMVTFRRXVSV3JQVXFHUW9vRnUtSUJUamFsckZzT1k2VUJpamVQZTVKUVdzM0VzdUozM0ZoTGozU3JPdmEtLV9KVzZ5bEprWnJkelNoRktWZ2g5ZHQ0WDJLQ0hVZDAxYkhVZHlwNV9WcGxtSHRZMUo0RU10TzJxRmNQaHpZ?oc=5",
-      "date": "2026-12-01T08:12:12.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY3YzcjJXX3daYXJpdnlCa0drNWRzQVdNUzNmNnhlOVZEQVdVVElqSEs2WGNIUThjUEFEdjlTQUlheXBpR0hZY3B4V1VkcHNFaS1iajhwZ0pUcGd5b2hVWXFrS0ZFRUgtb3hpU3FYYzk2OGltNFBHWElnVHFjb19GXzJRUkZxSzFEbG1xTWZ2U0xOS0NTRlV5UlFYaWRISERULVdEZFlLRndFekRBaWp4VlhPTQ?oc=5",
+      "date": "2026-12-04T09:24:24.000Z",
       "kind": "press",
       "lang": "en",
       "match": "IIT Mandi"
     },
     {
-      "title": "बिलासपुर-लेह रेलवे लाइन पर IIT मंडी की रिसर्च ने बढ़ाई चिंता, 5 स्टेशन और 38 KM सुरंगें हाई रिस्क जोन में - Navbharat Times",
-      "source": "Navbharat Times",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQbFVKaE1RZVlyS0o1RkxJeFJ6aGR1M1BLR1VpRWx1alFmbFBjakZwVVF2M3dvQ0ppdjgwcUQ1V0YyRVp1RGxJa1hxVTVVQVpEN2U2aVNRUUtqbkpPejFJRWE1UVV3TjJnRVNOeEdGdzNCeklxLW55UHBQNVNRNFdybnJRVkdRYWRzWDg1R0ZHTm11dVB4Vjc2emdHMDQtQ3psNUFJS1dUbDFIN1V5aUtaRHlnS2E0akRLQWZFOVQ0WnNEYW1sRnNDS2lLY1lKSEJ2aTBWY1NhMDZ1bk1uQTE0MW1MLUxCZlp1OU8tYVE3U1JTc0tHT2VzblJEeVd2V0x4aUJxeV9UWmx5RjhGRGF3d2h4SlhzTnBM0gGeAkFVX3lxTE45NnJQTnZtODVHT2hRT2lfMHNOd0VtRjNSQTRLT3hkWHc1aUtTS1BjbGt2bmJ0cXBoSEl1aU1KRzlocEN4bHc3N2FkbEUzcElrVW5ZYkdyWkN6Q25fSE54OWpkcjhiZlNtYUcwQTFyc3V0dlNlV3JrLUJMMEVRSVdaZnVJWWoydDVJdDZkUE9NSUgtUHRQN2J0cTgtNEFrTDg3WnFpMzhQa3FwbGlBYlI1WVNvb0JwRXRhSHZGV18tNHJPUUdXSk1CamJHcjZSOUhhcF9DZW5ZVXI0NUFBcFl3dlI5YlRJQVNnOV96bnAwVm5FMklPRlp2TWgzYTIyNDlHczdwV2dqY1JGc2hWTklmSklrSk80ZjFleGM5dFE?oc=5",
-      "date": "2026-11-30T09:35:17.000Z",
+      "title": "IIT Bhubaneswar Partners with IIT Kanpur and IIT Mandi to Advance AI-Driven Research and Agricultural Innovation - IBG News",
+      "source": "IBG News",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdS1JVzVPLUtrRWJCWjhpZUdjUnhYLXpqb1FVZUZ6YXBNYUJzXzVMN2hIeVBQcXdoQlZGZl9wWWREdWU2U2thUmdRTzYzb3czZEF4NEdXbVJZUVM0dzJsTF9vZDZ6MlNUTFJGTkVlWEM0UzVjRi11bE9NTjIydWhKZHluRThTMXdSc2ZHZGdaWHJrMVFlZ2tlQkRCZFE1WE5EaFFZQ3k0Njd2SlNoVHZWaFhVYzVqZVpLQ0dZWGxMMkVUaVlrcXhOcUZOc1JhOERfR2pTdXJENEc0c21z?oc=5",
+      "date": "2026-12-04T09:06:28.000Z",
       "kind": "press",
-      "lang": "hi",
+      "lang": "en",
+      "match": "IIT Mandi"
+    },
+    {
+      "title": "IIT Mandi Junior Research Fellowship Recruitment 2026 – Apply Online - FreeJobAlert.Com",
+      "source": "FreeJobAlert.Com",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVBwQllPVW13WXRxbWV3ZF9ZMmZjYTBTSm4tMGY5SzZJVVozNTlXY1p5MmhvMDktQk9IYjdWUEJWTUx1UDZMR0h4NmxjbHVrLTBQdnR2SDdaYkZvUTFpZkk3Q25fNmYwSHZLUHVyZENQZG9lcEd6ZFJSOEJIZ2VUVkdJb2R4azhPcjZCaGhaSE5TSzF0NGFfN0ZObzBxS1owZDRKTlN3?oc=5",
+      "date": "2026-12-04T05:20:12.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "IIT Mandi"
+    },
+    {
+      "title": "IIT Mandi Study Flags Major Geological Risks for Proposed Bilaspur-Leh Railway Line; 44.8 Km Falls in High-Risk Zone - The News Himachal",
+      "source": "The News Himachal",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNX2tBTTlzVUg5RTNrejFvalFPN2drclVPTjFDb0hMWVFfeHBOOU1pMWtPcGpCWXBjYUR6c1pWdTQzTUxHVFB3SzIzSGN5aVZpVU4xTDNNZFczSVpsTi1nT1JudnNuS3N4dFNrOVJvcnAwZVJ1UmpDVkJzX0x5dHhKYktkb3ljdjlJOG5aanh4OWduSk01VEpZb2syRk1LTUItVjN6Q1pTdUZLeEw3STFfWlJoa1YtZE1XbFRTSFFMUHVWenE0OWpoQU5LY0g2T3VKVVY3M0ZweVpscmhlRXVpcVJMbHV0VVE?oc=5",
+      "date": "2026-12-04T03:39:24.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "IIT Mandi"
+    },
+    {
+      "title": "IIT Mandi develops sea urchin-inspired coating for 3D-printed bone implants - DD News",
+      "source": "DD News",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLWY1R2hXZDhTWmNFeU53VFBHOWUybnkzajZMMkhEWE0zSFRTbkNveG5jQmZXd25UUlJWVnlGdmxDeFNpbzlyWTE2b2s2bXFNRmFUTk9DbTNIYjI1OF9xazZ6eXoyb0NBUENzQzlvTkdTUERaUHdoczJPZjBrTXJOVHpIQTRGOUNZR1JBV1R0cFZWZ2tsUHN0WFBraGZrSGhQNnBR?oc=5",
+      "date": "2026-12-01T08:49:06.000Z",
+      "kind": "press",
+      "lang": "en",
       "match": "IIT Mandi"
     },
     {
@@ -50,6 +80,36 @@
       "match": "IIT Mandi"
     },
     {
+      "title": "IIT Mandi Postdoctoral Fellow Recruitment 2026 – Apply Online - FreeJobAlert.Com",
+      "source": "FreeJobAlert.Com",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUnUwcl8tY1JWbWZfanNnek0zSlpGT3p4RjBuWDRWQy1WTzFDbE83SkFTSXQwTDdKZVpJSGd4WV82N3Rfd0hPVGJTUDdVdWdXdG1HTlRzQ2dsc05fSW03UkdETFF1Q2Jhd05jVF8ybnF6TTBhOWFnLWcwenUwUmNRSkVzQ1Yya2xYSWE2Q2FXSmxDOFVPZ3pN?oc=5",
+      "date": "2026-11-26T10:50:33.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "IIT Mandi"
+    },
+    {
+      "title": "IIT Mandi Campus School Recruitment 2026 – Apply Online for 4 PGT, TGT Posts - FreeJobAlert.Com",
+      "source": "FreeJobAlert.Com",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaURTb25Rb0Jwd0tVTEZ6ODhUVC0zYVpWMmJURTg2UWxQTXgwRGE1MTBVTHV3Ql9zZGhqRDF0cU9na1NDcnl5UVMtWTk3emIxN3ItVHZNV3RTRFVUaTd4anktdnVab1JvRTdDWXV6aDBaQ0NNX2VRcG9HUlEyRE0yazhwcUhfd3RzVVd6OXpIQVdsT2Y4X2libjFR?oc=5",
+      "date": "2026-11-25T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "IIT Mandi"
+    },
+    {
+      "title": "IIT Mandi Researchers Develop AI-Based Mathematical Model to Predict Changes in Wildlife Populations - www.pib.gov.in",
+      "source": "www.pib.gov.in",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QVVkyZ2tIeTNLcGNhSTdVQVltVFNnQXdJMHREN2xRckg5SGtYaERWVmpLbjZlWGxRU3I0Tm8weU1UUGNEdXA5MmlveVE2elRUbkZDeTNxeXVxczNHM1FIekRtZ2FyME9a?oc=5",
+      "date": "2026-11-20T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "IIT Mandi"
+    },
+    {
       "title": "IIT-Mandi turns material defects into electronic breakthroughs - The Tribune",
       "source": "The Tribune",
       "source_id": "google-news-en",
@@ -64,14 +124,14 @@
       "source": "IBG News",
       "source_id": "google-news-en",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZnNrN0JvaUxVNnlhZkxTX3dZUzFWclZyaFg0NDg3WVpXQWp6bVBkcmFRSURsdm82b01wSFFPWmRIZS1hWjBLSHJodnAtVUF0cnVUcnM0M3M4M2ZBTm5oRi1SaXZwOVR5MzlldS03MGwyX2ZjLTdqNGthOW9GRVAwbnJGbENVY2FHdEpyZ21sVERkRlh0YlplM3BCLUpFV0FxM3lZV0ZuMzlRUm5SRnFxd3R5bmhKbEl4TUlkQ2JVcms5S1JCOFp5dzBZRQ?oc=5",
-      "date": "2026-11-20T07:26:28.000Z",
+      "date": "2026-11-20T08:00:00.000Z",
       "kind": "press",
       "lang": "en",
       "match": "IIT Mandi research"
     },
     {
-      "title": "IIT Mandi Research Opens New Possibilities for Next-Gen Memory Devices & Brain-Inspired Computing - www.pib.gov.in",
-      "source": "www.pib.gov.in",
+      "title": "IIT Mandi Research Opens New Possibilities for Next-Gen Memory Devices & Brain-Inspired Computing - pib.gov.in",
+      "source": "pib.gov.in",
       "source_id": "google-news-en",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ILVc0TGRFMVFVS2ZXLXM1czdyejF3Z3FqN1VQOFlRcVpiVEtMQUp1Z0Jkb2NtTVlqSjlwTDFrU01fSV91eVBqaHNzeF9zT3JSMkFTY25pRUVFWERWUF9xU3VoZWN5YURV?oc=5",
       "date": "2026-11-17T08:00:00.000Z",
@@ -85,6 +145,16 @@
       "source_id": "google-news-hi",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONTREN2FpNW1HQlhIV0t3MXA5MXlsT3dqeDJ3VGQyUFV3ZlRKeXowdzJocTR2bmlZU3ExNmhmVEl0VDU0VTlqekhiclRkcTNBdDdUQ3RMLWE4cHAtNUNQNm5RN3lzWnZPZkpobGttVlFmT0Npbk9GemNtRkFuSzFid2JSdy1mVlEwOVVuU0drMjMzYV8xQTFTcC1jOWhzLVNDNGJ3MU9qYUIxa2lqazVRSHJLN2c1cTRKTEFtbUlKbHlsZw?oc=5",
       "date": "2026-11-14T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "IIT Mandi"
+    },
+    {
+      "title": "आईआईटी मंडी का AI मॉडल खोपड़ी से खोजेगा चेहरा - jeevanutsahnews.in",
+      "source": "jeevanutsahnews.in",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOENoZUM3bWlvb29aUm80ZlhFTC1ZNS0zbWphMkFTcVoyTERzY19YNEdjN295Y1NETUUxTFYwa2IxMjlHWDFlR01USkc2c1VZbnhWSjVzd0l6TkJZRENwdFlWcjRpT1pRcWdTUnhHbEozREoyQkEtUDBVSkk2andWX1psVjBmZUdKUlliRFJpN3VzWjVEb3dnMi1ReDc2TVJrV2Z3bUpfUFY5aU8zc3c?oc=5",
+      "date": "2026-11-08T17:36:09.000Z",
       "kind": "press",
       "lang": "hi",
       "match": "IIT Mandi"
@@ -135,76 +205,6 @@
       "source_id": "google-news-hi",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUWdqNmNWQ2U2OVRDNTBudjYzb1lZUWRWZzc1OUtqLVpNVjY3bVdMYVZHYTVYZ3J0TDBXelVIaTBtYTNsNVUxREFSVFk0M2ZCalNJQUpfTFM5b0dmRlpaRkJ4UXB6Z2NfUUJMby1IT2pEUTBfU1l3aXNmRWEtdDBHUzltN3V0RFowMWU2MFdsZnJwZXJJWW40cEl2bGNQbFJSRkllU3J4TzBZbGpzeGhNRGNSckVrdG5mUk9vZw?oc=5",
       "date": "2026-10-31T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "IIT Mandi"
-    },
-    {
-      "title": "IIT मंडी की नई तकनीक: ड्रोन दिखाएगा रोबोट को रास्ता - jeevanutsahnews.in",
-      "source": "jeevanutsahnews.in",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10UmhzZGdBempoMzBqZ0xjbm9lX3BHeXl6NW5SQXh5QzhOX0oyeWpjRGhsWXQ5R3hBRmttUzZSM3NhR0VabHgtLTZac21FcTdaUVlzaDdpLVhRRml0RzZnQ25IZ1Izc255ZHdBQ0Z6TGZjTDhCNTlr?oc=5",
-      "date": "2026-10-30T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "IIT Mandi"
-    },
-    {
-      "title": "IIT Mandi launches ‘Science on Wheels’ to promote practical science education across schools in Himachal - ET Education",
-      "source": "ET Education",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQelUyNXdOR092MWwtSkxyQWl0XzVRb1NtRWxTbDNUakRKX3ZQdi1YZGx1dnhhclpQYTJtS1JSN0tURmxSUEdXVkUxZFM4bWpTWXVCNFV3Y2hLTk9kOE1RQktTWjBTTjc2bTNYZVh4bVdSNlBZMzNtdXIyWVdpOUItOUdxRVlyT0dsOGhrSUVidHpBb1F2VHZRd2wzOWoyaWNLU0hUYVE3TWdENWZXRWs5aF9zVHAzS0dYS1l6WmZwb2FaWE9aeUNlUjlPdkZBRDRwYWRBWkJNQ2I5VXk3enFCVnFDalJFQTE4RHloUVBQVzY1N0x2cUFPYl8xaWV0LUdkS0tiaGIxSlg4UjUwaWfSAZMCQVVfeXFMUEhDdkFfRUc2dUM5QkpINWY4RmJ0OVZDek4zT1A0OEVENUZPV1Y1amI5cVlod2xPcVFaRjR6TWNXa2NCYUdnREQ3azBlQjJ0cXY5VzA3SWRpczZaNVJtUElONXpWeVRtMHpDMlBrX2Y3OGxfNmFRWnZZanFuX3VhdFRQNm80S282STJEQk9fblFhUUNOVFIxdzdDaU1ybm5Bb1h4ckxtOXdJVW9vbm5EVHNnYndJU055RjlJcDQxYzhiVmhiZFlSeXdDOTFJbW5JazhodjRlWTNnOFBqbEV6R1A1S1IwVHY0VzRZMXBwVnM2ejBGNEs2b3gyT093UXUzQm5RRFBRdnBGZXhRdzZ1SUdTdHM?oc=5",
-      "date": "2026-10-28T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "IIT Mandi"
-    },
-    {
-      "title": "आईआईटी मंडी की ‘साइंस ऑन व्हील्स’ पहल से ग्रामीण विद्यार्थियों तक विज्ञान - GK Today",
-      "source": "GK Today",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQVzFOTFRwNjI5T3BXcENVOXVGd0dydFE3a3pObU83clRsdGJWZ3MwWHBKa2lUeVhiT2tNVjVpNnJPOEpnWmI2RlhYMjNQRkV6NVFaNUdKaW9BbVVjX3RHUTJOTnBZaS14ZVZWeE1ERWFVSVVvdUpuaElQU3lUZG1xTGFhb1c5RWVkUmFfRFZCVmw4UXZldGpndmVNaURkREtteVFrRUxEMEpIUnoxWlFVbjl2ZzlGaU16aVN2WGdickFjamx0cm51VnVOQnhlR2w3LXhRNHZoN2wwM1c5NkN2b0ZlQWl6djA3S1N6ZW1yZS1ZenBGbUlXQ2ktTWMyQ21wZnMxVXRwR0pRQWNmVml5YnhiSFp6dm9sWHE2b21QaEg3Q002R0x2NmIyVTBSUDBNejQ1amt5bmotdG8?oc=5",
-      "date": "2026-10-27T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "IIT Mandi"
-    },
-    {
-      "title": "IIT Mandi Launches ‘Science on Wheels’ to Bring Hands-on Science Education to Schools Across Himachal Pradesh - www.pib.gov.in",
-      "source": "www.pib.gov.in",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VZWh0NzRUYmZqM1dZWnI0TVFWVVpSTFJRc2R5REZUYlgyYV9KMm5wbmxPYnBBbUJOMjFIeV95S2ZmY3hMeGZaWnhQN3ZqSmtxNFV3c0daaElnZjFmQWRqejMtNF8yZFFQ?oc=5",
-      "date": "2026-10-26T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "IIT Mandi"
-    },
-    {
-      "title": "An IIT Mandi classroom, a theatre stage, and a student learning to believe in himself - India Today",
-      "source": "India Today",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSnhmd2dBVEJUZGxYSDkwbEdCX200NFRfbm5YQnRFWTM0UkdnWnF0Z1E5WHVKLTFQeExCSEJCcDRRYkkxVUhwOTZnSWUwR2c2T1BsbWlfRTZnOUpmaFptZDRZXzZmSk1fdEJ3ODlESTJwdXlNSkpmNVRrM3VOclExWUU1cE9UMjYzX0tDeHdvUWpMQk9abmk3YkVKYkU0Rll4ODNXWXVDRG4wbEFKU3lYbThLbDFDbnpaNHlVU0Zqa0g4R0pGZjRpbk9wVkwtcGJaMjRPbXZMazR6cVpwclZMQW1nM0hiTmJIcnJrR3hB0gHzAUFVX3lxTE1qRFczMkVfbC1MTXZwdEhWUkszRDVPYXhoV0s2U2RkS1FMNFJLSzV2UVI3VmJKNVM1VnBBU2ZEd0xwMjZ6M0U2VF83cVdCaTQ3VExMZWYzVGFTazJiRVc2cGZ1UWNfcWc1aWQ2cDR6blpwLW1Ha1pVUXJNbzZ6NVZ4eVhwa1laM3BEbHVFUFV6Ulp3S3JncVUzR0ZSY1dzU2FjeVZoZVRuYjgyM2JwSFVlY0JtdXpSOWdybTU0SU5vRlFTRHl4bnI4WkxJeXFxaERiVzJBN0tjOGowS0YzeFNmc2M4b08wWHRxSjhtUUpETnc3OA?oc=5",
-      "date": "2026-10-26T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "IIT Mandi"
-    },
-    {
-      "title": "IIT मंडी की सौर ऊर्जा से पानी शुद्ध करने की नई तकनीक - jeevanutsahnews.in",
-      "source": "jeevanutsahnews.in",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc1pCRmFXbDJBNF9lamxUM2pvanF0Q1FRcUhobFE3VkRCZXFzRXVPejEtX05UcXFxdnQ2OGJyRkNkOUtYRDg2NXBJODFpTS1PU2twWGxsWElsWGUtYXI4MnBMMjgyX2tRS0JCemlrUk5tTzh0S0FCRGVaUlp4UGdwVDhfOXpoYWNY?oc=5",
-      "date": "2026-10-25T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "IIT Mandi"
-    },
-    {
-      "title": "सरकारी नौकरी का घटा क्रेज! जॉब सीकर नहीं जॉब क्रिएटर बन रहे भारत के युवा - ABP News",
-      "source": "ABP News",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObjNSVkRRMGtERF9ocHVXZFlMY3dZWHEyZ092ZWhTZzBqX0cyek5nU0NvanZOZ1dRWnlsM283MmZNU3RVeGNhSGFlSC0zWERJMEU5YktWT1BxQ0ZfZW9iU0tESi1PaUNEMTNIMFNxUXI3SFB2R3k1bGJDWU9UQUs2Xzk0bmF3ZmNtQU5iaFpoSjJyTWZJOWlnTnpaMmNMeFB2Ny1PU3F2RFJTMkdGTUdmSVdfdzd0bnRPRFdPVzRLREFrT2lxWDdRYUFmYXdZN2h5OU1wT3doNVZ2b216b0haajRsdUduNEFOTmhEZU9yODRGd9IB9wFBVV95cUxQZXI4cldJZ3ItTXhLR0tES1BRanMtZm1pLTJtMGZ3VmFuR0xKN2VHQWR6andXM1hCYXp0RHFXZTJ5RDVnSF9LSU0wTk5FWGpjcGMwNDBVb1hxYzN2aWktMktQbmZyWUxIQTgxaUNiRGY3VVYwVEM5a1o4OUVBUXFmN1ZzV0x1cVgwdDNmbUVKYlpGM0o0UmVhVVF3azFnem0yMlR4NkhYdzNkbG1Ydkw1aGJ2dnVMOE9MY0RSWkVwZFNWWjFuNHhSaTl0MlJfM1diSlFibTI4bXFPeC1HeVRILWotMjBOLU1rUldEaTl1Vlo4VWNHMzBZ?oc=5",
-      "date": "2026-10-23T07:00:00.000Z",
       "kind": "press",
       "lang": "hi",
       "match": "IIT Mandi"

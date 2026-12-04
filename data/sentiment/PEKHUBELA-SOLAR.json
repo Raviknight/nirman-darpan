@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01T08:48:36.891Z",
+  "updated_at": "2026-12-04T09:52:21.633Z",
   "project_id": "PEKHUBELA-SOLAR",
   "press": {
-    "n": 13,
+    "n": 15,
     "positive": 4,
-    "neutral": 7,
+    "neutral": 9,
     "concern": 2,
-    "avg_score": 0.038,
-    "avg_magnitude": 0.238
+    "avg_score": 0.04,
+    "avg_magnitude": 0.213
   },
   "youtube": {
     "n": 4,
@@ -18,12 +18,12 @@
     "avg_magnitude": 0.4
   },
   "overall": {
-    "n": 17,
+    "n": 19,
     "positive": 8,
-    "neutral": 7,
+    "neutral": 9,
     "concern": 2,
-    "avg_score": 0.124,
-    "avg_magnitude": 0.276
+    "avg_score": 0.116,
+    "avg_magnitude": 0.253
   },
   "top_positive": [
     {
