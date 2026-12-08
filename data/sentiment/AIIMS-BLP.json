@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T09:52:13.520Z",
+  "updated_at": "2026-12-08T06:20:25.054Z",
   "project_id": "AIIMS-BLP",
   "press": {
     "n": 0,
@@ -11,38 +11,43 @@
   },
   "youtube": {
     "n": 44,
-    "positive": 35,
-    "neutral": 6,
-    "concern": 3,
-    "avg_score": 0.434,
-    "avg_magnitude": 0.52
+    "positive": 32,
+    "neutral": 10,
+    "concern": 2,
+    "avg_score": 0.427,
+    "avg_magnitude": 0.502
   },
   "overall": {
     "n": 44,
-    "positive": 35,
-    "neutral": 6,
-    "concern": 3,
-    "avg_score": 0.434,
-    "avg_magnitude": 0.52
+    "positive": 32,
+    "neutral": 10,
+    "concern": 2,
+    "avg_score": 0.427,
+    "avg_magnitude": 0.502
   },
   "top_positive": [
     {
       "source": "youtube",
+      "title": "best youtuber for medical i mean yeah man i will c0me for this 2027 lets go",
+      "score": 0.9
+    },
+    {
+      "source": "youtube",
+      "title": "love you boss amazing content 😇😇",
+      "score": 0.9
+    },
+    {
+      "source": "youtube",
       "title": "the song.....omg it's so nostalgic of 2020 era , every tour had this back ground music......btw the campus is soooo pret",
-      "score": 0.9
-    },
-    {
-      "source": "youtube",
-      "title": "Ya Allah help me getting in this institute its my dream to study in such nice college and full fill my dreams.... I want",
-      "score": 0.9
-    },
-    {
-      "source": "youtube",
-      "title": "My dream college Very beautiful aiims",
       "score": 0.9
     }
   ],
   "top_concern": [
+    {
+      "source": "youtube",
+      "title": "This hospital is just next to my house like at a walking distance like it takes almost 10 20 minutes to walk to this hos",
+      "score": -0.2
+    },
     {
       "source": "youtube",
       "title": "Bhai is saal milte hain\nMay be I'm coming in 2026",
@@ -50,13 +55,8 @@
     },
     {
       "source": "youtube",
-      "title": "Ye aiims ko dekhte hi pyarr ho jata h",
-      "score": -0.2
-    },
-    {
-      "source": "youtube",
-      "title": "This hospital is just next to my house like at a walking distance like it takes almost 10 20 minutes to walk to this hos",
-      "score": -0.2
+      "title": "Bro how is the department of pediatrics is it worth taking in bilaspur",
+      "score": -0.1
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

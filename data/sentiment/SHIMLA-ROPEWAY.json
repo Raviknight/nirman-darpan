@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-04T09:52:24.777Z",
+  "updated_at": "2026-12-08T06:20:49.523Z",
   "project_id": "SHIMLA-ROPEWAY",
   "press": {
     "n": 12,
     "positive": 4,
-    "neutral": 5,
-    "concern": 3,
-    "avg_score": 0.017,
-    "avg_magnitude": 0.25
+    "neutral": 6,
+    "concern": 2,
+    "avg_score": 0.033,
+    "avg_magnitude": 0.233
   },
   "youtube": {
     "n": 6,
@@ -20,10 +20,10 @@
   "overall": {
     "n": 18,
     "positive": 6,
-    "neutral": 6,
-    "concern": 6,
-    "avg_score": 0.039,
-    "avg_magnitude": 0.344
+    "neutral": 7,
+    "concern": 5,
+    "avg_score": 0.05,
+    "avg_magnitude": 0.333
   },
   "top_positive": [
     {

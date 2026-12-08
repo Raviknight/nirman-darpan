@@ -1,36 +1,7 @@
 {
-  "updated_at": "2026-12-04T09:51:48.675Z",
+  "updated_at": "2026-12-08T06:19:44.452Z",
   "project_id": "GMC-NAHAN",
-  "count": 2,
-  "suggestions": [
-    {
-      "category": "litigation",
-      "severity": "medium",
-      "kind": "issue",
-      "duplicate_of": null,
-      "first_seen": "2026-10-15T21:53:50.501Z",
-      "title": "'सरकार एक इकाई है, विभागों का अलग रुख मंजूर नहीं'; मेडिकल कॉलेजों में आरक्षण सीमा से अधिक प्रवेश पर हाई कोर्ट नाराज - up high court slams govt over excess medical college reservation - Jagran",
-      "summary": "Auto-detected from press: \"'सरकार एक इकाई है, विभागों का अलग रुख मंजूर नहीं'; मेडिकल कॉलेजों में आरक्षण सीमा से अधिक प्रवेश पर हाई कोर्ट नाराज - up high court slams govt over excess medic\" — review the linked article and edit before promoting.",
-      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPREZ5dWRpT0JjeTZHZUZ5WlRialZCUlotMzNxVVpYY1poRXY4WjVvdG1zR0Qxdk9LaHNNRDBHd1hqbmZkSGJ4ZTFkeE9rTXJySXVHTHRLRGg0dmF3bXY4N2VMQ1BBcm5fNU9ZdTNmMTlvelB1ZEh4SldJUmZyOEhudTE5YkR2UERqOFViT0hINVpTWXFDNDRVeEFuczNwMjItRWJlQTMxLXZlMzlXOHFYZWhkSi1GUjRnWFB6ejJvdGlxMUtiWEc0?oc=5",
-      "source_name": "Jagran",
-      "lang": "hi",
-      "date": "2026-10-13T07:00:00.000Z",
-      "matched_term": "high court"
-    },
-    {
-      "category": "incident",
-      "severity": "high",
-      "kind": "issue",
-      "duplicate_of": null,
-      "first_seen": "2026-09-07T21:52:27.673Z",
-      "title": "4 Killed, 9 Injured As Bolero Camper Falls Into Gorge In Himachal Pradesh - ETV Bharat",
-      "summary": "Auto-detected from press: \"4 Killed, 9 Injured As Bolero Camper Falls Into Gorge In Himachal Pradesh - ETV Bharat\" — review the linked article and edit before promoting.",
-      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWFV6VDgzUWJZakFmYUhIWlFEbk9NUERmejZSYUpXUGpoODJXVkFBazFaVHpCSmVQUjBRdC01aEpmLW5BdDhJZkRKZERaUnNMVUJ0a2xmUU96Q1BqOHlCVklhNzhjLTVTd0xFSzR4Q2pTUWVISVpRQVV3MUlxYU83M2hjZGZKRXFxdHlRZnRqSTVEVUVFaFdjVXlFb2R5cC03SmFoUGFQZ1VXU0hha1BzMGtaX3ZhR2NfZEJLWXlqQk91ZF9xUWfSAcsBQVVfeXFMTnhrMEEwSTJ1NFV5RDhheXdOOEhUNjhaOW9OUldad2RWY2hobzVnZXQtNGtJWXVBUm5vQnVqMGo5VTRmeGEwaE9uVlc4a3pPdEVRQllWUTJORl8yVDZVeFNuUU5rb0RwX29MeDBzSGswUDBpNFFPenNWazZPUGdKZmxUNWtBUXNwMVdzWllFekZDeW1QVmV5SExfNzQ3MGoyR1IyVkYtRzdFZXBVZE9URUItajBucDR5bU1vN2RqQWdJTkx6Y3cwY1BxX0k?oc=5",
-      "source_name": "ETV Bharat",
-      "lang": "en",
-      "date": "2026-08-12T07:00:00.000Z",
-      "matched_term": "killed"
-    }
-  ],
+  "count": 0,
+  "suggestions": [],
   "methodology": "Keyword scan of press snapshot. False positives are normal — a signed-in moderator reviews each before promotion. Categories: incident, defect, audit, grievance, litigation."
 }

@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-04T09:52:23.906Z",
+  "updated_at": "2026-12-08T06:20:47.940Z",
   "project_id": "GMC-NAHAN",
   "press": {
-    "n": 3,
+    "n": 0,
     "positive": 0,
-    "neutral": 3,
+    "neutral": 0,
     "concern": 0,
-    "avg_score": 0.033,
-    "avg_magnitude": 0.167
+    "avg_score": 0,
+    "avg_magnitude": 0
   },
   "youtube": {
     "n": 21,
@@ -18,14 +18,19 @@
     "avg_magnitude": 0.505
   },
   "overall": {
-    "n": 24,
+    "n": 21,
     "positive": 10,
-    "neutral": 10,
+    "neutral": 7,
     "concern": 4,
-    "avg_score": 0.25,
-    "avg_magnitude": 0.462
+    "avg_score": 0.281,
+    "avg_magnitude": 0.505
   },
   "top_positive": [
+    {
+      "source": "youtube",
+      "title": "Nice hostel lucky broo",
+      "score": 0.9
+    },
     {
       "source": "youtube",
       "title": "Good 👍🏻 Keep it up...",
@@ -34,11 +39,6 @@
     {
       "source": "youtube",
       "title": "nice talent keep it up bro",
-      "score": 0.9
-    },
-    {
-      "source": "youtube",
-      "title": "Nice hostel lucky broo",
       "score": 0.9
     }
   ],

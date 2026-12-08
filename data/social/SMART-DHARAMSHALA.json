@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-04T09:51:27.612Z",
+  "updated_at": "2026-12-08T06:19:24.128Z",
   "project_id": "SMART-DHARAMSHALA",
   "counts": {
-    "press": 65,
+    "press": 61,
     "gov": 0,
-    "en": 42,
-    "hi": 23,
-    "total": 65
+    "en": 39,
+    "hi": 22,
+    "total": 61
   },
   "mentions": [
     {
@@ -58,16 +58,6 @@
       "kind": "press",
       "lang": "hi",
       "match": "Dharamshala Smart City"
-    },
-    {
-      "title": "Dripping Springs Community Library to celebrate 40 years - haysfreepress.com",
-      "source": "haysfreepress.com",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXc0R1JNNHR4WmR0MkZkS3pJQV9xN3VQTXJ0bmN0Y0N3VUFTeE1vaWViYkRXaEhHSDBWSGdmTlc3STNfcTdrSnJKU1ZlbWN0NVZaUmZYSm9aMWlyblIzX25lUHNXU3JPbDQwWnVjakNDc3g0OWpXbVlGLW9Rell6VEQxRVJ2TXJQUl84eWgwVVZ2OHRJekZtQl9uS05TNzQyUXc?oc=5",
-      "date": "2026-07-29T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "DSCL"
     },
     {
       "title": "Himachal Pradesh Government - himachalpr.gov.in",
@@ -130,16 +120,6 @@
       "match": "Dharamshala Smart City"
     },
     {
-      "title": "Arihant Capital buys over 2 cr shares in Davangere Sugar, stock Zooms up nearly 10% - Press Trust of India",
-      "source": "Press Trust of India",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPXzd6djFHaHBOeUxuYTZyWC1TLTlaOWZEVXdSU1FlOGx0OVBKc2staTFpYWY3bUNkWk9ZOV9DNjlzbkJJTlJVZ1B1R0h3WUsweGo2WDFTMVotcHNlcndNR2czRmdRQ2ZYaVRxcUZjd1hvUDFma2VGaGJrVS1fR3lrb0VMSjNXVGJVY0JaellGanV5dTU3U25DSTJxMi1YT19qVjl0S0pGTmdtZnAzTE5lYXJncTBRMHRWUU9hSDYwdHhJS2JRd0E?oc=5",
-      "date": "2025-12-20T08:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "DSCL"
-    },
-    {
       "title": "धर्मशाला शहर को मिला 25 करोड़ का समृद्धि भवन, तीन कार्यालयों का होगा संचालन, अब नगर निगम का पुराना ऑफिस भूल जाएं - dharamshala gets samridhi bhawan a 25 crore smart city project - Jagran",
       "source": "Jagran",
       "source_id": "google-news-hi",
@@ -200,11 +180,31 @@
       "match": "DSCL"
     },
     {
+      "title": "Dripping Springs Community Library hosts art event to fundraise $5M for new library - Community Impact Newspaper",
+      "source": "Community Impact Newspaper",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTU1STnVXR3RlZVlQak03ZmRpNDJPVm5Sd05ma1dKbHBueGVXUnRTaTJkcnhJUWtDVzhhQ0Z3QnJQeGxzOUtfZjF2bEVObkkyeDFHMm82di16Q3JtNUZiVVhLZDdyRkRuTV92M1gwQ1dfRHZ0YWkzY0wtb2JkN3ZfM1JMOENQQ3djcHNSWmtnN2l4eEhMSlVYVWFkVklKS3lEOExtZE9Ld21nSUM4WWEyN19KWmhIOGNTR052Mk5nd3RqZkFlaDlkRFRSVXZYaGlNR2RoWWVXWGRPTF95WXVSa2tYa2JkTkRsSjhNZlZ3?oc=5",
+      "date": "2025-01-23T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
       "title": "Davangere’s Pre-Paid Auto Service Stuck in Limbo - newskarnataka.com",
       "source": "newskarnataka.com",
       "source_id": "google-news-en",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRnBsZEJ4bGFsOVdSRmNaRDhMVXFiWHhYYXR6TzhJWjV2azhiQXctZkZ5ZWlyMnZxd0h3aGtOMll5R1BxbUxNTU9LSGJRaHZNVzBlU3VIV2l1TmtlVFZ4Y0I1S2xaZTZhUUZ5aDN1WWp4Zm5SUWxtajJzWGR6Y1BmOXppRXd4UlR4QTZRSC1vUXJnS1BacUVRemJB?oc=5",
       "date": "2024-12-18T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "Remarks by UN DSCL/RC/HC, Imran Riza at the International Conference in Support of Lebanon’s People and Sovereignty [EN/AR] - OCHA",
+      "source": "OCHA",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYjF4OWlZMElBa3NBc1dIZ3dfamo2QTFqcjJyNGk3cWtoWjBtMnNJSzRfdVNFVHBWa1Nva1NzcUQ0UTcwUUE2MGw2ODc3OC1YbVpMZEFENTl5VVpUSXh6WVZGMnZ5MHEtMDJSWnp4VVNobTRwOWJYTDg2dldxd2JnZC03ZzlrYjJneGlGWHAzY3ZMNnVidjdqOWRtRmNaVmhpbmVna3BpT09ad0s2ejBxTEFrU191U2s3RTdOOUR2R2dTdXRxekxjOUkySmpudUYydExiZ1Z1d1BOdmthMmJQUm4wSG1EUQ?oc=5",
+      "date": "2024-10-24T07:00:00.000Z",
       "kind": "press",
       "lang": "en",
       "match": "DSCL"

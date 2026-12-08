@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-04T09:52:10.958Z",
+  "updated_at": "2026-12-08T06:20:15.441Z",
   "project_id": "MANDI-AIRPORT",
   "press": {
-    "n": 5,
+    "n": 4,
     "positive": 2,
     "neutral": 2,
-    "concern": 1,
-    "avg_score": 0,
-    "avg_magnitude": 0.28
+    "concern": 0,
+    "avg_score": 0.175,
+    "avg_magnitude": 0.175
   },
   "youtube": {
     "n": 2,
@@ -18,12 +18,12 @@
     "avg_magnitude": 0.05
   },
   "overall": {
-    "n": 7,
+    "n": 6,
     "positive": 2,
     "neutral": 4,
-    "concern": 1,
-    "avg_score": 0.014,
-    "avg_magnitude": 0.214
+    "concern": 0,
+    "avg_score": 0.133,
+    "avg_magnitude": 0.133
   },
   "top_positive": [
     {
@@ -47,12 +47,6 @@
   ],
   "top_concern": [
     {
-      "source": "press",
-      "title": "Himachal Pradesh’s poorly planned Mandi airport risks its limited fertile agricultural land - The Caravan",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON3Z3cEUxbHF5bzFKOEQtWWxicHV2LVJnV25GbzlUYVUxbDc2S2NmZjZYZUV2NFFQZXI1QjkxV3pqcWZpNm1LVDRvLVM5amVEWm5WeWtxLVY1N3F5cjkydnR3UGxsMlVTVFo3UmJaamJsa2M0TFM3TW0xNk8tOGlpc2tlRU9MekI0cEVURTRLZTFmRUFVWUFJNHloZjdFVVlFMHpzVGVrQ2lnaWRsWEFSYUd2b2hOSTZGSlV1ODRGTFd5TVhGd3dmSA?oc=5",
-      "score": -0.7
-    },
-    {
       "source": "youtube",
       "title": "Jb joia ram ki double engine srkar thi tbh kya kia",
       "score": 0
@@ -62,6 +56,11 @@
       "title": "Who is Suman K Bery? - Business Standard",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oLXBTQ3hjbWYwRmZ0Y3BNME9TSlNCYVpTWkhSVDhsalZTSWF2a25EV1dHdDVQd3BtMEFBMHpKQzEzTDFMeWdNd3hpTHFmeXg2eTJoelpNN1BYWlEzQWllSXJfNVVIc05vLWg0?oc=5",
       "score": 0
+    },
+    {
+      "source": "youtube",
+      "title": "Hotel room book krane ka budget nhi mila",
+      "score": 0.1
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

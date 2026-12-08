@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-04T09:51:14.027Z",
+  "updated_at": "2026-12-08T06:19:11.849Z",
   "project_id": "DHAULASIDH-HEP",
   "counts": {
-    "press": 43,
+    "press": 39,
     "gov": 0,
-    "en": 33,
-    "hi": 10,
-    "total": 43
+    "en": 31,
+    "hi": 8,
+    "total": 39
   },
   "mentions": [
     {
@@ -17,16 +17,6 @@
       "date": "2026-11-16T08:00:00.000Z",
       "kind": "press",
       "lang": "hi",
-      "match": "Dhaulasidh"
-    },
-    {
-      "title": "CM asks power dept file affidavit to take over 66 MW Dhaulasidh Project - Daily Excelsior",
-      "source": "Daily Excelsior",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbDI2cDFEUzRBT3FSVmkwVHIwU28tY0cyNTdQU0VaYXZveDZKSndQcDRoQXh1LXEyalJTb2IzT2JXSVZndlFCazFYNy1iOEhaa3NsY3ItNzRPMjBKelVqWTVJZXJSbW05ci1UOHFMQ3UyZmJ0LWJKOFBWWkFfY3lWSlBVQlFhX1BwSWVYSnB6bXJyZnVHRk42NVFVZDBLVTVCbENiSG530gGqAUFVX3lxTFBham9PMWI0Z3p2amY4SGpKWFVQaUxTMnVNX3VTSElHRjc0SzhlTTgwVlpERkczaFpSQXg4SVFQZl83ZWE0WUZSQ2JObEpMVm1rMnJMX3NUck9faThib29CbEFkbkJ6MXQ4M0lOd0lNdl8wcFNZZGdfWE5lS0xhYTNpa2oxOUs2Q2NSTm00ZEJrTWo0UUhsbEpraG4tYkNNOWZmZmliR3AtWUZR?oc=5",
-      "date": "2026-10-01T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
       "match": "Dhaulasidh"
     },
     {
@@ -57,16 +47,6 @@
       "date": "2026-10-01T07:00:00.000Z",
       "kind": "press",
       "lang": "en",
-      "match": "Dhaulasidh"
-    },
-    {
-      "title": "धौलासिद्ध प्रोजेक्ट लेने को हाई कोर्ट में शपथ पत्र देगी सरकार, हमीरपुर में बन रहे 66 मेगावाट के प्रोजेक्ट पर बोले CM - Divya Himachal",
-      "source": "Divya Himachal",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQYkdhS1NHekRqWktrM2thVUI3Y0c1SmhHd0VzUnkxV2FSR0tEM3NYQW5DX3RoWGQyTzk5QmxlM3EzbkJHb2MyUTdOTDdHd2RteVFTd3NBVXdkbVpKZERLSHhXSW1oNlRvYXV1Q3cwWnNVdGRZbE03R09FQ0VrS1J6S2ExZmlzemo1N19WNGtVaFEySmNwY0toY01MRjd2eUQtdUR3eU9fb1dLSl9KZHFuZHFraEFXaU02U1BmRGlSSGp6UHZ5M3pCUFg4RDQzbWhoNlJRbVdQOG9DeTBiQ0l3Yk5rb2I3anBXQWVkdUlLczdFOFBOeFcxTC1ERGZYZ09wU0VMbtIBigJBVV95cUxNZk1RbnhSQzhjQllGMW0tYkM2NkJQMTNwM1gtOTJhdmRjc1ZiZmVfc2M0M1A4ZjVNbGp1Xzh5UlFmaHhwUUpSRHhqS2NmYlVZSGVqazc1ZW1WdkNKdXNGU2drOUxmLVVkOS1NQTVzeXZvd0ZyTGJTZGdLZlJTdjVKcXpjQWQxaVVxLVRORTFMY3ZZY2ducFdMQXZyRWxCM1h4MzUzb3FmWGlOaXVhYkdua0xaU2I3cEoyVy1qWnhaZWdadFBPYVdNR0ZoQzZsZDVCYm5lR3RRdkxGbWtqTUFlcGlJVEc4YnlSdWNYa01FR3NOTDFKenBSbGE0ZFFtMlQwSUUtVF9TT0xwQQ?oc=5",
-      "date": "2026-10-01T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
       "match": "Dhaulasidh"
     },
     {
@@ -105,16 +85,6 @@
       "source_id": "google-news-en",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUHFSd2ZnODYxZmdJYXJoempHSGhEMlBYQUlGS2xEU2poeG1ZMWJLdjFqd1FkY0pjdEtWamdydG5Hb1UyRU1SX3B4UmtXb3VYOW42R01qM0NZcjZ1Nm92VWNidmIwMFNXbi1GekhMTmFxOGNxSWpyYmI4M3JJQXkwd0FDWHY0M01IUlE1RVVqVThLN3FzY0cyTUJmVE5URWppQ0lMbW80TWxxZUxGTXfSAbIBQVVfeXFMT3NldlM1M2ltR1hnSU1JNUEtQzZhblBJMnhkV3AwNEZWTjBHZnZEVG51Rnd4N3g5QU5CczE5ZERPZm1jY2lFSFdXcHBaamN4aVlMQ3FLTkFfcFVKaUNoR2pGR1dZZElvMGFDU2lDY3ZQUWNIRzlabm9IZEpiX2J2LUNESDZaWnR4a01YOEdWWmVHc2J2YnVESm5FeUNQMHFCTkZIblVtVmViXzBWYzlwMURxdw?oc=5",
       "date": "2026-09-25T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Dhaulasidh"
-    },
-    {
-      "title": "Himachal: BJP questions govt plan to take over Dhaulasidh project - The Tribune",
-      "source": "The Tribune",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcUwtWmZhanh6Ty1vTkdhampzVUR5Qi1tSmJNVmE1V2dvVGNycHdlSk5aWTVQU3JYTUZBTWpoZm1Pc3BMNmNRN0dfR2ViY0ROV3lYT1QzS3FyQTJUSmZ0M3NUdFFDMGxQYWhlRWZxQWZqMm9tMzh0VWkwWnZMREthSjdXZ051Y29JNEktSFloUDkxQ1RNNHg1YW8xUFQxYzJFelZqbWE1QVU2ck3SAa8BQVVfeXFMTlRjMjRrLTJicHA3NFhHaEVOeHFnQmNBb2FpZ3VIQVBicUVpcndJZGEwckZJYzBLRWVpdk9Fc1BRV0RTdFNydkFjRENZNnhoclVUdVpaNmxkbVhlbzAzX1lKM3RzcmVoaVZFYXdVYnNqaUxDblFkWDZvYVJTMDNBOTZUdGhVZk9JbWltU2ZBczVOcXRIdkVGeDFheEFPalZjVUJWOVdwaHZvQlNQVGxjdw?oc=5",
-      "date": "2026-09-21T07:00:00.000Z",
       "kind": "press",
       "lang": "en",
       "match": "Dhaulasidh"
@@ -190,16 +160,6 @@
       "match": "Dhaulasidh"
     },
     {
-      "title": "800 करोड़ रूपये देकर एसजेवीएनएल से वापस लेंगे धौलासिद्ध प्रोजेक्टः CM सुक्खू - himachaldastak.com",
-      "source": "himachaldastak.com",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNGRPc2pyVENfcFh0NXZiMmFGei1zZ2tNaXh2NENyMUExVWNlV0dLUXdLMkQ5NWRlN2MyZUV4N08wUGZxQmpwV0wwWGFNRkJuWG9LSGhPQl8zMEg0RkJTeU1Na2dpaGhjLXROZGZiRVJYaVROLUc3VzdPWjhzMk16SGcyaXRQTmNydUxJZQ?oc=5",
-      "date": "2026-09-18T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Dhaulasidh"
-    },
-    {
       "title": "HP CM Sukhu Orders Takeover of Three Hydropower Projects From SJVN, Setting Stage for a High-Stakes Legal Battle - HimbuMail",
       "source": "HimbuMail",
       "source_id": "google-news-en",
@@ -207,6 +167,46 @@
       "date": "2026-07-08T14:34:18.000Z",
       "kind": "press",
       "lang": "en",
+      "match": "Dhaulasidh"
+    },
+    {
+      "title": "Himachal CM Sukhu orders takeover of Sunni, Luhri, and Dhaulasidh hydro projects from SJVNL - ANI News",
+      "source": "ANI News",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUTY2Z3FTOWo3dDZLQXBZZ1RhVWVLUDJoNnZRc0xZTGJLUFQxc1FzbnRsUE1PXy16dkxNbVBHRXpYM29jVkEwcGJLUXltWFZEbXhDWWZpUlFhcksyU0VHMVZZU1VVdW1hN3R1R3FjS21PdDdyMzhBTGE4a245X0IxMExHN3pKaVk0aTBRRmxDdWlXcWZtS3FrT3ZzQ3lmVUhDem42WWF1LXVXbGI0T1NDVXVmeUE0UldtSlJGU0psbW5MQXpTdDBGd3k1UndNVVVWdk52NUNEWGVTOXl1Tkt5dTFEWHJyc3JG?oc=5",
+      "date": "2026-07-02T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Dhaulasidh"
+    },
+    {
+      "title": "CM directs initiation of process to take over Sunni, Luhri and Dhaulasidh projects from SJVNL - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYTBwTXE2clNIbl9KeTNjeVY3TF96NHhhZWF4MlRONGY4dkppbGx2QWVHUTdCZko2TGJoeDdDMGMyRDJwc2hTQXlCRTAzOHlvbWNBRi1HMGNFNHo0SlRwSEhLOUc4aG41cGZtdTc5ZzdSclRralBkT2ZodURzTEZaMFY5ZXNqd0ZETThDUzFuMmstUkp5c3l4NDRSa3BoSmxwRndrLVN4U1Y1X0tncUpnMm01Vnd0NjZtaGw0Y041R2hsclJZVU9kMU1tbUFrZkJVOWfSAdYBQVVfeXFMTktBN3hMMnZJN3pnN3pOS3ZhYU03LV80Tk9Pc0lZVF96RDd6Q1M2T0ZLV3FGRzBaejdvWDJacG5kVG5vV2RXdDloVVJqbEhsNFZXU2hXcDV1eFYwdF84OHRsY0ZJUFVHbFZKa1ZydTQtTDZVeEg0YndLcG1fMlBlRGVHcElhU1RYV2JidmRZSWRYdmoyMDRTSEZ5S2xXUlREUDNUem5qVGpGNEFsQzB1emtxLWo0YXFKT0E1V0c2WlhkS1RSQWlyRXFDbi01d0h6bkhncjdGdw?oc=5",
+      "date": "2026-07-02T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Dhaulasidh"
+    },
+    {
+      "title": "SJVN signs PPAs with GUVNL for 658 MW green power supply - scanx.trade",
+      "source": "scanx.trade",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbG5JcDFtRkRQUUJjTVVfZnplaGthempWLXVsaEF4NmlMLWcwc2RLMGFLQzQtbk0ySHBtNzczWTlsaDUxbnMxNGxTcjhxbWxJcVhDbklIX1REZEtFdWYyV3RtZENkZkJEMWxHdVBQSllQS0dyTlB6cDVWTEM5SHpkSG02bVF5NFRlLUJUWHlMWmNMNmNSazJtUXZzM3NlY1RwbHhIbVFWaDdpWG5SeVhQOTlSOWxYR2tqeGY3aw?oc=5",
+      "date": "2026-06-29T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Dhaulasidh"
+    },
+    {
+      "title": "केंद्र के अधीन स्थापित होने वाले चार पावर प्रोजेक्ट्स अब होंगे हिमाचल सरकार के, जानिए क्या है नई अपडेट? - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYTY3Wng4STVlRjdUNEhNSW9LYjVac082SE5nY01yRVUtT295ckplMlJydUZzTzBCTEVaNDZkOUZaSW5naEJ5VmJwQXB4WFBYdEJkVk1PQnA2TG5EVFJJYjZLdGFHM1JJaGJkLVE3QlpiNTdqNTR5MmpBZVViX0J1UnZwOGtJZXlxUlRqVzMzYzlsVGlMMlBXUkpseUlTZkxZZGlpNDBfeGVLNFhTR01HVFFLalN6ZktrNWdHUGY3NU1TVUhUOXotZlpLaE01R0haMEVMeTVYeDVmZU4wdmfSAeMBQVVfeXFMTmNSTG5KckJmcVk3R0lQdnh1YTdDMWRVT3JqVG91dVNYQTFObjY5UEgwU1Z1azZSbWdKZGtPWnZVUzY5ZXhwTnREWDF5d1ZrcU44RFNmZFNJaUttX2ttNkt6ZXpFT1EwWnNmd3YyQnJncVBfdVNXZVhhYnBSN2t4aXFORjZURV91U3J1Zm1iNVJ4eGhKQ280WTVvbjFxVENZLVE3TGoxYURxNmJkdkxMT21NNXg1bkhPU01RbjVOQnlBUDdEa0Q0emJzMXYwS0NYYXBBbGhXTktESHlJaTJDb1pJN00?oc=5",
+      "date": "2026-04-21T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
       "match": "Dhaulasidh"
     }
   ],

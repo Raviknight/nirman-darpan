@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-04T09:52:03.156Z",
+  "updated_at": "2026-12-08T06:20:00.412Z",
   "project_id": "PEKHUBELA-SOLAR",
   "query": "\"Pekhubela Solar Power Project\" Himachal",
   "counts": {
     "videos": 3,
-    "comments": 8
+    "comments": 7
   },
   "videos": [
     {
@@ -76,21 +76,13 @@
       "comments": []
     },
     {
-      "videoId": "M9FtuIEu_cs",
-      "title": "2.2 Megawatt Solar Power Plant | Una Himachal Pradesh Solar Project | Solar Pulse Energy",
-      "channel": "Solarpulseenergy",
-      "published_at": "2026-05-05T11:33:13Z",
-      "description": "We're showcasing a powerful 2.2 MW solar power plant in Una, Himachal Pradesh. Witness the impressive array of solar panels ...",
-      "comment_count": 1,
-      "comments": [
-        {
-          "comment_id": "UgwRoM8K4DmJefliiex4AaABAg",
-          "author": "@SagarArora-n8d",
-          "text": "great work",
-          "like_count": 0,
-          "published_at": "2026-05-05T11:55:53Z"
-        }
-      ]
+      "videoId": "sJL1BLgHH1k",
+      "title": "क्या है पेख़ूबेला पावर प्रोजेक्ट  क्यों जुड़ रहे विमल नेगी की आत्महत्या/हत्या के तार|",
+      "channel": "Study Noesis",
+      "published_at": "2025-05-27T11:03:43Z",
+      "description": "Vimal negi # 32 MW Pekhubela Solar Power Project पेखुबेला में सौर उर्जा प्लांट का ...",
+      "comment_count": 0,
+      "comments": []
     }
   ],
   "methodology": "YouTube Data API v3 search for the project name (India region). Top 3 videos by relevance; top 20 comments per video."

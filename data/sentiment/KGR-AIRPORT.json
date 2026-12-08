@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-04T09:52:10.920Z",
+  "updated_at": "2026-12-08T06:20:15.206Z",
   "project_id": "KGR-AIRPORT",
   "press": {
-    "n": 0,
-    "positive": 0,
+    "n": 3,
+    "positive": 3,
     "neutral": 0,
     "concern": 0,
-    "avg_score": 0,
-    "avg_magnitude": 0
+    "avg_score": 0.3,
+    "avg_magnitude": 0.433
   },
   "youtube": {
     "n": 0,
@@ -18,14 +18,52 @@
     "avg_magnitude": 0
   },
   "overall": {
-    "n": 0,
-    "positive": 0,
+    "n": 3,
+    "positive": 3,
     "neutral": 0,
     "concern": 0,
-    "avg_score": 0,
-    "avg_magnitude": 0
+    "avg_score": 0.3,
+    "avg_magnitude": 0.433
   },
-  "top_positive": [],
-  "top_concern": [],
+  "top_positive": [
+    {
+      "source": "press",
+      "title": "क्या गग्गल एयरपोर्ट के पास गरीब लोगों से सस्ते में खरीदकर महंगे दामों पर बेची गई जमीन? सरकार का बड़ा एक्शन - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWkhZX18zdXdHeGtoMkJPb2hJUlpLQjFob3oyWVV6bkZVcW9XOHoyeTJ1aGpVdTNnYU4ycmIydEZqdmRVWXZEQ3RfeWhBNjZDNEJXaEo5TU50WmJsUU1BOWdyT3RBbTRjRmRyaUNjZlExbEVHWEVDN3ZFekI5SkVvTXFncmtQd1paNzlBQjMzZWVaSU55NEN0bFRrS0M0djJvVEphODNiczNzNjd1X0hJ0gG0AUFVX3lxTE56a25BdHFCYVVFSkh4MHlDZjAtQjNiYnVfUFdQaFZFNDVjRFBTVjZVdU9SZHk1emJrYlBSR0ctOXRITDVzd1lkSXZYVU0yTkVaNTZwWkwzUjFFWU5fWVRSekN3czNrZ3VrTC1UVmhreG9qM1A2cFgwWVVIN2QwWkx1RkhZenZfTnZLTW9EN2pjNmZOLS1rV1ZIUlFQNjRMdUJNcHdmRzFNUGRSQ04tQVZqQ19ONg?oc=5",
+      "score": 0.4
+    },
+    {
+      "source": "press",
+      "title": "Kangra: एयरपोर्ट विस्तार के बाद अब दोबारा उजड़ने का डर, 8 पंचायतों ने पीएम मोदी से लगाई गुहार - Punjab Kesari",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTVRhM0lhbEZObWFfOFp2YUJKaElSYUdDS1M4c2RCRTQ0MktYZ0ViNXJRN1F5YmFpMkp5RUkyZzJZdUVfbWRUckRFdTFsYUFBUUpoZ3NlRzlDcFVoaGNrMUk4WWhpSzhXVmFHX1ZXeF84TEZFeUo4S0kxbVNpOWwtU0lNVjFTTkNxVHNtN21zaGLSAZgBQVVfeXFMUEY3dUVRUXV3eTJoVjZTSG1jekdiQ1g1TFByeE1WWU51NHZmYjRGQWFYdTcwQ3JYazJpSXUtUjZWNFBfWnVnejBoWnFXX0I2dlhYV293cVZzbEpQU1FOYTU1b3Y3SFlSN0puR29zZjRDWXBuc3hpemRlVDgxQVlLcnhoSjZyTndIVDdVYzd3NkRleFlQdlZuc2w?oc=5",
+      "score": 0.3
+    },
+    {
+      "source": "press",
+      "title": "गगल एयरपोर्ट विस्तार : प्रभावितों को अगले सप्ताह मिलेंगे 24 करोड़ रुपये - Amar Ujala",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOelRvSTM4eFkwUXdSY1VqTDhBTHo3V3lkNGdjSnFQNFFqUVpzNzdXbzF6amhKYkltMUNacHNXT2x0Q1NzNWw3WkpVdnVtbnU5WFBkMHhCRjNKVHgtR29xejFpdW0tSmdKUjZxRnV6QnRaNEx3TU9DbkNDemI2UUR6RnhZUXZxMy1UTGFiZG94R3BMdEtrQm8yRkhFZ0tYcm01N0N4TFRjdjAtendoM3JSRXdGd2NFUm4yYU82ZWpBazg3eGhKRWo4ZDhQUDRUUTlXa3NKYk5lWl93SHRDQk5TM2NCSDFGY3pBOW5zb2NkMW5kbzZNZlZzWtIB_gFBVV95cUxPa2IwamJVR1Exb0M4RTFjc1d6eWpwOHZQdm5kV3E4Wk9RTXAyaXhYckhfS0s2a0Ftbmd1b1duWWYyVUhEUXRvQlZtM2lJYUlyWkM0dDhNUjFjc01EZ3BidWNmNlJGenctVkh0V2RhblpWZm4zVmVUaFphUF9iS0tfeFAyNC1fZG9SZTV4d1BRZHljNGk2UzJqenVEQTBwY3lES3FkZWZOYTZsZzVwWUltck9qWlVnNFRZS3IxTGNGU2VaTkRLTzZQV21wZTFGaEFVd3NmdmpmNmZBRTR1TWNnZUhSMnlUQkxnQy1LUHJMTGw4NHBhN3RNMWFfQXNvdw?oc=5",
+      "score": 0.2
+    }
+  ],
+  "top_concern": [
+    {
+      "source": "press",
+      "title": "गगल एयरपोर्ट विस्तार : प्रभावितों को अगले सप्ताह मिलेंगे 24 करोड़ रुपये - Amar Ujala",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOelRvSTM4eFkwUXdSY1VqTDhBTHo3V3lkNGdjSnFQNFFqUVpzNzdXbzF6amhKYkltMUNacHNXT2x0Q1NzNWw3WkpVdnVtbnU5WFBkMHhCRjNKVHgtR29xejFpdW0tSmdKUjZxRnV6QnRaNEx3TU9DbkNDemI2UUR6RnhZUXZxMy1UTGFiZG94R3BMdEtrQm8yRkhFZ0tYcm01N0N4TFRjdjAtendoM3JSRXdGd2NFUm4yYU82ZWpBazg3eGhKRWo4ZDhQUDRUUTlXa3NKYk5lWl93SHRDQk5TM2NCSDFGY3pBOW5zb2NkMW5kbzZNZlZzWtIB_gFBVV95cUxPa2IwamJVR1Exb0M4RTFjc1d6eWpwOHZQdm5kV3E4Wk9RTXAyaXhYckhfS0s2a0Ftbmd1b1duWWYyVUhEUXRvQlZtM2lJYUlyWkM0dDhNUjFjc01EZ3BidWNmNlJGenctVkh0V2RhblpWZm4zVmVUaFphUF9iS0tfeFAyNC1fZG9SZTV4d1BRZHljNGk2UzJqenVEQTBwY3lES3FkZWZOYTZsZzVwWUltck9qWlVnNFRZS3IxTGNGU2VaTkRLTzZQV21wZTFGaEFVd3NmdmpmNmZBRTR1TWNnZUhSMnlUQkxnQy1LUHJMTGw4NHBhN3RNMWFfQXNvdw?oc=5",
+      "score": 0.2
+    },
+    {
+      "source": "press",
+      "title": "Kangra: एयरपोर्ट विस्तार के बाद अब दोबारा उजड़ने का डर, 8 पंचायतों ने पीएम मोदी से लगाई गुहार - Punjab Kesari",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTVRhM0lhbEZObWFfOFp2YUJKaElSYUdDS1M4c2RCRTQ0MktYZ0ViNXJRN1F5YmFpMkp5RUkyZzJZdUVfbWRUckRFdTFsYUFBUUpoZ3NlRzlDcFVoaGNrMUk4WWhpSzhXVmFHX1ZXeF84TEZFeUo4S0kxbVNpOWwtU0lNVjFTTkNxVHNtN21zaGLSAZgBQVVfeXFMUEY3dUVRUXV3eTJoVjZTSG1jekdiQ1g1TFByeE1WWU51NHZmYjRGQWFYdTcwQ3JYazJpSXUtUjZWNFBfWnVnejBoWnFXX0I2dlhYV293cVZzbEpQU1FOYTU1b3Y3SFlSN0puR29zZjRDWXBuc3hpemRlVDgxQVlLcnhoSjZyTndIVDdVYzd3NkRleFlQdlZuc2w?oc=5",
+      "score": 0.3
+    },
+    {
+      "source": "press",
+      "title": "क्या गग्गल एयरपोर्ट के पास गरीब लोगों से सस्ते में खरीदकर महंगे दामों पर बेची गई जमीन? सरकार का बड़ा एक्शन - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWkhZX18zdXdHeGtoMkJPb2hJUlpLQjFob3oyWVV6bkZVcW9XOHoyeTJ1aGpVdTNnYU4ycmIydEZqdmRVWXZEQ3RfeWhBNjZDNEJXaEo5TU50WmJsUU1BOWdyT3RBbTRjRmRyaUNjZlExbEVHWEVDN3ZFekI5SkVvTXFncmtQd1paNzlBQjMzZWVaSU55NEN0bFRrS0M0djJvVEphODNiczNzNjd1X0hJ0gG0AUFVX3lxTE56a25BdHFCYVVFSkh4MHlDZjAtQjNiYnVfUFdQaFZFNDVjRFBTVjZVdU9SZHk1emJrYlBSR0ctOXRITDVzd1lkSXZYVU0yTkVaNTZwWkwzUjFFWU5fWVRSekN3czNrZ3VrTC1UVmhreG9qM1A2cFgwWVVIN2QwWkx1RkhZenZfTnZLTW9EN2pjNmZOLS1rV1ZIUlFQNjRMdUJNcHdmRzFNUGRSQ04tQVZqQ19ONg?oc=5",
+      "score": 0.4
+    }
+  ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."
 }

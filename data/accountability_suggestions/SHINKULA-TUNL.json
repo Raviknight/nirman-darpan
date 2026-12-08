@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-04T09:51:48.664Z",
+  "updated_at": "2026-12-08T06:19:44.440Z",
   "project_id": "SHINKULA-TUNL",
-  "count": 1,
+  "count": 2,
   "suggestions": [
+    {
+      "category": "litigation",
+      "severity": "medium",
+      "kind": "resolution",
+      "duplicate_of": null,
+      "first_seen": "2026-12-08T06:19:44.439Z",
+      "title": "Traffic Restored Across Shinkun La Ahead of Zanskar Council Polls - www.thereportingtimes.com",
+      "summary": "Auto-detected from press: \"Traffic Restored Across Shinkun La Ahead of Zanskar Council Polls - www.thereportingtimes.com\" — review the linked article and edit before promoting.",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnRDLTFIM1BEbVFtU1hEekppdVNkSGRLVHVPdHpHTmtCb004Nk9PNnYwN05qNmwxUVl6Ql9HT043bk04MlQxUmYxQzJMV20tNWoxd3I3RjlQcUdKa3JQM0FCNndma05IMk9ZZUlqdWJwVWJHYVZDOXcxVHRWWEp4UndHS01KOC1tUHlDa1dRMTB6eXU1Ym0zcDJZdUVJQWJ0UHc?oc=5",
+      "source_name": "www.thereportingtimes.com",
+      "lang": "en",
+      "date": "2026-12-05T09:25:57.000Z",
+      "matched_term": "ngt"
+    },
     {
       "category": "defect",
       "severity": "medium",

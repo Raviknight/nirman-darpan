@@ -1,11 +1,47 @@
 {
-  "updated_at": "2026-12-04T09:51:57.796Z",
+  "updated_at": "2026-12-08T06:19:54.174Z",
   "project_id": "NH105-PNJ-NLG",
   "query": "\"Pinjore–Baddi–Nalagarh 4-Lane\" Himachal",
   "counts": {
-    "videos": 0,
-    "comments": 0
+    "videos": 3,
+    "comments": 1
   },
-  "videos": [],
+  "videos": [
+    {
+      "videoId": "yDKt-Wkz3Qc",
+      "title": "Baddi-Nalagarh Fourlane का काम तेजी से शुरू 🚧 | पीरस्थान और किरपालपुर में क्या हुआ बदलाव?  Nalagarh",
+      "channel": "Nalagarh Live",
+      "published_at": "2026-11-02T00:03:38Z",
+      "description": "बद्दी-नालागढ़ फोरलेन का निर्माण कार्य तेजी से आगे बढ़ रहा है।",
+      "comment_count": 0,
+      "comments": []
+    },
+    {
+      "videoId": "fd4IJ2B9_-0",
+      "title": "पिंजौर,बद्दी,नालागढ़, फोरलेन का काम फिर शुरू हुआ #animation #viral #himachalpradesh #viralvideo",
+      "channel": "Official Bunny",
+      "published_at": "2026-11-02T12:22:44Z",
+      "description": "",
+      "comment_count": 1,
+      "comments": [
+        {
+          "comment_id": "Ugw1xtG5xmuSCS_kRPN4AaABAg",
+          "author": "@SanjayRaii-v4b",
+          "text": "TV",
+          "like_count": 1,
+          "published_at": "2026-11-02T13:31:43Z"
+        }
+      ]
+    },
+    {
+      "videoId": "yULYjt8qSck",
+      "title": "जल्द शुरू होगा pinjore-baddi- Nalagarh फोरलेन निर्माण कार्य। निर्माण कंपनी ने शुरू किया बेस बनाना।",
+      "channel": "Dnewsnetwork TV DNN",
+      "published_at": "2021-12-07T11:27:24Z",
+      "description": "himachal #nalagarhnews #baddinews.",
+      "comment_count": 0,
+      "comments": []
+    }
+  ],
   "methodology": "YouTube Data API v3 search for the project name (India region). Top 3 videos by relevance; top 20 comments per video."
 }

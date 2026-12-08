@@ -1,63 +1,62 @@
 {
-  "updated_at": "2026-12-04T09:52:12.096Z",
+  "updated_at": "2026-12-08T06:20:21.394Z",
   "project_id": "ATAL-TUNNEL",
   "press": {
-    "n": 12,
-    "positive": 8,
-    "neutral": 3,
-    "concern": 1,
-    "avg_score": 0.217,
-    "avg_magnitude": 0.375
+    "n": 0,
+    "positive": 0,
+    "neutral": 0,
+    "concern": 0,
+    "avg_score": 0,
+    "avg_magnitude": 0
   },
   "youtube": {
-    "n": 22,
-    "positive": 17,
-    "neutral": 5,
-    "concern": 0,
-    "avg_score": 0.427,
-    "avg_magnitude": 0.991
+    "n": 21,
+    "positive": 7,
+    "neutral": 12,
+    "concern": 2,
+    "avg_score": 0.19,
+    "avg_magnitude": 0.319
   },
   "overall": {
-    "n": 34,
-    "positive": 25,
-    "neutral": 8,
-    "concern": 1,
-    "avg_score": 0.353,
-    "avg_magnitude": 0.774
+    "n": 21,
+    "positive": 7,
+    "neutral": 12,
+    "concern": 2,
+    "avg_score": 0.19,
+    "avg_magnitude": 0.319
   },
   "top_positive": [
     {
       "source": "youtube",
-      "title": "Best explanation 🙏\nJai Hind 🇮🇳",
+      "title": "बहुत सुंदर भाई 😆",
       "score": 0.9
     },
     {
       "source": "youtube",
-      "title": "God bless you and best of luck 🙏🏼🙏🏼😇😇🌻🌻🌷🌷❤❤and thank you dear sir for watching to this most beautiful atal tun",
+      "title": "Amazing 🤩 view",
       "score": 0.9
     },
     {
       "source": "youtube",
-      "title": "Love this video.very informative.",
+      "title": "Gud information",
       "score": 0.9
     }
   ],
   "top_concern": [
     {
-      "source": "press",
-      "title": "अटल टनल रोहतांग के अंदर टकराई पर्यटकों की गाड़ियां, 4 लोग घायल; CH नंबर ट्रैवलर के ड्राइवर की गलती पड़ी भारी - Jagran",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcGhxeGVUQVlBUnhjeXFjQkZJWWZYTEVZTnpLM0tNSE5QRW1UQUNYMkM5SlhxTkRFMy0yWnEtdXBqQk9tQTQyUVZ6Q2hTTjRQWHZTR19OcE5HQjNUcEF5bnNxNTNjR3NlOEVNZmJteVZTTEI3X01rcG1YVEVIYjBwYlU2cTBSZmJDSEtfQU02ZzRpZ1J5cGJHUmRTbUZseXpGOVVSMUcyeW5QaUhFYlFuMURYaU9ZUlcyUjM0?oc=5",
+      "source": "youtube",
+      "title": "In october there will be no snow in manali in any spot",
+      "score": -0.6
+    },
+    {
+      "source": "youtube",
+      "title": "Where is the snow now in solang? It's mid December now",
       "score": -0.2
     },
     {
       "source": "youtube",
       "title": "Bhaiya Ham cal hi atal tunnel main gaye hain kyunki Ham cal Rohtang pass ja rahe the na aur ab Aaj Ham apne ghar ja rahe",
       "score": -0.1
-    },
-    {
-      "source": "youtube",
-      "title": "Mai last year gyi thi yha bhut khubsurat h ye🤗🤗🤗🤗🥰🥰🥰🥰",
-      "score": 0
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."
