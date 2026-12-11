@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-08T06:20:43.909Z",
+  "updated_at": "2026-12-11T10:02:31.072Z",
   "project_id": "SHONGTONG-HEP",
   "press": {
-    "n": 16,
-    "positive": 6,
-    "neutral": 10,
-    "concern": 0,
-    "avg_score": 0.188,
-    "avg_magnitude": 0.212
-  },
-  "youtube": {
-    "n": 2,
-    "positive": 2,
+    "n": 0,
+    "positive": 0,
     "neutral": 0,
     "concern": 0,
-    "avg_score": 0.85,
-    "avg_magnitude": 0.85
+    "avg_score": 0,
+    "avg_magnitude": 0
+  },
+  "youtube": {
+    "n": 3,
+    "positive": 3,
+    "neutral": 0,
+    "concern": 0,
+    "avg_score": 0.867,
+    "avg_magnitude": 0.867
   },
   "overall": {
-    "n": 18,
-    "positive": 8,
-    "neutral": 10,
+    "n": 3,
+    "positive": 3,
+    "neutral": 0,
     "concern": 0,
-    "avg_score": 0.261,
-    "avg_magnitude": 0.283
+    "avg_score": 0.867,
+    "avg_magnitude": 0.867
   },
   "top_positive": [
     {
@@ -33,34 +33,30 @@
     },
     {
       "source": "youtube",
-      "title": "Thank you sir",
-      "score": 0.8
+      "title": "Excited for video 😍",
+      "score": 0.9
     },
     {
-      "source": "press",
-      "title": "हिमाचल में शोंगटोंग-कड़छम जल विद्युत परियोजना चरण-2 की मिली मंजूरी, केंद्र सरकार के पास साल 2018 से थी लंबित - Shongtong Karcham HEP - ETV Bharat",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc19fMENiaE9Fa095V3FtRFRKeHRPZHpWc0Z0M3dQTlU5Q2tyeDFkNjhYc3NJaTB4d1ZPdndOT01IQXVjVVczcEo3TFAwRHpabGZhMTlvSjB4RUk3RG9KMC1QNFdKWWI4N0MzaS12cGJWQlBZOEpFSEVkRXo1MWZJYVdWdFIwM0pTTWg4cFRkbnNVaXhOVzBxdlFDbXNIdktIcjdickkxUS1KTGhVbVVKUWc0YnplVmRGOTNlWFBzZnNGbzdmSEl2ek1HRnBRTlVkQzJZ0gHYAUFVX3lxTFBxYV9MTkRCVnFzT0JSZTZFX3M2NEwxSWo4NXhNNXN4c0FEZlkxVXpDa0xGT3ZOVHo4bV9vcTdkTmZ3MzVZenk5RU9LUjBOT0UyLW9Fenl1dFlyMnpMbTJQUVlNZnZCaE5hMWFiT2M5bEVTVWREcy1adU5LRGVWS1p0cU43dkc2LWhGUU9FeFZLWWF3MWdwWVQ5X3hPWVEwQXJKWGtTYWg0NmdfR0FKRXozMy1kWDlZMF9MNzZKcUxLLVZKSmFBZ21EQW9MV2dWekRlcFdudEZLYQ?oc=5",
-      "score": 0.6
+      "source": "youtube",
+      "title": "Thank you sir",
+      "score": 0.8
     }
   ],
   "top_concern": [
     {
-      "source": "press",
-      "title": "Kinnaur hydro power project to be handed over to Himachal power corporation | Hindustan Times - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVEMxYWF0Y2JwVXNWcGs5aDY3QnBUXzhrRkdxV1JuWFlmXzhoT2JLLW1lWHpRV0R3T09LbGNrVzZCZ1R4WEU4b2N2WGVVUEhraEo5RnpfUGs5dEp3cGxWbnBITzAzTkJ6aDc0R08wclRDaXcyaEJNRlBpdkk3MUVSUHUwQXU1Zm1KY1h2UERESWtSSVR1cFYyb0NEbkxDM0VselBMZk1rVzlFZTE3RzNSbzJRVVhrRVlFUWlqVGVRQlUwQVVocllIbmNDM0N2UEIyclRTQklHaVlSaFdWVzNJa2xRcmHSAeoBQVVfeXFMTVpNd0FJOXQ1dGZ6d2tBc2xTeURra3R4bS1ZcVItVVpoeWpiekNESk1KMXlDSFQ2eV9IVjVtaHQtSDdPNkwxa3VDLWxFRHY2enpxTTBrTkZNeDlvakVJSXNmVFdIRXdGcUJDRWxpLXNNRkVxWjZDaUlybXB6ZXNtRGJtM0U5TkFpTGtDclhvWUtMd0hZdjFYeW14ZzBsTExQSkplM0F6MmVEeDlkM2prb1RKLXVwZjk1U0g1TlhLZUhaQWd1Q1Z3OThsMHl4Q3lQdFd3d29vWUhuTUp2cUkzYWRFZG5IQTkwUXln?oc=5",
-      "score": 0
+      "source": "youtube",
+      "title": "Thank you sir",
+      "score": 0.8
     },
     {
-      "source": "press",
-      "title": "Bidders shortlisted for hydropower evacuation scheme in Himachal Pradesh - T&D India",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUW5rOEJ6c2Vkamw2Smh0WWtjeWd1WDhjTy1JWVF3aGZFQno0U1htTmQ3NVR5TnZTSk9BUWlmaDAtZnF6enE1bWduSW00UDY1TV9xQkdFWGx1YmY3QklXUm9ITjBWMU45OXpNU0VJa1hrajRvYWh6bTVwVDZybXdzSFo1ejBSOHRGYzZEUlJnYnFsWDZRcGk4d3RVYWRpZE3SAaQBQVVfeXFMTTBEOXpiaGEwRnZ2YUUxTF9XVEEwOUhZSGl1U2FqckdyS0lWY21zVS1NazdVR09kX2ExY1hoVVkyeTVDVDJ6Z01JajZSWnFMSTJHbTc3RnllZEtlR2RvU1d0WWJTbGJ4WUxQMUczNXJ5T2p3TXROZEJVNHFmUHZHS0U5UW1OVGVEcUFYU0REZkdvN3lCY3ZSd0ZHc1JBWVczeEJBVjk?oc=5",
-      "score": 0
+      "source": "youtube",
+      "title": "Excited for video 😍",
+      "score": 0.9
     },
     {
-      "source": "press",
-      "title": "Bidding annulled for hydropower evacuation scheme in Himachal Pradesh - T&D India",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQazIxWUllOExUcGhxeTE1R1NENVJJMVpRdzZlcUZvZnJIWU15dU5fY2dQV3hfQWJuTEcxLUgxTUlLOW1GUG05blNON2wza2Qxd3BQTnJNWlBQUlpPbUhUZmlPZTJ6a0J5ZWZDcHkzbHlwUXN5TFdpR2FaX2tXcFZTTXVyenRWTm1OYWNISHJVbVIyRTlzcVJJVU1HSdIBoAFBVV95cUxPU3ZpeTlycG5rNF9PWVZVZEROXzNteVBZcjVNWHNnX25hX1lubmZCVDEyMXhzVFd4SFNDUzliVDhTOUpEeTZta1Z3MnRsODRtZjV3Zm9RZk5FOEVBcGZwakRGQllISGNaZlZoUGxodXFaS3J1Q0V4R1MwN0NfeTJPUlgzU2dQRUlUR0lJRHlfOE1IYmYzcmlZSV9zQTVZa3lU?oc=5",
-      "score": 0
+      "source": "youtube",
+      "title": "Amazing fact 👍",
+      "score": 0.9
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T06:20:21.394Z",
+  "updated_at": "2026-12-11T10:02:28.016Z",
   "project_id": "ATAL-TUNNEL",
   "press": {
     "n": 0,
@@ -10,53 +10,53 @@
     "avg_magnitude": 0
   },
   "youtube": {
-    "n": 21,
-    "positive": 7,
-    "neutral": 12,
-    "concern": 2,
-    "avg_score": 0.19,
-    "avg_magnitude": 0.319
+    "n": 14,
+    "positive": 11,
+    "neutral": 3,
+    "concern": 0,
+    "avg_score": 0.557,
+    "avg_magnitude": 1.071
   },
   "overall": {
-    "n": 21,
-    "positive": 7,
-    "neutral": 12,
-    "concern": 2,
-    "avg_score": 0.19,
-    "avg_magnitude": 0.319
+    "n": 14,
+    "positive": 11,
+    "neutral": 3,
+    "concern": 0,
+    "avg_score": 0.557,
+    "avg_magnitude": 1.071
   },
   "top_positive": [
     {
       "source": "youtube",
-      "title": "बहुत सुंदर भाई 😆",
+      "title": "Best explanation 🙏\nJai Hind 🇮🇳",
       "score": 0.9
     },
     {
       "source": "youtube",
-      "title": "Amazing 🤩 view",
+      "title": "God bless you and best of luck 🙏🏼🙏🏼😇😇🌻🌻🌷🌷❤❤and thank you dear sir for watching to this most beautiful atal tun",
       "score": 0.9
     },
     {
       "source": "youtube",
-      "title": "Gud information",
+      "title": "Love this video.very informative.",
       "score": 0.9
     }
   ],
   "top_concern": [
     {
       "source": "youtube",
-      "title": "In october there will be no snow in manali in any spot",
-      "score": -0.6
-    },
-    {
-      "source": "youtube",
-      "title": "Where is the snow now in solang? It's mid December now",
-      "score": -0.2
-    },
-    {
-      "source": "youtube",
       "title": "Bhaiya Ham cal hi atal tunnel main gaye hain kyunki Ham cal Rohtang pass ja rahe the na aur ab Aaj Ham apne ghar ja rahe",
       "score": -0.1
+    },
+    {
+      "source": "youtube",
+      "title": "Dogeesh 🐕🐕 also present in vlog",
+      "score": 0
+    },
+    {
+      "source": "youtube",
+      "title": "Bhai june me v snow milta hai kya atultunel ke pass me ?",
+      "score": 0
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

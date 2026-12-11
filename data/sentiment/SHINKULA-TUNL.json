@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08T06:20:37.175Z",
+  "updated_at": "2026-12-11T10:02:30.929Z",
   "project_id": "SHINKULA-TUNL",
   "press": {
-    "n": 14,
-    "positive": 4,
-    "neutral": 10,
+    "n": 0,
+    "positive": 0,
+    "neutral": 0,
     "concern": 0,
-    "avg_score": 0.107,
-    "avg_magnitude": 0.129
+    "avg_score": 0,
+    "avg_magnitude": 0
   },
   "youtube": {
     "n": 15,
@@ -18,12 +18,12 @@
     "avg_magnitude": 0.707
   },
   "overall": {
-    "n": 29,
-    "positive": 17,
-    "neutral": 11,
+    "n": 15,
+    "positive": 13,
+    "neutral": 1,
     "concern": 1,
-    "avg_score": 0.355,
-    "avg_magnitude": 0.428
+    "avg_score": 0.587,
+    "avg_magnitude": 0.707
   },
   "top_positive": [
     {
@@ -38,7 +38,7 @@
     },
     {
       "source": "youtube",
-      "title": "Very good video",
+      "title": "I love indian army .",
       "score": 0.9
     }
   ],
@@ -54,10 +54,9 @@
       "score": 0
     },
     {
-      "source": "press",
-      "title": "All roads lead to Ladakh: Centre goes full throttle on connectivity after end of 370 - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVGQ2M2prcmQtNjVIbXBLLVZNVERtT2hxSFJUWmJpd2Q5ZzZTNjNCZnppdy1ueTZiS3BuRnhtaWJyaUpuNFlqbmFtNlJyTjdhblpNOEJMbmpRUzJrdllKRl82dFphVFpLVU95VFlXS2wyWi1WM2dYSVYxUFJaTE96dlBtbUM5SS1XQXhhVDh2ZHFjZHRwWDJKOWl0QjNEUDFWOGNmZFdHLTF4UGJSeDNUWVVXM0pvcTQzaF9fdHlSVFRRaDJoOVhYdVRwYjk0UUpxSEpWNExqYk1QTVpvMGw1dm84THp0QdIB6wFBVV95cUxOWElZQnh2M0NEVlZLMTRIVWFlX2pSMVVCSXRDVnRaWUNYVjNoVTFkNzFUY2FIY0RrQ3h0LUVjZlRzaXFFdzBfRURhc29KSzJVRUdmdGoyM0ZWNnlMaExoMWVHanJlV0xWVG9kYjRpWU1WTmlNZEtLMEVzeW1OVkRWQVNiQkVoMEpDNzMtUVkxNWN0c0QxVDFySTQ5RHA5WS1ScDNESXZFS2FJUXh3WURfR0ljMVFhOFVwc19zYmhyU0x6eDdYS2lMbW5UY0doalNPaDJQNDVGaDg0YmY2R1JnLXVYOGRQQ2FGeXlJ?oc=5",
-      "score": 0
+      "source": "youtube",
+      "title": "Superb 👌👌👌",
+      "score": 0.3
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

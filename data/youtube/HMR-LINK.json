@@ -1,21 +1,11 @@
 {
-  "updated_at": "2026-12-08T06:20:03.420Z",
+  "updated_at": "2026-12-11T10:02:25.051Z",
   "project_id": "HMR-LINK",
   "query": "\"PMGSY-III Hamirpur Link Roads Cluster\" Himachal",
   "counts": {
-    "videos": 1,
+    "videos": 0,
     "comments": 0
   },
-  "videos": [
-    {
-      "videoId": "j9Uy_9sfmog",
-      "title": "Himachal Pradesh CA 12 DEC for HPAS, HAS, Allied, JBT, TET, NT &amp; Patwari Exams #shorts #hasexam",
-      "channel": "HP COMPETITIVE EXAMS",
-      "published_at": "2025-12-13T12:31:10Z",
-      "description": "Himachal Pradesh CA 12 DEC 2025 for HPAS, HAS, Allied, JBT, TET, NT & Patwari Exams #shorts #hasexam PLAYLIST LINK ...",
-      "comment_count": 0,
-      "comments": []
-    }
-  ],
+  "videos": [],
   "methodology": "YouTube Data API v3 search for the project name (India region). Top 3 videos by relevance; top 20 comments per video."
 }

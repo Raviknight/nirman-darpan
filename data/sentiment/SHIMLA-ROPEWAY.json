@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08T06:20:49.523Z",
+  "updated_at": "2026-12-11T10:02:31.558Z",
   "project_id": "SHIMLA-ROPEWAY",
   "press": {
-    "n": 12,
-    "positive": 4,
-    "neutral": 6,
-    "concern": 2,
-    "avg_score": 0.033,
-    "avg_magnitude": 0.233
+    "n": 0,
+    "positive": 0,
+    "neutral": 0,
+    "concern": 0,
+    "avg_score": 0,
+    "avg_magnitude": 0
   },
   "youtube": {
     "n": 6,
@@ -18,12 +18,12 @@
     "avg_magnitude": 0.533
   },
   "overall": {
-    "n": 18,
-    "positive": 6,
-    "neutral": 7,
-    "concern": 5,
-    "avg_score": 0.05,
-    "avg_magnitude": 0.333
+    "n": 6,
+    "positive": 2,
+    "neutral": 1,
+    "concern": 3,
+    "avg_score": 0.083,
+    "avg_magnitude": 0.533
   },
   "top_positive": [
     {
@@ -32,25 +32,17 @@
       "score": 0.9
     },
     {
-      "source": "press",
-      "title": "देश के सबसे लंबे परवाणू-शिमला रोपवे की बाधा दूर, सरकार का टेंडर शर्तों में बड़ा बदलाव; पर्यटकों को मिलेगी सुविधा - parwanooshimla ropeway indias longest project gets boost - Jagran",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdzBQNEJpdFRReEM0d2lLU3RMbjRJdThvdWJLN2U3aXhxRjZDZVZoenRraV9UQjQ5TWxzc1dJb3Q0R3U3Uzl5UXBqdm4zbUFTVGVPc3hfNVByZjl5TEM5bktvbG5ZanNTM0VvTVZFUi11ejN6aV9neVozbEtEc1VBTkdBdWlCUnBzWG5fT1JjVDVIN3FzVThUdTZKZmNmWkI0Tzl1QjN1ZTYteUNhQndVT1hlcHd5Zk1O?oc=5",
-      "score": 0.5
+      "source": "youtube",
+      "title": "Behti hui sadak bhul gayi aap lekin I appreciate the development. Himachal needs it.",
+      "score": 0.4
     },
     {
-      "source": "press",
-      "title": "शिमला-तारादेवी रोपवे में मंजूरी से ज्यादा अब हिमाचल को हिस्सेदारी की चिंता, परियोजना की लागत बढ़ी - Jagran",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORkNtUlRYY1FRcVBiak40WDVybENtQ1JWNVd0TUlncnJFT1o0bWJNM2lIcGZ1dXoxck81bTJTc0ZqWUwzczk0SWhjd3BrSEZUYVRTOWpsaGdTTUZhcUV5end5cVBrdjdORWwyRWRnUVdZNmtwdjI1VWliVnNVdEFkLXk3c2pPWEZXMTBzblptXzFzMVJQb0g1aFFDcktxeW5jWmlTSWFMR1hJdVhOZmtMVWJCNnVrVGY3MlE?oc=5",
-      "score": 0.5
+      "source": "youtube",
+      "title": "Chor ke liye pessa or aam nagrik ke liye sirf tex",
+      "score": 0
     }
   ],
   "top_concern": [
-    {
-      "source": "press",
-      "title": "Shimla ropeway faces funding hurdle as costs nearly double - The Tribune",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZUszVGpCZFIyRzVJbG15Uk5HY3JLTXRiZ2kxcFY4aGRxdmgySGFNZ2ExcUM2ekU5djFrX0hUU25kcjZzQjAyY1pRdEN0c2xHUVBheDRvdG5IMFM3REE5b1NuV2JFZGJFejZfM1N4VFRTZkV5bVFNUVhBYUY5WVdHMC10STdtQmw3LVdiM3pfLWg1cUdtMi00Q2lmc1k0VmxJUElSNtIBqAFBVV95cUxOU25uZE5RdTZQa1ZZcmNMX2VDRVgwQzE0ZDNXSVlVQnJmeDdBcTFPUm9CeDB3a25uNUg2R3NwTktvcjVSbU1McVhIM2ZMS1F5b3JDREtqdjQ5VW9NSU1yQ0R3amdSM3p3MGFnUnU1NzQ4RmFYZXFOUlRIR1FtN3NhQkFSaDl0RjBlNmIzMXN3Wk1BTm9iQnliZ3ZoWVRmZkRfMUJpUmNDckk?oc=5",
-      "score": -0.8
-    },
     {
       "source": "youtube",
       "title": "This will be not gona exact future, future will be only destruction",
@@ -59,6 +51,11 @@
     {
       "source": "youtube",
       "title": "😂😂😂 Himachal nhi bachne wala.... Bhai its time to leave india",
+      "score": -0.2
+    },
+    {
+      "source": "youtube",
+      "title": "Isko future development nhi future destruction bolte hai 😂",
       "score": -0.2
     }
   ],

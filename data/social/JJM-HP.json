@@ -1,24 +1,13 @@
 {
-  "updated_at": "2026-12-08T06:19:05.958Z",
+  "updated_at": "2026-12-11T09:41:31.741Z",
   "project_id": "JJM-HP",
   "counts": {
-    "press": 1,
+    "press": 0,
     "gov": 0,
-    "en": 1,
+    "en": 0,
     "hi": 0,
-    "total": 1
+    "total": 0
   },
-  "mentions": [
-    {
-      "title": "Union Minister for Jal Shakti approves 465 crore as Performance Incentive fund for 7 States under Jal Jeevan Mission - Sarkaritel.com",
-      "source": "Sarkaritel.com",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbHF5bHB2U0E1Zi05WDVTclpGSlFBcmpISTRIRnVWTmEwTU1IX3ZFMjlvekZxVlQ2V3lIRFhxVGt4QnRDZjc4S3hTaFJ1Z1JJRVRsSTVzS1lLYnlud2xha21BaFRWT3VDRHNhaDRJR2w4RUxFdVFWRF90a2FLWGN5cVpFaGxpZEhGRk9kWllhaTV4SnVhOHZBdUVGd1Juc3JnR0hMcnQ2V3Q3QjBQVC1TN3gtbnFVLXF6c3FoeDg4SmJTTTViamEydXlUSUFkOUNsVDdxMWVLdTBEd05B?oc=5",
-      "date": "2021-03-28T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Jal Jeevan Mission Himachal Pradesh"
-    }
-  ],
+  "mentions": [],
   "methodology": "Google News (India) en-IN + hi-IN + a small static publisher backup. Phrase match, geo-blocklist (off-region stories dropped unless Himachal named), per-project exclude terms, URL + cross-portal title dedup. No automated sentiment — open a headline to read the source."
 }

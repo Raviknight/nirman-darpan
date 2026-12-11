@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T06:20:47.940Z",
+  "updated_at": "2026-12-11T10:02:31.107Z",
   "project_id": "GMC-NAHAN",
   "press": {
     "n": 0,
@@ -10,53 +10,53 @@
     "avg_magnitude": 0
   },
   "youtube": {
-    "n": 21,
-    "positive": 10,
-    "neutral": 7,
-    "concern": 4,
-    "avg_score": 0.281,
-    "avg_magnitude": 0.505
+    "n": 4,
+    "positive": 0,
+    "neutral": 4,
+    "concern": 0,
+    "avg_score": 0.05,
+    "avg_magnitude": 0.125
   },
   "overall": {
-    "n": 21,
-    "positive": 10,
-    "neutral": 7,
-    "concern": 4,
-    "avg_score": 0.281,
-    "avg_magnitude": 0.505
+    "n": 4,
+    "positive": 0,
+    "neutral": 4,
+    "concern": 0,
+    "avg_score": 0.05,
+    "avg_magnitude": 0.125
   },
   "top_positive": [
     {
       "source": "youtube",
-      "title": "Nice hostel lucky broo",
-      "score": 0.9
+      "title": "Me bhi essi college me pdti hu mene aapko kbhi dekha nhi pr apni profile to lgaao mam😅😢",
+      "score": 0.1
     },
     {
       "source": "youtube",
-      "title": "Good 👍🏻 Keep it up...",
-      "score": 0.9
+      "title": "Chamba or nahan \n\nKya lena chahiye",
+      "score": 0.1
     },
     {
       "source": "youtube",
-      "title": "nice talent keep it up bro",
-      "score": 0.9
+      "title": "Hamirpur vs nahan",
+      "score": 0
     }
   ],
   "top_concern": [
     {
       "source": "youtube",
-      "title": "this is not for ug candidates ???????",
-      "score": -0.7
+      "title": "Ye medical college hai ( mbbs ) ki uska campus alag hai?",
+      "score": 0
     },
     {
       "source": "youtube",
-      "title": "I don't know why yt recommended this???",
-      "score": -0.5
+      "title": "Hamirpur vs nahan",
+      "score": 0
     },
     {
       "source": "youtube",
-      "title": "Hi sir, i tried to connect with you on instagram, thoda hostel related puchhna tha, internet par kahin bhi nahi mil raha",
-      "score": -0.5
+      "title": "Chamba or nahan \n\nKya lena chahiye",
+      "score": 0.1
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

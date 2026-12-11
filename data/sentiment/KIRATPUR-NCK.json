@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08T06:20:06.781Z",
+  "updated_at": "2026-12-11T10:02:25.442Z",
   "project_id": "KIRATPUR-NCK",
   "press": {
-    "n": 9,
-    "positive": 7,
-    "neutral": 1,
-    "concern": 1,
-    "avg_score": 0.222,
-    "avg_magnitude": 0.444
+    "n": 0,
+    "positive": 0,
+    "neutral": 0,
+    "concern": 0,
+    "avg_score": 0,
+    "avg_magnitude": 0
   },
   "youtube": {
     "n": 12,
@@ -18,12 +18,12 @@
     "avg_magnitude": 0.467
   },
   "overall": {
-    "n": 21,
-    "positive": 13,
-    "neutral": 6,
-    "concern": 2,
-    "avg_score": 0.252,
-    "avg_magnitude": 0.457
+    "n": 12,
+    "positive": 6,
+    "neutral": 5,
+    "concern": 1,
+    "avg_score": 0.275,
+    "avg_magnitude": 0.467
   },
   "top_positive": [
     {
@@ -44,15 +44,14 @@
   ],
   "top_concern": [
     {
-      "source": "press",
-      "title": "Chandigarh-Manali highway crash: 4 dead from Punjab, 7 injured as two trucks collide inside Dawada tunnel - Bhaskar English",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNejFxaWp3N2I1YWYwVHFjWVRxWjlscFlOWDdKTGNJUzlJMmV1b3ZlUXJvWjhzVzZUZjBqMHhvMkZlbDZ3elNsLVh3MXk5Xzl1WkpKNEhMbnFYMjdPelgwN0tLQjc5RUZIQWx5eGRQUjJkOVM0VEQ4Q19iMktpUExYUm1oYnNlNmlxNjNIMEVDS2RIWGRXcGphM3Z3UlVoSHJUMUhoTms2OWRBOC1qSFNCWGdQYnpOclhnenZRckdNSmhHQ0p6R0HSAcsBQVVfeXFMTm1QZXVMbXg5Y0RPZG9PbG1VajlGcS1mNVpSUTFFWVZCTGZ5MzF0ZkplRS1RbmlrUVhfXzc3akxwbC1KaEFiakZVeTF5TF9zdzVCb3dydXJVSEQwWkFJMkRJMjJncFVDdTFZWDVFbkctdmpUVUtOMVhlTk9RTjVoWHdjTnJtQjdTRkZ0bFlldmtBMFktOWUzU3NTeGRLWkVMdGVpajlMSXJhTDRvbVlxb2lURjZQWjN1VUVlaUZiZ1lfajEzNnB6ZUhKTjg?oc=5",
-      "score": -0.6
-    },
-    {
       "source": "youtube",
       "title": "Today i come from ghumarwin to kenchi mor via tunnel. It take 1 hours to kenchi mor from Ghumarwin but lot of work pendi",
       "score": -0.2
+    },
+    {
+      "source": "youtube",
+      "title": "Please update us on Mandi Manali highway progress.",
+      "score": -0.1
     },
     {
       "source": "youtube",

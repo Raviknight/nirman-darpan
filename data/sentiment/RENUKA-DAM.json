@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08T06:20:07.389Z",
+  "updated_at": "2026-12-11T10:02:25.444Z",
   "project_id": "RENUKA-DAM",
   "press": {
-    "n": 16,
-    "positive": 4,
-    "neutral": 10,
-    "concern": 2,
-    "avg_score": 0.069,
-    "avg_magnitude": 0.156
+    "n": 0,
+    "positive": 0,
+    "neutral": 0,
+    "concern": 0,
+    "avg_score": 0,
+    "avg_magnitude": 0
   },
   "youtube": {
     "n": 6,
@@ -18,12 +18,12 @@
     "avg_magnitude": 1.05
   },
   "overall": {
-    "n": 22,
-    "positive": 7,
-    "neutral": 11,
-    "concern": 4,
-    "avg_score": 0.064,
-    "avg_magnitude": 0.4
+    "n": 6,
+    "positive": 3,
+    "neutral": 1,
+    "concern": 2,
+    "avg_score": 0.05,
+    "avg_magnitude": 1.05
   },
   "top_positive": [
     {
@@ -32,16 +32,14 @@
       "score": 0.7
     },
     {
-      "source": "press",
-      "title": "Centre’s expert team greenlights tunnel designs for Renukaji Dam - The Tribune",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNejBLbGlocWhOZHJ6WGZVXzBMc0drZ1I3WVozcUZqdmlvUmR5UkJJdnRDSUttZTJmcEk1SWFZM0ZjbGJmRkRUa3hHRW5GVEJWRTViWUpOdl9OYkVJeE9EMnhnbjhiV2RMSjJBWTN0T3hBTV9haUdPMHVzYkRpbDFjQkk4b0pYdFg3MUhNY0hXQUdQNFJlUzZ4TDNxLVkwZ2VxNU1VVXhTS2lGTzTSAa8BQVVfeXFMT2hUckVqN0JTRkRnU0VUUkZoUlJOSGhMZkNrR1VHeVJqMUxyazBRSDJBYVF4eHJTUU9ka0xfZno0OV9mQU9EU3d0U2YxSDExbXE3VUEwNENSNEhaRnNiYWprRW02Nk14ZC1QdUthc2tlWk9YR2FGeTVSd3VEWWFXUFlSOWxxcmt6RGZuQnkwMC1tdENCTmxNYktQU21SdVFHWGRSNlJaME1LXzIwaWlhdw?oc=5",
-      "score": 0.5
+      "source": "youtube",
+      "title": "Bharath Mata ki Jai",
+      "score": 0.3
     },
     {
-      "source": "press",
-      "title": "Sirmour News: रेणुकाजी बांध के छह सह-स्वामियों को मिलेगा बढ़ा हुआ मुआवज कुर्की वारंट भी जारी - Amar Ujala",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQTWJybVRGaFQ0NHRYcjlqNFg1TXhoMGxzajZnVkIzRWc4bW5VR1RoTDVKbm5Sd0dkYktMcjREWkFwYjVNUDZ1TGQ4VWxMenMzVVc4R1RhZEhBVHJkUE5fMm5xZE15NjBQbm9PQzFNdUQzNmkyTVJjX0NXX3BzdzVHMFFvUkVRZGRFRzRFV1RTM1QxcFpJSS1vNTlBSEtoeXNmZkk4OHloV3l3eUZSVk1LTUVmSlRjcUktUkJlVHVQOWo0TjA3ZU0yb0pKNlVaQ1JQeEowQ096Q2NQLUVxUTk0cngzSHpLak9BUFhNMDZjUTM2VGlRMC1SdmZZVG1wSEs0aVJFbFBKOHVnZkNsdXU3UHl5Um5qMGNQQzA4eE1OSdIBpAJBVV95cUxPOEJxbkFNaFprcWpMcFpvQVlRODNOT3VuSDQ5TUNNejdpWGxUaUR5UGRvdjVBSzFyZGVkdkZVM1lUek04bXdUTk9OVVhOeUhvMHRPdENweHRJS1hMQ2YwNWVLbEI0QU9QeGMwbFVDLW9oRk02WU5TSmlmZW91OXJmZHZNT1RFa1dMcXFlZTZ6MWpJblNlNHhrMDVrRmpUZVZQSlRTME5EWVFJSlhCb0Zta05KRDRjWkZpVGU4YjNHNVAxXzRQUmhaUVQtWWlKMXNjVWN4SkRZc0VBM1NrWGs5WnVuaWpVeGtycVE2RU12SFpBYXo5NjRkdzBaSnBLdXlPZWI2UkloVl9mVmQyREpLeGhzUW5wc3NTOTZTX3FnMHFUSGJ4?oc=5",
-      "score": 0.4
+      "source": "youtube",
+      "title": "Thnx pib",
+      "score": 0.3
     }
   ],
   "top_concern": [
@@ -51,15 +49,14 @@
       "score": -0.7
     },
     {
-      "source": "press",
-      "title": "Lakhwar dam delayed by three years, hits Delhi’s long-term water plan | Latest News Delhi - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTmFRSGFBckk1amlpQ19mTm9CZ3Z6VGJJN0hQNVktdmFBOEJ2YlRKRldHMWVySVdIZXBKd2lKTDVvX2RuYzk2WTUzSFNKTEE1T0tBV0ZaS0Z5WXJDSmRuSklCUFVmNHN4WnZzU2JqS3REWmg0OUdsZW9fdm5QR215R3RBc1doOGlNZkZuMzVsMjhUcC05TG4zeDMydXRXeVJRbXBpOWpXQkhpeHJqUGVwWDBfQ2VmTVM3LS1JZ2NUeGRUSkxIaWV6Sm5QQlJHODJHNDVqedIB2gFBVV95cUxPNXVNMUtvZXBfRWZEWUlfVUV6WmdCRVRVUnhSUWNkbk5pUmxuQjNhRjl5ajRQdjQxSGZrTzV1M0hoXy1scFZOS2FhTTRJbWNEanBEdUljTDloMWp3TGFWY2tCWEdINGZCRHc2WC02UjZwSU5NY1laaUt2RkFwWmx0c01Jclh2a2xlclAyWEE0QjluczRLYVJQbmU4RTZZdDZGQW9PVmhJZFlTWkZRLVJvd1E0Y2hvbmQ2TE5LaGlEaG1Nc3VjOUczQV8yVFVkbXRfOE9adV9jXzVUQQ?oc=5",
-      "score": -0.5
-    },
-    {
       "source": "youtube",
       "title": "BUT RIVER FROM CHINA EITHER NEPAL - HEHHEHEHEH-",
       "score": -0.3
+    },
+    {
+      "source": "youtube",
+      "title": "Nitin ji sunkar hamesha se acha lagta h , kaam v sabko saath lekar karte h , mai BJP ke samarthak hun , par atal ji ke v",
+      "score": 0
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08T06:20:06.991Z",
+  "updated_at": "2026-12-11T10:02:25.443Z",
   "project_id": "BHANUPLI-RAIL",
   "press": {
-    "n": 2,
-    "positive": 1,
-    "neutral": 1,
+    "n": 0,
+    "positive": 0,
+    "neutral": 0,
     "concern": 0,
-    "avg_score": 0.2,
-    "avg_magnitude": 0.2
+    "avg_score": 0,
+    "avg_magnitude": 0
   },
   "youtube": {
     "n": 0,
@@ -18,40 +18,14 @@
     "avg_magnitude": 0
   },
   "overall": {
-    "n": 2,
-    "positive": 1,
-    "neutral": 1,
+    "n": 0,
+    "positive": 0,
+    "neutral": 0,
     "concern": 0,
-    "avg_score": 0.2,
-    "avg_magnitude": 0.2
+    "avg_score": 0,
+    "avg_magnitude": 0
   },
-  "top_positive": [
-    {
-      "source": "press",
-      "title": "भानुपल्ली-बेरी रेलवे परियोजना पैकेज-5 का 85% काम पूरा, DC ने अधिकारियों को दिए सख्त निर्देश - ETV Bharat",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQb3RZZ1FMeTFiblZ6Tk12MXV3QVF0WnBqUDY1N05GQzdGRUFYdGtEelF6YmljMk9kTGVxTTNQTEtROHdkd19ZOG0zdnR6LXUyRVpTS2tvNnJtWUQ2NTRCeVBGQi02T2lrem1vcmF3VDZic3FRcWZKTl9CU2xyd091S1NqVVNDa1d2R1o4a1ZKODZZcld4WE9FNUtXNlBiWjFubEVIZ1JUaUx1MzFFNVh6QTktRUh0Y1lwenVxMExmaVdseWlNZXRnaWtycGlHaDd6SmNTRmdNMG83enFqRGY5US1iQnFtSWfSAewBQVVfeXFMUHkwRDVuYzg0QTFJZFRTZ25UaVZXNnpILVA5NFdaa2toVEM5LXZpbE5GZWxtU0pxRDAwQkhrcDJOX3dGZFBHX21YemYwdnJJVldpN1ZSMFFUcHoxRTUwU3JUR05nUXBPQmxKa2lXZXFHSFhydjI1aUpxTWU4eWQ5XzVwNEZHRndDVUVkVHlJbElzRElwSHZzQ21oT0VCLWN1MzMxc3Ntb25PaGtIVjNOLXdpRnh6UFFzOHkxRkZFcFlNdGxBZHZ4R25zVmlpQW55S0d4WTFTd3BqdG5ZOF9RM2JnRTg0OFlvUUp0UXI?oc=5",
-      "score": 0.3
-    },
-    {
-      "source": "press",
-      "title": "India’s costliest rail line will change how we view travel - The Week",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc0ZuMXhvLWFnMExvSXgwTFhYUUxzdk5ZMGRaRWVXLUR4UFJweGo3SzN0d1pRdnJTdkg0ZVJHLXJYVnJFRFB2cmNTNnhrRVlVS2hLanNteEF6eW5QYldsZGdkOTNOemxZMVhGRndMLVJTTEgtRzFCdVVlc1VNWV9GLVM3bXRpSUpBZFo1cTZmUUMtYXM1VDhqLXNLQzhNdjRMcjlpRElIMNIBrAFBVV95cUxPNFNfZnU2UUZZeEFXbkp4bUppX0doQXNaaktwcmFTMVdpNU1MT0Rzc3hROHZ5T2pkcUl5ZlBPbUgxYkVWZUFfOU1qSXVoNkpONlVfTENoYlRCMWFHUXR2MF81Mlk0R3JLd0FMZnNjTzBidC1HdjNOZnV1NFFBVXM4LVdvZUhEalJqOVFyQ3ZiNFlHQUhKTnJlektfSWdQYV95YWdTZ2Z6aTFjUEVa?oc=5",
-      "score": 0.1
-    }
-  ],
-  "top_concern": [
-    {
-      "source": "press",
-      "title": "India’s costliest rail line will change how we view travel - The Week",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc0ZuMXhvLWFnMExvSXgwTFhYUUxzdk5ZMGRaRWVXLUR4UFJweGo3SzN0d1pRdnJTdkg0ZVJHLXJYVnJFRFB2cmNTNnhrRVlVS2hLanNteEF6eW5QYldsZGdkOTNOemxZMVhGRndMLVJTTEgtRzFCdVVlc1VNWV9GLVM3bXRpSUpBZFo1cTZmUUMtYXM1VDhqLXNLQzhNdjRMcjlpRElIMNIBrAFBVV95cUxPNFNfZnU2UUZZeEFXbkp4bUppX0doQXNaaktwcmFTMVdpNU1MT0Rzc3hROHZ5T2pkcUl5ZlBPbUgxYkVWZUFfOU1qSXVoNkpONlVfTENoYlRCMWFHUXR2MF81Mlk0R3JLd0FMZnNjTzBidC1HdjNOZnV1NFFBVXM4LVdvZUhEalJqOVFyQ3ZiNFlHQUhKTnJlektfSWdQYV95YWdTZ2Z6aTFjUEVa?oc=5",
-      "score": 0.1
-    },
-    {
-      "source": "press",
-      "title": "भानुपल्ली-बेरी रेलवे परियोजना पैकेज-5 का 85% काम पूरा, DC ने अधिकारियों को दिए सख्त निर्देश - ETV Bharat",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQb3RZZ1FMeTFiblZ6Tk12MXV3QVF0WnBqUDY1N05GQzdGRUFYdGtEelF6YmljMk9kTGVxTTNQTEtROHdkd19ZOG0zdnR6LXUyRVpTS2tvNnJtWUQ2NTRCeVBGQi02T2lrem1vcmF3VDZic3FRcWZKTl9CU2xyd091S1NqVVNDa1d2R1o4a1ZKODZZcld4WE9FNUtXNlBiWjFubEVIZ1JUaUx1MzFFNVh6QTktRUh0Y1lwenVxMExmaVdseWlNZXRnaWtycGlHaDd6SmNTRmdNMG83enFqRGY5US1iQnFtSWfSAewBQVVfeXFMUHkwRDVuYzg0QTFJZFRTZ25UaVZXNnpILVA5NFdaa2toVEM5LXZpbE5GZWxtU0pxRDAwQkhrcDJOX3dGZFBHX21YemYwdnJJVldpN1ZSMFFUcHoxRTUwU3JUR05nUXBPQmxKa2lXZXFHSFhydjI1aUpxTWU4eWQ5XzVwNEZHRndDVUVkVHlJbElzRElwSHZzQ21oT0VCLWN1MzMxc3Ntb25PaGtIVjNOLXdpRnh6UFFzOHkxRkZFcFlNdGxBZHZ4R25zVmlpQW55S0d4WTFTd3BqdG5ZOF9RM2JnRTg0OFlvUUp0UXI?oc=5",
-      "score": 0.3
-    }
-  ],
+  "top_positive": [],
+  "top_concern": [],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."
 }

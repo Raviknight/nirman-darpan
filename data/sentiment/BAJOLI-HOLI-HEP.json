@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08T06:20:44.013Z",
+  "updated_at": "2026-12-11T10:02:31.073Z",
   "project_id": "BAJOLI-HOLI-HEP",
   "press": {
-    "n": 18,
-    "positive": 9,
-    "neutral": 8,
-    "concern": 1,
-    "avg_score": 0.144,
-    "avg_magnitude": 0.239
+    "n": 0,
+    "positive": 0,
+    "neutral": 0,
+    "concern": 0,
+    "avg_score": 0,
+    "avg_magnitude": 0
   },
   "youtube": {
     "n": 8,
@@ -18,14 +18,19 @@
     "avg_magnitude": 0.65
   },
   "overall": {
-    "n": 26,
-    "positive": 13,
-    "neutral": 10,
-    "concern": 3,
-    "avg_score": 0.185,
-    "avg_magnitude": 0.365
+    "n": 8,
+    "positive": 4,
+    "neutral": 2,
+    "concern": 2,
+    "avg_score": 0.275,
+    "avg_magnitude": 0.65
   },
   "top_positive": [
+    {
+      "source": "youtube",
+      "title": "Awesome bhai...  Thank you it helped me alot and opened my views on hydro engineer.",
+      "score": 0.9
+    },
     {
       "source": "youtube",
       "title": "Aapke channl sasbcribe krne ko varsha jariyal danser ne bola h.good job",
@@ -34,11 +39,6 @@
     {
       "source": "youtube",
       "title": "Super videos 👌👌👌👌",
-      "score": 0.9
-    },
-    {
-      "source": "youtube",
-      "title": "Awesome bhai...  Thank you it helped me alot and opened my views on hydro engineer.",
       "score": 0.9
     }
   ],
@@ -54,10 +54,9 @@
       "score": -0.2
     },
     {
-      "source": "press",
-      "title": "GMR Power to sell stake in non-operating, stressed assets; stock zooms 15% - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZzRybXJVcXZmaU1FTi1PVXVULTQzdHlLRUIyUHdOUDN2MDFtVlBDZ1lIblVNc2JibFBuMm9yZlcwN29TdUEyd0FlY0gyVm5tSVdnNElZWlJaM093aXg4a3JNcEUweW05UWVGX2NmUlA4UGVnLXhsTC0zS1hhYXZ0bE9WMFVDQkV2WlRSU1lHRlJKaVB1aFRnOWJHaGU3NDEzYmlwcWRObHNlaFFrdlg1bEJBUktrbTB0ZkRkSmlONUxNZ2JjT0xMNXVEcHNMNjVQa2k1cFk4d9IB3AFBVV95cUxOS0FodzZBbGRPMmVpUWJSTXI5WWZoT1g3ZlFDa20zcVRBWGlXSDAzM2ZRZU1ienB0bXYwS2l4a0dnUXV4YURPUnBVMmx3Zkx3R09ua0pWTFhUUi05MUM3cGNhRFh2M3hBQjYyX2FtQnFwdV9fOVFsSTVmZVhHNkxJZUlTcFoxMTgtbnI4Tk43OEFlRi1LXzBpMjd4SlJibU9PeEVwZ0V6cmQzbXU4eEFSVnFiWkFOYUlNRzZYRVh0WkEzbm5rV2hIOVc0RTFJVUVYdW81R1hURkhCVjBF?oc=5",
-      "score": -0.2
+      "source": "youtube",
+      "title": "Please take the road to bhara bangal also,",
+      "score": -0.1
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."
