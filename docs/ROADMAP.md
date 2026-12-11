@@ -89,6 +89,8 @@ The principle: **operational data is private; published data is editor-confirmed
 | 4.8 Right-of-reply workflow for contractors / officials | ⏸ behind 4.4 | Engineering | Email-verified replies publish next to entries they answer. |
 | **Definition of done** | A visitor sees only verified findings + the editor's name; the editor handles all submissions through a single in-browser queue; every approval / rejection is dated and traceable. | | |
 
+**Why machine sentiment is still not published.** `scripts/score_sentiment.mjs` runs on the Mon/Thu schedule and burns Google NL quota, but scores surface only in `/admin/queue/`. The architectural reason is documented in `app.js` (`renderAcctSuggestions`). The remaining blocker is editorial, not technical: the automated scores have **not yet been judged good enough to publish** on a transparency site. Owner: Ravi. Until that judgement is made, all 32 projects stay zeroed in `data/projects.js` — do not read the unused plumbing as half-finished work to ship.
+
 ---
 
 ## Phase 5 — Distribution **(sequenced, mostly owner action)**
@@ -159,3 +161,9 @@ There is always a person between the data and the reader. That is the design.
 ## How this document is maintained
 
 When scope changes — a new phase, a stepped-on assumption, a feature dropped — update the table here in the same commit that ships the change. The git history shows the trajectory.
+
+### Maintaining progress figures
+
+- Whenever you change a `progress` number, **restamp `progress_asof` in the same edit.** A bumped percentage next to a stale "as of" date misleads readers more than showing no date at all.
+- Add `progress_source` only when a real citation exists. **Never fabricate one.**
+- Outstanding, not started: refresh all 32 progress figures against current press reporting, stamping fresh `progress_asof` dates and real `progress_source` citations.
