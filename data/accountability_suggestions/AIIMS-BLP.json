@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-08T06:19:44.431Z",
+  "updated_at": "2026-12-15T14:31:50.196Z",
   "project_id": "AIIMS-BLP",
-  "count": 0,
-  "suggestions": [],
+  "count": 1,
+  "suggestions": [
+    {
+      "category": "litigation",
+      "severity": "medium",
+      "kind": "issue",
+      "duplicate_of": null,
+      "first_seen": "2026-11-27T02:01:01.832Z",
+      "title": "AIIMS Bilaspur Theft: ₹20,000 Recovered, Man Arrested | Jeevan Utsah News - jeevanutsahnews.in",
+      "summary": "Auto-detected from press: \"AIIMS Bilaspur Theft: ₹20,000 Recovered, Man Arrested | Jeevan Utsah News - jeevanutsahnews.in\" — review the linked article and edit before promoting.",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcVV0NGFYdkE0Rm40ZWNUVVJtNXpDdk9PdnlKMFdOQ1N5TkpldHd4b1ZPTklOTEpEV1pGRGR3UDVOT1dTTHNEcGczS0VHR1VOSTVNOGR1MmlJYk5kU21Fbk1WcXlXUEtobTFHOEhzMVZBR3lTcVdMVUs2YmhtT2dKRS01SlBBNTVudDF3Yw?oc=5",
+      "source_name": "jeevanutsahnews.in",
+      "lang": "hi",
+      "date": "2026-11-22T08:00:00.000Z",
+      "matched_term": "arrested"
+    }
+  ],
   "methodology": "Keyword scan of press snapshot. False positives are normal — a signed-in moderator reviews each before promotion. Categories: incident, defect, audit, grievance, litigation."
 }

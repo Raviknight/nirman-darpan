@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11T10:02:26.757Z",
+  "updated_at": "2026-12-15T14:32:30.098Z",
   "project_id": "KGR-AIRPORT",
   "press": {
-    "n": 0,
-    "positive": 0,
-    "neutral": 0,
+    "n": 5,
+    "positive": 3,
+    "neutral": 2,
     "concern": 0,
-    "avg_score": 0,
-    "avg_magnitude": 0
+    "avg_score": 0.2,
+    "avg_magnitude": 0.28
   },
   "youtube": {
     "n": 10,
@@ -18,12 +18,12 @@
     "avg_magnitude": 0.44
   },
   "overall": {
-    "n": 10,
-    "positive": 6,
-    "neutral": 2,
+    "n": 15,
+    "positive": 9,
+    "neutral": 4,
     "concern": 2,
-    "avg_score": 0.14,
-    "avg_magnitude": 0.44
+    "avg_score": 0.16,
+    "avg_magnitude": 0.387
   },
   "top_positive": [
     {
@@ -37,8 +37,9 @@
       "score": 0.9
     },
     {
-      "source": "youtube",
-      "title": "Himachal Pradesh kanga 😊😊😊",
+      "source": "press",
+      "title": "क्या गग्गल एयरपोर्ट के पास गरीब लोगों से सस्ते में खरीदकर महंगे दामों पर बेची गई जमीन? सरकार का बड़ा एक्शन - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWkhZX18zdXdHeGtoMkJPb2hJUlpLQjFob3oyWVV6bkZVcW9XOHoyeTJ1aGpVdTNnYU4ycmIydEZqdmRVWXZEQ3RfeWhBNjZDNEJXaEo5TU50WmJsUU1BOWdyT3RBbTRjRmRyaUNjZlExbEVHWEVDN3ZFekI5SkVvTXFncmtQd1paNzlBQjMzZWVaSU55NEN0bFRrS0M0djJvVEphODNiczNzNjd1X0hJ0gG0AUFVX3lxTE56a25BdHFCYVVFSkh4MHlDZjAtQjNiYnVfUFdQaFZFNDVjRFBTVjZVdU9SZHk1emJrYlBSR0ctOXRITDVzd1lkSXZYVU0yTkVaNTZwWkwzUjFFWU5fWVRSekN3czNrZ3VrTC1UVmhreG9qM1A2cFgwWVVIN2QwWkx1RkhZenZfTnZLTW9EN2pjNmZOLS1rV1ZIUlFQNjRMdUJNcHdmRzFNUGRSQ04tQVZqQ19ONg?oc=5",
       "score": 0.4
     }
   ],

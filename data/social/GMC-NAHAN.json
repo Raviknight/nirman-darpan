@@ -1,13 +1,214 @@
 {
-  "updated_at": "2026-12-11T09:59:35.053Z",
+  "updated_at": "2026-12-15T14:31:43.113Z",
   "project_id": "GMC-NAHAN",
   "counts": {
-    "press": 0,
+    "press": 107,
     "gov": 0,
     "en": 0,
-    "hi": 0,
-    "total": 0
+    "hi": 107,
+    "total": 107
   },
-  "mentions": [],
+  "mentions": [
+    {
+      "title": "India-US Trade Deal: भारत के हितों से समझौता नहीं...मेक इन इंडिया को ग्लोबल मजबूती, पीयूष गोयल ने बताई ट्रेड डील की ताकत; जानें क्या-क्या कहा? - ET Now Swadesh",
+      "source": "ET Now Swadesh",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMmhRa3F1blh3VlBzVmRWWlJUU0RZSVVncmViVG1wcHRjREk4am9HT19WZllLa0dQbF9WZU1kZXhySXR2X3dfN0w4YTh0MkpXeWdCLTFNOW1OLTlRUnNrTktaSGpGSmhzRURKdUlTSElCWnVQX2tIT1A5UVFMYXZCQzNSdkFRWXJVcFhvdUc2cGZ6U25ubWJpdXJNUXpfeFhQZ1dPUVBMMDVNdFlWT2t6ZklmZzdqVHdtazVoekZhdnFlMjVLUHZCWEgzWC1GeXJrb0NHTXRtQXBESzhJV01nOWx2Ymkxay1ERnJYLVNndXBmQ29VOVJOZmJWcGfSAYICQVVfeXFMTXZpWlhKTWU2dHR3VE5QRWtoZ2MzSXg5a0VMdUxfUTFHRHV4NmgyQXoxa1VRZUs1U3Z6Qy00SmkzUHNpT1Q1YnIxazJKT01HRU9VNXdQMmZYWDNHS3FERjh6VldLZHZaNHBLMTZCbDVZanNnUlF5YWhYQXA0SUJYbmdGT3Y3U0lUV01iN0Y5VnVOMmhzRjBtUzF2c3Jua2luVzVKWTFGNng1SE9ZcHc3RVlOOXRTOFZ6RXhHMDZCTGZPYlpNd3F1VkZxZDJUd0R0bEF5VWtiTlN5M1l5Zk9DeWttM2J6NTFDVjVmaERGNng3X2V3R1VSTkVsQjB1X1hQdzBR?oc=5",
+      "date": "2026-12-15T03:09:12.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan GMC"
+    },
+    {
+      "title": "भारत के हितों से समझौता नहीं... मेक इन इंडिया को वैश्विक मजबूती, पीयूष गोयल ने बताई ट्रेड डील की ताकत - AajTak",
+      "source": "AajTak",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOanpBbXFjVjBXanpGZ1NOVjVJTmxFREVQVW00UmF4NDFwQmpBektQckJsOTUzdGdnaVgxdUpuWGtUTWFrRFo5MEhNT0NBVzFXc2Nod1FBLVduR0c2cmd6anhBd2dYVFN0Y3lEOWNpTGpXc0dUWWw5RkpXVk9DR3dUMF9Fc3RIUV9pT2d6c2lkYk1jREpIZ1lzREJ0UEFLcnpyUmpvT0tLWkc2a3p0blIzWkVkZUNRRi1zTUNucTlEYUZhbHE5SDVaeUlfcUx0Mzd3NGRaWXR6UjJ6a20yTTJab1BwVUpxb21PVE9mS21sVnhIeS1LWk1ZUdIB_gFBVV95cUxPNlR0dThBZVdVMzNCUEpBOUVZWTZiLXJDR0F6MlpXc1FVLXJ0eThPMXZwSFpSRmNMdTM4UXdZdHBWblZnbDVnUy01VGF6TEs5bWp2R210TElPMTRYcWFnbU5KczVkci1qUVhMMjJfSG1Qb2kxMVJrN3ktcDdRUXZoQzQzZ2VSZUJEZnp2d3pZMzR0U0NjWVo0d0pJVU81dUlWeXRrTzdkVzZ5SmQxb2xaTDUtbUlwZFBXcmw5RHNwRktuYzNRcVpKeld2Z0lFVmJtR2pkTW5ZQXdJNV9VM2JzUnRtd1JtQ2ttRUI5RW9QOU5HNXFxOHFPNGxjcXlJQQ?oc=5",
+      "date": "2026-12-15T02:29:11.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan GMC"
+    },
+    {
+      "title": "जम्मू-कश्मीर में रात में इमरजेंसी संभालेगा कौन? मंत्री के आदेशों पर भी अमल नहीं, GMC फैकल्टी ने जताया विरोध - Jagran",
+      "source": "Jagran",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdGJhSVkzbHM0XzFBbmR4Ni1RYXNqWmNVQTJMNmJLNTNrS2thTDdDdWdnUTFOa2NTN28yWGlWTDAxMjJsblo5Nm5RWmJUNmp5a1JEbXdWNnYydTd6ZXRtWDZEYkltNDBLN3BIUHdwN2QyQzF4cUhHNkR1cDVLd1ppTDVacmhlaUVqN3QtdkVqZWFHUWo3dVVmUFRBVEdlMjAySW1PMFN5dWQzZklsNXh5NW5MeGJ2UQ?oc=5",
+      "date": "2026-12-14T09:55:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan GMC"
+    },
+    {
+      "title": "Ratlam News: दूल्हे की पहली मंजिल विवाह मंडप नहीं, मेडिकल कॉलेज था - Patrika News",
+      "source": "Patrika News",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRTVDQUQtM2NCOWtvdkJDdVViM0xFNmxWeVp1M3RrbUFkRFR6UWJJV28xdTE2aTZtSnFxRlJHc2NHRkxIanZfaHFIY0hZN0JfVks5X2pKT3ZSbnhSaThuSHdCQkNYVllfR0JhX1JBSlQyQnFEcGpjSGNTWmtWX2xlVTlrY2JmTmlQVTRDeDNsLUFRbWpINENYUNIBngFBVV95cUxOVF9KeWFPYm1QeUFHX3EwWmZPV09Cc25kTDJwVElKbkM4WjByb25UV0doRHFCOF92Rk5UZDZLVWlkT3M2UVowaEZUblBNcy1aTERYbDVjSWVYc1YwT0xoeFB3aGVhSVJPUE9jVHlZTy0wU0thdk8tSWN1T0ZNSk5raE1BZmZCQVhNTjRlRXBCRXQtWUtKNFA3ZzBrOHFpQQ?oc=5",
+      "date": "2026-12-11T16:39:11.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan medical college"
+    },
+    {
+      "title": "देवरिया: शादी से पहले आशीर्वाद देने पहुंचे पूर्व डीएम, भावुक होकर गले लगी बेटी - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdU51SWtESURabXBaTm1FLUtreUZ4eFA1ZHJNdEJ1Qi1DeG9RMWUzTEl5WmZCMXZLRDQ1a1RmLWstQUNJdDZfbHcyQlg3MS02UDM4Y2RNRURxUkdXbVRhVmVHRUNMRE9VWUZ2Wkdkd2J0VUU0Ny1QTTVveDByR19ZenVzOXBnM1haMG1KVjRLME84YmpkendJOUhFQm9sMTl3T1dnQ2NpRG43MWxVQmhSNEI5TWw3SDNWZkpqRFZsUmRPN3NFM0NyaUYyMXJxMVU5akHSAdcBQVVfeXFMTW1aVXQ2V2o4QVZxbWFNZmpKNWJ1aEV4ckRxYlJaQTFZYU9SbEp2LURMbjFRYUxyNnZtNnFZNDRWZ2MzclREeExHUV9HMDFkVjZuU2dlZWFUN3NhZUV2RTR5V1RfMnQ1ZHROY2hHd2pVVmVaVFZaLTUtck9JUEtBaGxnRGpIREduVVVIYnVyM1lxcGtDcE1HcmJrc01WZkNjakNxV0FKbkFUQjZVcndGR0dZYmlUaFdEbmN1eHA3VzdLbm5HY3UwaE5iallaOF9McExhay1EQUk?oc=5",
+      "date": "2026-12-09T18:14:33.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Sirmaur medical college"
+    },
+    {
+      "title": "जवाहरलाल नेहरू विश्वविद्यालय की ईसी चुनाव का परिणाम घोषित - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX0tpdmVCM0thdFVkaTl3eTFQR1FPa1pvc1hUUTFzZjZZWDFIbnBOM01OV0pxRkJGLWhxQ2plcnhqV2dMMGRoOE81NXpJRUhXejllRmpFRmtnQ3Z4bExHdmNSVnlrS2lfN3M5dHdJeTFCY1JpbVNRdGpmbV9qVVBBU0E4LThXVWJyd2lYU2ZjTkt6R2d0THBpTFo5UFc1dy01X0xLS1MtbVJKbERTZlY3cFhpZmrSAboBQVVfeXFMUHE3TFdZa1U3N3loeUlfeVBpRGREOXNiZHUtRm80eWJuSVEwUGk3YWJwYU0zWGxHdEs5clc3OENFa0Zfdk9CbmF2Z1Yta3E0OHlJamF3SEJ1WTNmU0owX0kyZ2RFSkVKMXFlYTFFXzVRbnlWN2Uta05PeHpuYmRHdWVGaDU5QV95TmJZVTdCSEkxUl9pVUwtaDUyYnhlSy1lZmtHMUpIR1RiTGphdU1mQlFVOXFmZlN4N2h3?oc=5",
+      "date": "2026-12-09T18:11:12.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Sirmaur medical college"
+    },
+    {
+      "title": "संतकबीरनगर: ट्रैक्टर से टकराकर सड़क पर पलटी पिकअप, चालक की पिटाई - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVlFra2d4M01vM0lnRERicXhHSm1aM1F5WWZyamxRaW5PWG5lSjlNaERRV1lENXM1UWQ4TTBvdHZNZGFONl9RMl9XTDNVSUFsMmxJWXYyOFZqYU54eVdfdk03TGF0Z2E3Y2l5MmZpSk55T1M3SDVscnlseXFwRlNGLV9WbUo3cmVsRUxfUnB2R0lWUTRMdERVRDJlNWlJb0J5aU5XWjRzMmtFdjRraUs2TGh4WVQwWVdROUNXXzk4NW9uMXZQdkpaVWJfQjbSAdIBQVVfeXFMTUxZeElldnJzR0VlN3gwQ3JRR3JIc0RUU2daUWdwZk1yZjcyMWJYZllfd2FXYmlRS2x6V2JGLWVPM2RaX3VZNkVpaUoxMEFQcnI1U1BqajN1UzBHZ1IzQVFRa2JrY1J0V0FfTDJ5aTZkTTBBYXg0ZFFOS2NzektzT0NHUHFiRHJ6VGFHYVdmYzdWZWtuSjdGWFcyM0pyQ2c0VWZwZ0JHRDFWQzRWc19fQWdoY1RjdnQxSTh0OEs3d0xFZWFnd2ZyYUtfaHRjVVJtU0VR?oc=5",
+      "date": "2026-12-09T18:06:28.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Sirmaur medical college"
+    },
+    {
+      "title": "बस्ती: आधुनिक तकनीक और प्राकृतिक खेती से बढ़ेगी किसानों की आमदनी - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNT2o3N3ZwTlVyRDh1VmtBcmdDbThGcmtMUDVUcVU5cnhoeUxqSEJGYXFwc1AzN1d1TFJrdFJRUEhHczFpQ0ZhVmNUaTFqdDlHcU8wazlCajlZUE5VR3dzdktLeGdOOURiN3pVOEc5UlhsZ25qbUpOaHI0ZHQ5RU1oczExU0xKUTdvVUpuQUZjQU9vSDFBdm0wd1NRelJCWUdfSm4xTElNLWtTYlBzMTVUX1d5SmdFZkhlaXdXWW5pb00tMFJWS08zMl9FN0ZwREE5Nmo2MDVYQ1VDNXlVODV1dVJwZ3VyMGNhWndvb1I1OHNfZWxuMVNEaVRCUC1IN3IxN1V5cDdSZlNtcUx4bHfSAZMCQVVfeXFMUEhjbi1ybDkyNjZPSXVPU05sbzhtQjVVdmctRzBMMmRibHRUTVdYQjAySzhaRlVrX0FhbmoyYkhoTnZYMmIzRF9fREVqbWNpUHkwZGYyVEtlWXpKX3czVGJ2bHNUbXVhZ0lMNWhSRFBlSUdZZGJUTEp1WmpVNll2UGg3R0JVNnlPY29RQVpJaElDWk1yVGNibjlreXkwT01sQkozREh0aDh0THN2Wl8tUFBibzFycnNPaE94TE9zc256b3dMVXZIcDJnMy1XWm9ZZXJuN0NfMFhMZjdESm9TZENVSEVoSUo5a056SzM3V1J1UGotS0Q3SzFYZEd0a0FTYWN1V0hTUWVidXNKRS1rSzZsazg?oc=5",
+      "date": "2026-12-09T18:02:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Sirmaur medical college"
+    },
+    {
+      "title": "Sirmour News: डायलिसिस के लिए चंडीगढ़ के चक्कर काट रहे सिरमौर के मरीज - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNEM5NzgtdnV0S25vaTcwUHhvYVhXam02YmpqYzBMaHZrTEV2M3FBTUdGdTF4QjdrelFuTTRwY3NDakpTM3dxOTJmb1RDZWJFMmhaRmk0eVJWSE95UmkzbDNNZ3pYZTQxb2hLSUJTSU9UYUlfcV9SUm1vR2JSZXI4bGpwNHYyYklsWGZRc2JQWkJMU3VSMkNUakJRSHRMUUtHRGZ2UkFabzFuZElWa2lScm5xWVBtXzJSbm5KcFJaUlhiRTg5OVRQVDh3dGsyamZrb1FNRUVLRGg3cFgydjllbmNLRdIB6AFBVV95cUxQNWJzZXg4MWR5SU1jRWdpRkJnXzV4MGpWMndIeTE3MUZseWRZRzV5TjhuZ2pZTnZ5aEtvaG5SblJ5RkRLR29OUnZvVTFPRkYzX3hfV3FMbUJISV9JVUVfTHJMLVBTak00aFJYMGVmUkJzSkF2R0JVM2tRdWNLcnBTem1fRXZXdU4xbUVhekNEaGswRkp2akdabWlXNHFFdmZicmZIWEtwTFJUNjhGNll2YThkbEY2U2Q0eGdyQlNUcjVvaFBaOHJIZ1R6NFlYdmY0Yk5FMVNsRkFiQlFXZ3JzZmxySVpnOWlK?oc=5",
+      "date": "2026-12-08T19:27:03.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan medical college"
+    },
+    {
+      "title": "अमर उजाला पर देखें उत्तराखंड की हर बड़ी खबर - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORGhPcGp5cXdLdVI0R0c4VDk5ZUVqdkZLRTd0c2dLV2VTclF3U1lfRmR2MC03dC1wcEhDNVlYZ255STFZZE50MGR3eTk1bXBkZzc3cHRGWENhTGVTY2RxUERQalduTTlDWF9yUERsQkxyX2FhRDJvYWw3TVpwVm1WeWEzd3c1SnZvcGNHYmhQVWFacmUtX2prNXAwc2NrdkxWXzVrclBKWW50ZW94dUp30gG0AUFVX3lxTE8xVmVQbEFVR0NfZ0pxNXpvdjMtOWhNT0kzU3VXWmIyM0p2Z0l0eThLUWttSGE0bVlneVYzb1EwRi1hMzFzdWNoZGoyNUhQb21peUVXSlZGdFZNaHZWbWxMNmhlUnJ0WTdCS2I3eVFrWWxvWFBmZk5Fa0Jabk5OMjFNd1JVTjM0MkN6aUIyUmVfUTI3VWM2cWExakhTOUhDN093R3FHVV9HZWhuY2ROTmlYYjVfdw?oc=5",
+      "date": "2026-12-08T13:07:15.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan medical college"
+    },
+    {
+      "title": "कानपुर: चकेरी में दिनदहाड़े रिटायर्ड फौजी के भतीजे पर फायरिंग, बाल-बाल बचा - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPLUg4Yi1EV29TMWI2V3ZMemNOYUs3MHFCSVIwaEZjcjhhM1FFb0ZtbEJNTEQ1QUppY0ViNFNuYnQ4YWFlVUhQZ2hOLXVNUTdnOGtrbWxKaDFSWi1VQWNvckhRRlRPTFQwQmU3alR1Ukd6dVJrTWg4Q3dLcWtJaVNEd2owUXNxN2R5X1NsdXQ4Wkc0N1YyNXlkUW9lTlY0eW1lMXhSaWwzMEFpeEphUjBGVGpndUpDNXFIb2lrRmIwMDFnVE5GbGllOVVaUU5fUG9oazNTT29PWUhSMGRHQlB3Q1dmVHM?oc=5",
+      "date": "2026-12-08T12:54:23.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan medical college"
+    },
+    {
+      "title": "मेडिकल कॉलेज नाहन के रेडियोलोजी विभाग का मामला पंहुचा राज्यपाल हाउस - Divya Himachal",
+      "source": "Divya Himachal",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY09NaFdHTVBJSlRTTThubG1IaDFKWXhmNjFGcHNWSFB2YzdxOVo3RG9UX0dDdUhOdkdONHRSb19VNnYtYWZRcGNGVUJCNjZSWkdPMUNVNks0R2ZzWFBpa2dQUTVEYUY2dzJtZDVwZUswRGlkNW5tTE5NR3V5UllGLWZjUmxsX1FSa2dmeXZENGhzWUJWanU4QWFBa2duZHBva0xEODhlM2JHTUI2NTY3Uk5KX3hZQmptTEtYX3ln0gHDAUFVX3lxTE4yUksydENWZS1tSVV1b2ZwWHNXakZrUHB3UU51QkFjdGhjZy16Nld4cFBpQTM1bjdua2tXS2lFOC1IcENuek9nWDJzSFEtalZBbnJyU2dQbjdHelh0Wk1GaXRBb1FiMER4bzNUMFQwdW9vMmRLQXM2clp1R0hnLTNmRjdGakFRVmZvOWxUSDFKVHd3ZGJ0Y0s3ZjVoNWF2Y0lRSlVUcU9nLVBzTzdqWVFsX0dtX3Bqa1ozN0t3UzFsT29lWQ?oc=5",
+      "date": "2026-12-08T11:06:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan medical college"
+    },
+    {
+      "title": "'डायलिसिस के लिए मरीजों को काटने पड़ रहे चंडीगढ़ के चक्कर, जश्न और प्रचार से बाहर निकले सरकार' - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTDNNcFVUYlBkOWdxV25PTmhSTGo4ckVZQUFMalhmcU9kVUl5X2FMUXBabExfbmQwNk05UTZKQXl5eGRhcDFtX01pMGNDZzlXSXZSQmIxWGtpdHY3MzFyc2xRWnhyeldMZlpLenE2V2xZYWtQbnNsMXJRdHlvM2lEbDJLSjVQZTlNLTVkNUlOSHJ6X2g1Rm1PWE9zNWZqeFpsOUpOODFMVEVENW4weVZDZFhOMGVTY1FzeWhFV19GWHYwUXpnY3hsUHBrbGN0MlEya3VZSnVnaXVHcWNnanVqWU0tbEFYOXZXLXdLc0V3QkHSAfYBQVVfeXFMTnBKQXItTUlkTmVNTk4wejJaempsX2pqS2gxMWNISG82Q2ZoT25uWVRZNDBhYXRYYzFobW1zNWh5Yjd0NTFoOXhVVHdPWkxfcV9TN0sxazZkT2FGSlJvNzA2Z3NfRHMwR3p3UTZEcERBdDJUREhiek11cV9zTnU4UC1iYjVZNWNPYTNVYV9fQWw0cTJQZGEtVy1BNDFsdHlyZ0xWT0Jqc0xaMjdnSG1rTE5mSnlxbG8ya3g4UWVwS09HZXFZai05dTJrejlqVTl1NV82ODhpbGEtS1hLRmwwYmtxdkxWUW5CVWMwVzdKbTJHNFBXUW5n?oc=5",
+      "date": "2026-12-08T07:12:50.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan medical college"
+    },
+    {
+      "title": "'हिमाचल का ऐसा मेडिकल कॉलेज, जहां 4 महीने से रेडियोलॉजिस्ट नहीं, नियुक्ति के बाद भी डॉक्टर ने नहीं किया ज्वाइन' - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdE0zZE0zVzBrb2hpOTJoem9qLW42WG5MdnVVM2JfeXNVdFhsZ3lIUFJ3bnBJaHIyVWlFMzhRS09KLUU5NWV6TUhYb1BOcVlrUEZBdDdKelo4VE5FWWpMSG9MT2JXMVRWUEdVa3F1eU5uLUZzZThwS3VVbXVCdHpZMjFsQlRLSkVvQTJLT1pVV1BzZXBDMFZHVHlwRjZGdC00bzEtQVVjRHd4RjBMaGNXaTZMWHVlU0pZckdkVGt4VVVOejV1QnNfX3ZoTldFS0R5aWVDaHpGU3hiQnZncDduUjBkS3ZrWDV3ZkNXR9IB8gFBVV95cUxQSzZnZGNGZTdSMGxSa0dDdEhmNjRYdFVoN0xmVmZDdm4xNWEtUTM1MHplRFZhSkRKVHBtVXBJaUo3c1EyUU93S2cycmtuMzROQnpRRnd5blVCYWtpQ1dibHhiMUE4SjJuaUhOd24xVkhCVzdXeTI1M1ZTX1RhcVlMN3JoMXBMUTJNY3h1bmdsVHMtN0NUU3BJeVRUSmlmU1BES1N4eWJJTzVTTl9USHhKU0dTQllzX2E1eHVHX05qcS12U0F0VG9PR1VmMWlLaTNBb2ZfbVhCQnFCbm1CWXg2aHZWcUw5R2dEQ0VZekVLTVVuUQ?oc=5",
+      "date": "2026-12-07T04:50:28.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan medical college"
+    },
+    {
+      "title": "हिमाचल: नाहन मेडिकल कॉलेज को नहीं मिली 32 पीजी सीटों की मंजूरी - Janta Se Rishta",
+      "source": "Janta Se Rishta",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRVNKRU5RQTF2dHBUMnUwTE5QQ1BNelVyRVJfOEdlRk8yOGtrZjYtenhfdS1fTURhOVl4Z3BTQUowSGVDdVcwM2ZuNTk3X1RCckVxT1ZucU9fOWQ1aGg1VFI4T2NJcW5Mcjh6SjdNVUFRMDMxU21GMUNUUENfTE04RDV2S2F1SExMaDIwNi14SFpXT1ZQV24taDZ0bjZVOGNGZ05Gd2FiTUE5Yl9qX0dIVUdGdUt4MUFDWjhIOVdydnFQWmfSAcgBQVVfeXFMTVBUYldUdm83RUxodmxDZk5IbUhQZHFqTkhfSHZfZFkxb1NBSFFoT3U3bWluN1l4V2RiZHphelZwT2tyRDZGdGpJckVWWTI1M05ocHNxR1k5ZTZRUjlPT0JDdXpDaFY2REJKVnJmbER3ZTlodENGYzdfZ0VhMFljeGxSWTlsVWVxY1pFMkhlSHpMbndKX3NkWE9NZS1oelpBaHctS295Q0l0emJURWlxbllrb1MwODI4V3I4c3hVdHNLeXUtTTRhY0g?oc=5",
+      "date": "2026-12-05T07:58:56.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan medical college"
+    },
+    {
+      "title": "कांग्रेस सरकार की लापरवाही से नाहन मेडिकल कॉलेज की 32 पीजी सीटें रिजेक्ट : डॉ. बिंदल - :: India News Calling ::",
+      "source": ":: India News Calling ::",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85VTB4UnZyeWM2R1dBbzNidU44cHdKUk1CNjRLVkJYVnl4Z3hobHlfeWZDRzFVUV83QTEtMDg4V1dOQ3phT09yS1ZIZ0VNMlRIRjA5LU51ZDdlMk1vZDR5NVozUHNOV1FwYXIyczVHbWI?oc=5",
+      "date": "2026-12-04T11:34:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan medical college"
+    },
+    {
+      "title": "नाहन मेडिकल कॉलेज के हाथ से निकलीं 32 पीजी सीटें, बिंदल का सुक्खू सरकार पर बड़ा हमला - Himachal Now News",
+      "source": "Himachal Now News",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQQndjLU56VXZkb3lKU3c2Q3dKMFJDYzJ2MDQ0MGdWVE5nUVc0OWxjNUlfQnlMRG80ZW9yb1A3VFdkQ2R4dVFlMWJGMzBtdlRtV29jVWxXbGVNcUw3NjBpMkZmdloxTXI4bTh1WnF1WGQ3VWhhTllBX2tNWnRYVGdsQWVWcXRGS0tubC14ZERBM3ZLZGNtbXhYWXVOa0JXaDRIQWw4azFEWlhFajhwTEh0WW9kNWd6VndCWlhxZVQyZEx0OTkxNzZCVm01N0o0VmVDVTAwXzZINjREWnZQSFFCaThzYmprbU5iQjNMeVBrSnNwdWNOU3ZpWFJFYlp3UXVKM2hDNFkyQllJY3ZNcERZS3NROXVVMkVTNXY5MWJhQW45b284Tl85T0NQY19aV2NfZ3BJam9RVnJ4dmJWN0xXcHM3djBHUlV5UmU5amwwdTg?oc=5",
+      "date": "2026-12-04T09:43:11.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan medical college"
+    },
+    {
+      "title": "नाहन मेडिकल कॉलेज को बड़ा झटका, व्यवस्थाओं की कमी से 32 PG सीटें हुईं रिजेक्ट; डॉ. राजीव बिंदल ने सरकार को घेरा - Jagran",
+      "source": "Jagran",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdExPNGxRX1JabHBUdjFZbFZyUE1xX2V2dFFHSmptcF9BNHl6bnRHenhJVHBXZVVNS0tSZXVpUzVqZnNlN0NrdlVWelh5VGp4Y1JTVmdBTVc1eEpkRXlFRF9SMXYwZTc5RHRNckk1bnp0TlJsT25JUGdPWVh6Z2ZMVVBPMlFYdXZKS3pnbkprN0dEb2dvWlNxcDJUYmhqRWFqOGU5cy1UcERwTGh2cGNSYlhiV3FPTXJTNUdMRW5JUGNoNXJmdUwyckNzWQ?oc=5",
+      "date": "2026-12-04T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan medical college"
+    },
+    {
+      "title": "नाहन मेडिकल कॉलेज की बदहाली पर फिर गरजे डॉ. बिंदल, बड़े जन आंदोलन की चेतावनी - Himachal Now News",
+      "source": "Himachal Now News",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOdGFsOFpmZ2JkTW9nN0tpNmMtMU1CZFhGSkNsQ2RGeU9Jcnh4OFoxZktlU1dBVUNpb0otaGdxWEdiTktxVlFvTkF3ODRaVlJWNTltRzJmWTdHWTRQVkZTMzdidU94Vmw2UER1a2VHUFI3OHpRYTNqWl9xSkdPeG1jU1pFVnZKTXYwU0diZlk1SW5GdHZPTHNIbGNkdVk2cU15QmlfZUVfQjkxTTJpc09BR0RQaW5QSHV1MDhiV1pMZzVxazhKV3hxd0FyUkJjRVpIbTF0dk5hR3RCc0tFd3ltNi01aVJMMy01U2QtS2lzTThMcGRVOU1KdHVybWtOb195LUREckZRRmFrSy1sUXYyT0VmSlJQQVN1aDhCMW8wU0FCbVRGRjV0LV82WHlFZXZyRGZHZWdaNE9UWnlRc1VqLWxjcG5aWnZHVzFVdjNPcDF1QQ?oc=5",
+      "date": "2026-12-01T06:16:43.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan medical college"
+    },
+    {
+      "title": "'वंदे मातरम् विवाद खत्म करें, भाईचारा बनाए रखें'; मुफ्ती नासिर उल इस्लाम ने की अपील - Jagran",
+      "source": "Jagran",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUpIcFJnamZhT0IwcGRyeE9KNEZSRjFSdU5nYkxwWkJNQUk0b2hzS2hSYnBSMTl2SkpvWGdjZWhOUXhpdGNndnBLSGJTWU9oMmlocUpDS0Z5a096UmhyT1pxMHFselhnUnJYQnZjTzItdjN5Z3luMUY4bVhPRkdZcnlzSy1mN0c4RkhscE1xc3VudEpER3RoYWRTZXlXRFpVYWhRdXVmalRfSVpvMFBSQ0ZtYnFsM3E3MHc?oc=5",
+      "date": "2026-11-28T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Nahan GMC"
+    }
+  ],
   "methodology": "Google News (India) en-IN + hi-IN + a small static publisher backup. Phrase match, geo-blocklist (off-region stories dropped unless Himachal named), per-project exclude terms, URL + cross-portal title dedup. No automated sentiment — open a headline to read the source."
 }

@@ -1,13 +1,214 @@
 {
-  "updated_at": "2026-12-11T09:33:05.647Z",
+  "updated_at": "2026-12-15T14:30:38.849Z",
   "project_id": "KIRATPUR-NCK",
   "counts": {
-    "press": 0,
+    "press": 232,
     "gov": 0,
-    "en": 0,
-    "hi": 0,
-    "total": 0
+    "en": 134,
+    "hi": 98,
+    "total": 232
   },
-  "mentions": [],
+  "mentions": [
+    {
+      "title": "हिमाचल : वाहन को टक्कर मार बेकाबू हुई कार ने कुचले दो लोग, एक ने तोड़ा दम - News4himachal",
+      "source": "News4himachal",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMHptMTVDRTJ3YWdOb0FaOVMzZXRLMEMwU01TaHB5cjRTMW9iV2RsdU0yYXFpZk5tSWNyZGVId2VMTFdMR095aEFjdk5GczJhVy02ekdWTk9yWlMzd1V6elpUMjZVMnhIYkQ4UGFnalBtQkI5aW4yekMwdER0bTUxb0owWDg5cEJ1U2NObWdvSW05b3dRZkNMWHFSdFjSAagBQVVfeXFMTVNZUlF6c2xXYlBnUmNndTZaeU1YM3dCczNEbVBxTFhPRG5hZ0tVMU9ydkREZ05COU5FM2lMQk1xVUZ0a2NtM2lHQTJ6N2ZjMmVoWThZNVdWcWVpbExQelhWZGlsVDFyelBxQmx2bHBTUUtTNUpSR01kOEtpdnJBLVVtbVRETnR2ekZFSF9WRHBBVWRFNXVkRjFLRXNBb3NLUDlFUnJONmhu?oc=5",
+      "date": "2026-12-10T11:01:40.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Chandigarh Manali highway"
+    },
+    {
+      "title": "Himachal Pradesh begins work on INR 188 crore tourism projects along Kiratpur–Nerchowk highway - PropNewsTime",
+      "source": "PropNewsTime",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX0M4WF9XOWYwMzJpSkJ3WkRVcm9YUTdScW5JWUZ6cjE2dHQtZkM5YnVBaWdGbzZkX0FrNTdINEhVSExXZ2pMbEFPb05XVUd3T0o5RTZiUC1rdVVQRHg3YWozTkJNUzk0YWE2ZUpLMkljSk9OVWJTRXJCbnItay1ucmFRbmsxV1BobWdDQmptRHdPZm1zVmRkRnVCOTJZVGctQUN4Y0JlUG1VdWRsQmt3NHNPcWU1VXptUWVtWmxhWWNFT0ZpV252VGllLVhidV9leEM0eFN6ZDRQY0hqeDNn?oc=5",
+      "date": "2026-12-06T20:21:17.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Kiratpur Nerchowk"
+    },
+    {
+      "title": "हिमाचल: कीरतपुर नेरचौक फोरलेन पर सड़क हादसा, लखनऊ की युवती की मौत; तीन युवक गंभीर - Jagran",
+      "source": "Jagran",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkVCcTBXMjJ4aFJBVFpJbzdQa0Z3a050amZXRjdsb2E0Q1otdjdQbjZSNlpxNzA4Y0h2YjczdzFfWVRVTmZjOEJsMWp6VVlZNHB0ZkVaOENhSEE0LUNHTGl1cVlCYmJmdjFpallqS3dVR2gwUzFNaEx4eF84ME9vSjc2OFB3cWNJbG1kZDh1UFZHbVI4NlR2dTl1c0F4WUZyY3BRd1hhTldNOWpwZndCUEJyRDdBb1E4TUNMYW9HaGlDdEhDNlQ0MjRtSTJqbC1PVjdWVHFWa3lrcTREam5QM1FDQjhkTHBCMUo0?oc=5",
+      "date": "2026-12-04T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Kiratpur Nerchowk"
+    },
+    {
+      "title": "कीरतपुर-नेरचौक फोरलेन पर ट्रक से टकराई कार, युवती की मौत, तीन युवक गंभीर - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNDBWVVNQeHBBSDFJb2xyUWpldVkzckFQZkJRVzc1WEZOUGlMLTRkbHZEQ2RUMjlYaXlsVGNsbmdpNnhiUHpwbUkzUS1lRThsTVNrcE91OGFYZGxRVVp1Z0hJM3l5OWRlSWVxdlpQT19HNDFjRDJ2eTJsSzdZSk5HRG1ESmtnWktab3NreGZSM29uQnNJMXd4Qk5ZaEhWUFp5RzhEWEpqVHZmOFFZdnp4aGM2VG4tN2lvRlo0bURRN3czZTlMYkp1bmwzNEvSAdIBQVVfeXFMTlFjRGdsTzU2T3MyZnFIc1RKcGM4cFBESmtrMlNvcWFEZXQ4OXlSelpEX3BYRHVYdE5TT3Fxd216OElQbGNHTDlTTDVmR1FtT1FFQkR6ZzduRHI2RjNMams3bVd5RlhPbEFPV1BqY3FYYnRkVWRvUHVKaEhjVzRqRXZxc1NQRjhLbXRfMExMcWI2VXo4QXJma1lmSUZHaFhRdUJaTVl0TGNhdnFKX054by02N0FwY0JXM3hLOHBvc3Fha0VrVmh2dlJlYjM1THluQU13?oc=5",
+      "date": "2026-12-04T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Kiratpur Nerchowk"
+    },
+    {
+      "title": "Bilaspur News: कीरतपुर-नेरचौक फोरलेन भूमि अधिग्रहण की विसंगतियों की होगी जांच - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQQnIxUDZpZFMzWjQ3eUU1bE5IQmdldm5nMVVMcVZnSVNQcl9Rc0MwVm1rZkRaUUlKV0Y5T0F4cGFKVzhLMGt0RkEyUm5jNkt3cWlUT29qeVR6S18wQ0JzNjIzSWQtcXMxVzR4QXdWeDZrZ01CU0FmVVBKUi1ZMmgxSVBOV3o5YXA3VnVmTVBtcTVSeXJUekRFa2ZicnMxeEpLQlBnTXpHckRFdElLZkcyc2piZ1pEUWV5UDZ2bUhtYWVwMVdWMGZYTXVsbW9Na0ZWcDVacEtsNURqN2FlUDQ4MHhCVmg3Z3BtZmVKc2d5cFJIamdLU2k3TWhJdTg4Wk1UOUpPN3BKdTRpeWNnaHFab2REaUQ0TkxGRUlUN2FnWUpVMFRT0gGqAkFVX3lxTE5KZ0lwVHFBWEh1S3M3VzZ5TV9wd0p3Q2MyWHFIX2VYRVlyZE1kWHBGV1B4YUFjVmh5aVkwbklqYVVzQjZjMnFSUnd3REY1Z0lhVDNUYUNMdXhkNHQ5Z1N6cFVyRkl1eXI0YzdOekVYOGYtNFpMUVZad1A5cnVxOUtibzh0Y0tmZ1NyeWN6M29qbUt0VWxFVi1mV19EMGVFYkxCZDZSZHlNbjlVNE1aanEwWnFOa3haVDBHUThSRVRYMXhWQkFxdGdLNUtDUmZtcllnbVdsTFNCV2hrZXpEMFlmQWtlLTBYa0JOalAxLUVZVFpIQXVyYkxKN1lCU2VMbHloQVktOTVJSVRpbjZGdU9aNmFIY2E0OTFOVTZ3bTJZOVc1QjBvWFY1YUE?oc=5",
+      "date": "2026-11-26T18:55:40.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Kiratpur Nerchowk"
+    },
+    {
+      "title": "J&K, Himachal Receive Fresh Snowfall; Traffic Jams on Chandigarh-Manali Highway, Rain Alert in UP, Rajasthan - Dainik Jagran MP CG",
+      "source": "Dainik Jagran MP CG",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOHNHVERWQnlWX2pCVkJuMnNFMW9fakxUR0hlNzlqaU1BTEFFd0tKWmxBUDFyck1Lam5ZUFRnQ25xdVdpVHY3RTdLWjNhcDVLRnBaTjBNM1h1YlZpWU90bnc2Znhva2FOeXFkdGR4SUZCSUhmeGNSLVUwd0FSUjExWWZwSE55LUtaTThiRC1ZSUszaVIzLWljQnZoSUZmVWlSd3NyRy1tSmdHb0p5LVN0MUdEQkpFdw?oc=5",
+      "date": "2026-11-14T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Chandigarh Manali highway"
+    },
+    {
+      "title": "हिमाचल में बर्फबारी की खबर सुनकर पहाड़ों पर पहुंचे टूरिस्ट: चंडीगढ़-मनाली हाईवे पर ट्रैफिक जाम; शिमला-मनाली ... - Dainik Bhaskar",
+      "source": "Dainik Bhaskar",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWTRWdTJlZ0N4LVNVZ2oyeUpVN1VJNEd6bzhjNC1Uc0QtYUhWYkNqWVAtakFWcFp4aGR1amlCU0NSOXV0enBLa0hFbjdJME1nY0p3dHJtOE80ZXo4RXQyUFUwSUlReTJySFNlcXl2ZW5lMUo3cmVSTENFb0Nwai14T0doc3cteVRydk1Sb0NCMlZqQkg5NkxfNzhuQnJGWWhaZG9qRDNjalkwUTBTeXNsd1pBdVFaSk1kWHRmWVFvd3NINmk2R05mZWhBWjN4akVOdmtCTWU5N2dtczl0VzB2LVdKVkVmZjRTbjRjZ0RaM01yTTNw0gH6AUFVX3lxTE81WVd0NVFTX2ctVFY1YUhBd0NYRE1DVkVuZDFkelZJcUV2bktuNXgxeC1ReGZFbHdqam1QQU9sNzhOZHphWkM3em4tX3g1cjZWdmxudzdFN2d4Z2NFS3dweUJJOVhvUDJ1bmJMMWRLWVhjSFQ2WGR6RTd4czJpRE1qZWMzZTlUVDBiZTZKSzVwRzA2cGVBTW1GWUVLRWFyRkxsVzhBTElHemk1dHl3eVgwX1B5X1RGQXdISlpuclZsajFpd3hfWllxM2VYZ2JoQ1VocFpkNVdoSG9kQ2hqNVMybGlweFNXLWo0NHZWRzkzeWNSRjdSaVJrdXc?oc=5",
+      "date": "2026-11-13T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Chandigarh Manali highway"
+    },
+    {
+      "title": "जम्मू-कश्मीर और हिमाचल में बर्फबारी: चंडीगढ़-मनाली हाईवे पर ट्रैफिक जाम, यूपी-राजस्थान, उत्तराखंड में बारिश... - Dainik Bhaskar",
+      "source": "Dainik Bhaskar",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0E5LU5oS3A2STJXR0JVa3BlYm5HWnE2SDVETl9IbmYzWDNISkFWbU9aaHJDbWU5NWlDdF9tVVlhSDB3TlFmaTcyb2Z3Q1JCSk5yYzNNRzllNEczY1lzbndtbVprZVVOVVFCTWg5S0FYTUtSNjNZa1djWVE2NzFiTjN5MEg3cHhleFFzNzFDZWlnNEEtNXFrMkR5RHFSR3Rjck94ZC10VHExeWdGMlU40gG0AUFVX3lxTE5xTU1RRWRqaG9SN1BxYUlTaUpuWkVxZWRBWGhrYmZPX1FadDhOSmpqYW9MajB6NHVNZHVMLXoxcU9NdFVaR1g4MWVhWkIyZ05OelpOaWV1UzVIUi1qdFlBSTVjanBNM1U3dE9YemZQNXdkaEpEVEtFQzU4a2Z0M3lDQTdIVHdNU2dGOWMwN1J1MmxJWDZ1V2lTdHcxQU5WcG5WSVdSVVBKVVh0eU9QT0tPRWtDUg?oc=5",
+      "date": "2026-11-13T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Chandigarh Manali highway"
+    },
+    {
+      "title": "4 Music Industry Workers Killed In Road Accident On Chandigarh-Manali Highway - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUVU1S0tGa2N3ZjR0MXRiSkw1eUxYQWpOSUMwaUtzYkFJLWt0bFh4UnAzZzQzTFM3aEktN2FRdVU2WExGcWFZOGNzS3hJUWxhZ2ZyNzVBa2h0MlFPQ3RCSmFrM3FnNUFheVRER2NIeHRlZmp2bllqQ3NmVmdmRFdINXB3NmprbS1TbUF1bUo5b2tCZ3lXSlZrY0lWbV8zdnNKdlRxRkVrUnZ1TVVoVmZQV3ViUWs1RTlVYU5jOHZCalZaWUxabHfSAcsBQVVfeXFMUEhIaGRMNHlQaDR6QVdHcUNua2dqSWNoV2JlaWVFLU1jWFJ4X1o3TGdrTmpHai1KSmJfXzRsU3pnX1pDQ1pJT2RvVmFJQm1JWmlva21vV2VvV2lDVFNlMG81am96SXp5dTQyZzJ2Y01iMkFrdUwxbkVpSkZfNzgzNFhzaWhnQkJMWml1NExKMnhQSExERGJTQUlWUFpQdmQ4emVvRkYwWGowd1gtVjRtSkYxck0zdmxoeDhFclFRdmc5WWU1Tld5S25uOXM?oc=5",
+      "date": "2026-10-28T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Chandigarh Manali highway"
+    },
+    {
+      "title": "चंडीगढ़-मनाली हाईवे पर हादसा, सतिंदर सरताज के शो का साउंड सिस्टम ला रही गाड़ी रूपनगर में खाई में गिरी; 4 की मौत - Jagran",
+      "source": "Jagran",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV1ZNUW0xUFJSZzctcC1oT2ZxSDRBVGNJWVV4NHdwR0RUVk5CNVRDQUpTajRxWV9BeTFiSjh2QTdOZDhuYlFIZW9fNkRnX2RrcUpFLWwycHVqUkMxOHR2U3NMTGxMaWFjRzcxZHNHWkQyRGc5QnBEMnpMcnhLSFVCYzdaNC0xUDVHX0JfNXBpM3hUc1ZvMmttMnNpNmN2RE5ialpKc29RZWRNZw?oc=5",
+      "date": "2026-10-28T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Chandigarh Manali highway"
+    },
+    {
+      "title": "किसानों ने चंडीगढ़-मनाली हाईवे पर लगाया जाम: हाईब्रिड धान पर कटौती के विरोध में धरना; रोपड़ में दोनों तरफ व... - Dainik Bhaskar",
+      "source": "Dainik Bhaskar",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTU5sb3Btc1lJR2V5eUhuYWdFclN4TzJaTDBSbTF3ajgtdGQ3aWJhdGJMTEVoeUcwYTFrTlRhNm0yTUFvaHRlVkpVQXlPN05KUU1scnl6ckIxMzEwZC00SllZNGp1MEk1OTZVcEtSOUFYczNpYTNMbF9QU2pDVTU3dFljdWY4VHY5ZTBKcVFhbmNGN2NjNFNEeVk0UE1WYThGenUxWEp4Tm8zNmFvajdqc3l3TzQzUzJ5N0R2VGNEMDhobzJ0SXfSAcsBQVVfeXFMTVNqQjh5TkwtUzI0ekZzbEY0V3RYQnNtNU80M1Jyd0NXUHM4cTZKZ016bXpoOE1Na3U1cnA5RDdoZWFITHc3M1NCVnJxMzRMVU9DTWwxdlpoRGVCTkp0Y1RfWnA0RUJfZDhjQnpfdnM0c2U0NFRhdTZhVmhSa1UyVDVSc2lFV2hncmR0a0hnbDhQM0xnZXhxeElMYmdEc1ZpWF9Ua3QzUnQ5QVpFbThCdVA4SmMzNXNKX2VxNC1pT2ZLNGdYdXV2NjdBUjA?oc=5",
+      "date": "2026-10-06T09:23:36.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Chandigarh Manali highway"
+    },
+    {
+      "title": "Farmers block Chandigarh-Manali Highway over Paddy procurement deductions - Punjab Newsline",
+      "source": "Punjab Newsline",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmkybnpPUG1uRWdsdFNSV3Z4czdpNWhOWTRGMkJlZEZSMFZ0OFZobmxpMTBEV1M0aUtSaWFoWElpdkMxOGFvTURLb0IxVmVyZU9rVFVOZGtGWmxZYm90Yk9aZG11N0NGemlZM2FxRU01dEQwY3ZuNk9zd1ZsOGVESW9md0F3MWF5dEZJV2t2VmxCekRvLVp4Unl6bjF4N1JBV3VzeW5CWWo?oc=5",
+      "date": "2026-10-06T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Chandigarh Manali highway"
+    },
+    {
+      "title": "Thousands Stranded as the Landslide Blocks Chandigarh- Mandi-Manali National Highway near Thalot - HimbuMail",
+      "source": "HimbuMail",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNkJlQUpwMkRfV3RJdE5oeEtRM295MVlBdXBfd3NfeU1WNlRBd1I1eDRYLUplWUhLSlRYQmJsUFpIc1VVUXBUTDlkZGFKTEFCV1lZNUFFZ2ZjUG9hNDF1VVc5WlloOW5FZ1hlUHNSZGJ6OFRUdFJkWGtMZHl2dzkwSA?oc=5",
+      "date": "2026-09-17T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Chandigarh Manali highway"
+    },
+    {
+      "title": "Hanogi tunnel opens to traffic - The Times of India",
+      "source": "The Times of India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdXIwdmI3WmlMekY4TFIwV0d6OUN3OWFMWEdGay15ellpUF83MFlSeG5sa2s3akE4akhkX1ctWTRKRXJBMDdYa21CcGZQUEQ3MkljQnJoZWJRbDZlVVpITDRBZ1M0bl9hTW5jNEVoT3l4OHdHa2dCUWVzVEV2ZGFTc1RIT1ZIa3UxVUpYYS1Pa1gwWlpoV0lacmNkZXJYYWtWUW5aM3NQb2ZYb3lu0gGyAUFVX3lxTFA3WFI2N0dtbzZ5ZmZKbnZoWnBoNHJXU3d0MVFJNW5KdXRpdTlnampqSXl2ZzNhcURpQkZqLTJ0UkMwd21hc2plcHNfQ0MwX0JyZ1VRYnNFN3FQanBISTVMWGFiSUJHaHBETjBRclJlMFhSLV9uU2lkWUE2dm90REtBY1otNVhPWDZsbW9jMVdJdjZoeThYQVpQSXQ5aDJxb0N3UVRiM0hQNTFySnBwaWZabmc?oc=5",
+      "date": "2026-09-11T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Chandigarh Manali highway"
+    },
+    {
+      "title": "अब जान जोखिम में डालकर क्रॉस नहीं करना पड़ेगा फोरलेन, प्रशासन ने दिए फुट ओवरब्रिज बनाने के निर्देश - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdzFFc3pYbDBCX3VhTk9mdmFDVS0zVWY5N2UtMVY2YzNQd2V0OF9wR0hub2MzTlMxZ2toWEMzSUhFX0V4UGJ1VFpuOUZ3VW5GVlNtaVBiVElfb29nX0dqUUNZdF81Tm54aGJ4M0hER2NvV00yZ0xkZkhodUJhNW41RHFkS1JxdHltTTEtN2MycVZxUEdyMURPWUpYSDBZR2FzRVBwN2I5UDZLbWRBbUVpTHJyRlM1cE5Y0gG-AUFVX3lxTE9VOFVheW5iakoxWDZzeVEwUUpGM2JJUmMtaTJweVJ6X2FjVDFiQmhiZ1NGUENwY3JDU09naTZDWm8yR3BJS3k5bXRLUk5HdE5WMXFaekprUDBJTmctZnNtVndJcjJha1RndFJOVHY1TUVHdHhycEctLTQ3allJWF84Snc5SXVZakxrR3cxUDNJWGl6NHlMbW9iM0RscWcwV1FleFlzYUtKbmpIS08yczdGRWZjeUVwT3YweUlfV0E?oc=5",
+      "date": "2026-09-05T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Kiratpur Nerchowk"
+    },
+    {
+      "title": "मंडी में बदलने वाला है सफर का अंदाज, बन रही उत्तर भारत की पहली एलिवेटेड रोटरी, बिना रुके गुजरेंगे वाहन - गुड न्यूज़ टुडे",
+      "source": "गुड न्यूज़ टुडे",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPazRuQ21FVkVucW1TakZiWUF6YlVWQTExLVAzNDRJbWxzZHpPVXAzME1MWDdzWGRYcjhaeGpUM2xYenV5X1dPT0JwbnZVOVpmSEhtNGVxaEVEWHlvb2pvQkpESExQcDVOdjBvelNlYmUtcTJpU2VBYlo2X2VfSWsyMEtxZjcxUmtNS1I4MDlialp4TmFUZU5uNkU0WVNLZzMxanVSV3dSZGpldzNDaXZwR0d3b3dDOWxvMUF2MHIwZENMQ3U1VkdmRG01X2h1VnN3V3VNbWlsODZwX2ZVUXZXcFdZTG85Zw?oc=5",
+      "date": "2026-09-03T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Chandigarh Manali highway"
+    },
+    {
+      "title": "मनाली हाईवे पर बस की चपेट में आए स्कूटी सवार युवक-युवती, एक ने मौके पर तोड़ा दम; दूसरे की अस्पताल में मौत - Jagran",
+      "source": "Jagran",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSnQwUVFBOGx5MXROYzF3dm5tWWNVd2psMkF3UUFHWTFfV1UwQlhodHExRC1wRU4ta3l3Qy14M2tJeTc2SHk4QUc5Y0l5Y1Vkd0E5MlVieWdCMi1NNVlvcEEtWDU3X2d3bUc1bHhTb0dQYS1KejRXdldKaUZKRmw5WjltTjVrblhYc1h5UUZzVkN0a3ZRQmM2OFlDaWRrM3RBcjNoRVNYUFVqSDBlTUdTemhQOFE2UQ?oc=5",
+      "date": "2026-08-26T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Chandigarh Manali highway"
+    },
+    {
+      "title": "Kullu : चंडीगढ़-मनाली हाईवे पर मौत का कहर! डोहलूनाला में स्कूटी और निजी बस की भीषण टक्कर, युवक-युवती की गई जान - HIMACHAL DASTAK",
+      "source": "HIMACHAL DASTAK",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWGk2S2lOeWYyNU9ZVTl5cXY4RlJ1LTlucklMT2RWenJRWXdFMFdZaWhkWi16ank2OFN4cmxsUEZ6VEcyRmtJWDNPUVVkWUJESGhQTWRJOUYtVVpLVzRtNFhwc1JoVWdLejVVbjMza21sZF9lMUJvMnVndHF1bHl0NmdiOWltUklP?oc=5",
+      "date": "2026-08-26T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Chandigarh Manali highway"
+    },
+    {
+      "title": "Nihang Sikhs force closure of shops in Ropar, Anandpur Sahib, Nangal; highways blocked - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcGFKRlJTZWppZGc4c1hjcEduOUhNb1d6SlBFRXM1RDY3aFRkUXRrUU9jUkJfMWJ3MXA0VGlnWXFSRFJSTVJrQXBONVdsU0NtZ2dlSU44WjRsSU8xSGVWUU5EZTFzanQ2QkpBWGpHVkZReE1pVzB0ajBSQlhoWWxIbzNUSGMwQVdaR0NpUGYwODMtTzNMWlptdXdER2FKbWlKQlF6b2E4bmx0cHlrSWxCVldHU01Kb2RvaHVMNVJYRWp3VWfSAccBQVVfeXFMTkFwRTJ0ei1JU1BCWGRnN096OW5oa1pnWFQxRzcxZXhXQjk1bW1lbDdJSW9wZjVnTTJZN0czUW5hYnREOFBHUDdCZWNmQWFmdU5vNXlnYVBTSWNNVFcwQW1VUm5hY0dsUUNRVU1RdlZyc19rbVFDZTFUY0dibkU2d0xUQUJvOWNLWUdFc280dU12VHNpV29HT2RqVm04YTJoUzNFbW9UbVgtRVNLODNUU09TNXNaUVFBamlJaTZDWjFEWU54ZXdpaw?oc=5",
+      "date": "2026-08-21T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Chandigarh Manali highway"
+    },
+    {
+      "title": "Chandigarh-Manali highway crash: 4 dead from Punjab, 7 injured as two trucks collide inside Dawada tunnel - Bhaskar English",
+      "source": "Bhaskar English",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNejFxaWp3N2I1YWYwVHFjWVRxWjlscFlOWDdKTGNJUzlJMmV1b3ZlUXJvWjhzVzZUZjBqMHhvMkZlbDZ3elNsLVh3MXk5Xzl1WkpKNEhMbnFYMjdPelgwN0tLQjc5RUZIQWx5eGRQUjJkOVM0VEQ4Q19iMktpUExYUm1oYnNlNmlxNjNIMEVDS2RIWGRXcGphM3Z3UlVoSHJUMUhoTms2OWRBOC1qSFNCWGdQYnpOclhnenZRckdNSmhHQ0p6R0HSAcsBQVVfeXFMTm1QZXVMbXg5Y0RPZG9PbG1VajlGcS1mNVpSUTFFWVZCTGZ5MzF0ZkplRS1RbmlrUVhfXzc3akxwbC1KaEFiakZVeTF5TF9zdzVCb3dydXJVSEQwWkFJMkRJMjJncFVDdTFZWDVFbkctdmpUVUtOMVhlTk9RTjVoWHdjTnJtQjdTRkZ0bFlldmtBMFktOWUzU3NTeGRLWkVMdGVpajlMSXJhTDRvbVlxb2lURjZQWjN1VUVlaUZiZ1lfajEzNnB6ZUhKTjg?oc=5",
+      "date": "2026-08-20T11:05:34.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Chandigarh Manali highway"
+    }
+  ],
   "methodology": "Google News (India) en-IN + hi-IN + a small static publisher backup. Phrase match, geo-blocklist (off-region stories dropped unless Himachal named), per-project exclude terms, URL + cross-portal title dedup. No automated sentiment — open a headline to read the source."
 }

@@ -1,13 +1,214 @@
 {
-  "updated_at": "2026-12-11T09:56:30.943Z",
+  "updated_at": "2026-12-15T14:31:36.125Z",
   "project_id": "BAJOLI-HOLI-HEP",
   "counts": {
-    "press": 0,
+    "press": 22,
     "gov": 0,
-    "en": 0,
-    "hi": 0,
-    "total": 0
+    "en": 21,
+    "hi": 1,
+    "total": 22
   },
-  "mentions": [],
+  "mentions": [
+    {
+      "title": "The Day Salun Village Fell: Impacts of Cascading Hydropower Projects in the Ravi Basin - South Asia Network on Dams, Rivers and People",
+      "source": "South Asia Network on Dams, Rivers and People",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQTdkdDY1bEdPZWpxWldRdEZ6TDVGVmpUdnlxS1V3cHBNSjNDamdJOXRiMkdBd3Q0RWdLS2RvRzdlOWI3ZUNnQTFLYVVTSU4tZ2h2QlNHbjBhdkNvU0RJNVpPR2VyX1kxOVZ3ZGJhSkRDUkpCLXJ3YnlzdmJCVUMyZ244X1llbWtyZGhYYTB0enJ2ZXRwWl9YaTZoN3lqb196MURsTGNRRnpCLTJFVTlEX1VHa3dBQQ?oc=5",
+      "date": "2025-12-08T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Bajoli Holi"
+    },
+    {
+      "title": "SAM advises GMR Energy on divestment of stake in 3 power plant SPVs - Bar and Bench",
+      "source": "Bar and Bench",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObmh5QXBvck9LaGtkejBpLU40S3ZTOFIzRTlGSXVUa2xNWGhqbTllQ0ZuQ1Z2MENVdXRuY3psS1RieTBiMXM1ODJfc2lJc2JiZm43RGdvS2JCQVNyUG1IZGFwekZrZHJyOHhzcDEzc0dQNVFZV0RtZnczWXRndm9vQTRSUXdsa1Q2Rnk1MnQ2VEpKVUQ1a2NYTDlISWgwb0FpYTE4Y0g4S1A0cTFoeXFHWE41UThaclnSAcQBQVVfeXFMT2dLemZRRHVQVW1PT1hVeEtVQUNobGlXS2l0cUZRbDlDejhKWHliTWVEeHNkRU9PS3UycHI4M3h1WnRIUzdzUnJPdGdJMUdwTS1Zbmt5ZlcwTDlLYWRWLTlxOEx5M1ctaFdTd2lqNVFDd2NVSGhjdnNsNUlrOER4V3hMaGprQV8taVB3NktQWHg5Z1J1NHQ0dlpsQXBqbDRHOUZYS0lKcXhhUnhvUkhBRFlQUDcyZ2tseWN6c09HUXlXbzJHQg?oc=5",
+      "date": "2025-08-14T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Bajoli Holi"
+    },
+    {
+      "title": "GMR Power to sell stake in non-operating, stressed assets; stock zooms 15% - Business Standard",
+      "source": "Business Standard",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZzRybXJVcXZmaU1FTi1PVXVULTQzdHlLRUIyUHdOUDN2MDFtVlBDZ1lIblVNc2JibFBuMm9yZlcwN29TdUEyd0FlY0gyVm5tSVdnNElZWlJaM093aXg4a3JNcEUweW05UWVGX2NmUlA4UGVnLXhsTC0zS1hhYXZ0bE9WMFVDQkV2WlRSU1lHRlJKaVB1aFRnOWJHaGU3NDEzYmlwcWRObHNlaFFrdlg1bEJBUktrbTB0ZkRkSmlONUxNZ2JjT0xMNXVEcHNMNjVQa2k1cFk4d9IB3AFBVV95cUxOS0FodzZBbGRPMmVpUWJSTXI5WWZoT1g3ZlFDa20zcVRBWGlXSDAzM2ZRZU1ienB0bXYwS2l4a0dnUXV4YURPUnBVMmx3Zkx3R09ua0pWTFhUUi05MUM3cGNhRFh2M3hBQjYyX2FtQnFwdV9fOVFsSTVmZVhHNkxJZUlTcFoxMTgtbnI4Tk43OEFlRi1LXzBpMjd4SlJibU9PeEVwZ0V6cmQzbXU4eEFSVnFiWkFOYUlNRzZYRVh0WkEzbm5rV2hIOVc0RTFJVUVYdW81R1hURkhCVjBF?oc=5",
+      "date": "2025-04-15T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Bajoli Holi"
+    },
+    {
+      "title": "GMR Power to sell stressed assets to deleverage balance sheet by Rs 4,400 crore - The New Indian Express",
+      "source": "The New Indian Express",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOW82ckoyUWItWWtNNnhmang4ell1QTE1WEtnVDRNa3hoOUxyT0lhdmlPZ2dKUHBKMTZnR3NpV0Rhel9VTHkyWVRteENJbHV4ZUZNZWQ2aEtpLTlKSnNULUpVZHRTNnVHemhOR2R2ZFBsUEs0c3poU3c3dmctdl9yZ191eDQ0WXlOREQ5TFU2czlIaVBqbmkwY3RFVzFGellCekZINTNPMTJpTjVNenJWbTJ6MTZfVjhEV2w0YkJmSHZzcTZkYmpUdlBrMXbSAdoBQVVfeXFMTVQyLXIwTDZNU0tTd25KcGdNc2lIYWFMUUd0aWJWSzhVN1VWT3lXSUhPUldnNVFPQ1JpMjlXVE9MWjBVdS1DZm9tNXBfYXBVejNOTDY4dndVWkhtdG1vajFoSkw3TGNrd1JKR2VONW9ualpIeElENlZDYnB1MFNwUzVkc3N4SGVZWTh0U1lZdy1qN1RjOFBYZVBEOTZVWndUVEtNZXBJNmdOVVZuYzRDcDhwY0RXNXpXdGVjcXlyVE50dFJBZGNybnh0eFRSTWJpcmZMT2xXWE9vamc?oc=5",
+      "date": "2025-04-14T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Bajoli Holi"
+    },
+    {
+      "title": "GMR Group’s strategic sale of power assets to reduce debt, strengthen finances - Insolvency Tracker",
+      "source": "Insolvency Tracker",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkxlOTN0QnU0bWN0Tk9oRFpGR1lZSzBNMW1sWGlPYnR4cVdlUS1Gd2FBTmNrMk9UaHJvSWVtVGRmOTJqeFBnWThRcVdBU1hlb1BRMnUzNGpPLWloR19IWVFHTi1pQXBjNUNlRWpjZUp1R3pxblNLUEF4OUhxUjBmMVpJLWR5dEl0NXNJdWtheWxWTy1TTE1ybmJHNkRONjJEMmVOb1pzQThtX0J3R3NuQ1R6Rk8xdEU1?oc=5",
+      "date": "2025-04-13T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Bajoli Holi"
+    },
+    {
+      "title": "Companies and brands owned by GMR Group In Hindi - Alice Blue",
+      "source": "Alice Blue",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMnJJTnp2MGVQd09QdnF0UGtXOFdpaFhPcHE2UjNZcUJKZG9VRXRCV0Y3WDE3U0JDOERQV0l5TEs4MXd2cjUta2psNmVXWC1fMno4b3BjcXZsMGpkWlF4NWI2UU9wWUYtQVZvRTJaNjgzcndpQTEwbWJwM3ZsSnlRaDVCRjM?oc=5",
+      "date": "2025-01-29T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "GMR Bajoli Holi"
+    },
+    {
+      "title": "Transmission begins on Bajoli-Holi-Lahal line - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRFA3NHlkZFFuR2F1Q3hNY0ZMWkF0S2c5c3p0Qm42TlBtLUVUVU9rRDViWUlWaHA4enRtZlJyOXhlUnVLdXNmSjJmb3E4WUYyWUNkU1I3SHJMMmFOUGMyQjAxSDFETnlkLW9ESzRQRndqdnJocC05Q19UOExJcXJCMnpSRnpHMGdNN2F6czlaWTl4alXSAZcBQVVfeXFMT3BVQnItUFlPTGY0ZE5JbEVnOEJnYnpGc1hjMWpxelBpdUJ1X0pmcG9kS1dxbDFoU2tqRGtPUDRZamRlRXJOTWlxcURldHVrZEt0ZTBjU1NhbTVrck42ZGZHSEtHeWpQS2xCS1B2UlZzYmRVb0RXN2x3SDRVZ2pPYkN6M2hjWTMzRXVCdHMzbDZKSWxiQnJYRQ?oc=5",
+      "date": "2024-12-24T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Bajoli Holi"
+    },
+    {
+      "title": "TNB’s India plant seen to fit into expanding RE portfolio - The Edge Malaysia",
+      "source": "The Edge Malaysia",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUHFZQ3NaZmM2aDZPS2VDQ0NzQWZiY0tISTFYVDktdDJwMExVekFsempjUEJnVTYwOE1OUHdOd0ZSTXdCNHVubkhQY3g0bWZMQ08zSkh2cWlrZUVyLTJ4TkM0djZ1SDc5ZGRQNks5LUVFYXhTRUlqay1lSEZaX0dHbWZXZ05RaFpxUlJuNA?oc=5",
+      "date": "2023-05-16T02:38:41.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Bajoli Holi"
+    },
+    {
+      "title": "Bajoli-Holi tunnel leak plugged; geological survey done: Himachal Pradesh govt - The Times of India",
+      "source": "The Times of India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbkktZXV0YlZTck04aE4zUUpBbVppc0YzMmFtb2lBRlV5OXYyVlg2SVRJTWlYNkJBU0VMOGFlQUptMVdpRU40Y2lhb29Obk9IVVR4eWtFdVpPOUFqVy1aVWpMRXNpVU5sV05jRHpBREZBWUg2ME5JZEhPRktieHd1TjBrci1mSGIyY01BM0NIeUl3VHlhZnVFT0ttR0hDNDdDZ1pQOVBPd2JjRXplb2F3bHA5XzlZVnRGYVZPQnVaVDI5eko2Q2wwaWpYMDNlc2lG0gHWAUFVX3lxTE9OYzFkeHVOaFZPakNrM3JWeWE5TkNGQjMwNGVJRWZseGpPcjNjdW1Idkx2REtmLWdxSS16dHE1ZFpJUFhianMtaDN0SzhUVk15aWRSN1BkR1hjdDlybUdPOTBOLUc4dUZsa3F1cWpaMjl6M0FjcjRHQkZFNjhwY3pZX1k5dkZMbzJRQzBXZFFpc3ZlRV93QV9pMVQwX040bjZqSDhVTGlPdlNRU0E5bTllS1NEUzBOUG0tNDk4djE0YTlFV3BhTXhFYkxXYXFpS2FjLVkzSWc?oc=5",
+      "date": "2023-03-20T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Bajoli Holi"
+    },
+    {
+      "title": "After year of seepage in Chamba project tunnel, repair work starts - The Times of India",
+      "source": "The Times of India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObjl1LXVqNXBYNU56T3hsN3VrWWJiZVdvdl90cG9CZXBsQmw5Z1ZkSmhUcG9kUTFkX3IyUEJtUVJ1ZGRKWTB2X2NXWnJiSHFIM1BVa2pURUVwRDBOcThKQ2FCX3l0eHFBSkR6LV8zbE9tcXhKaU5wdks0WG9McEl0RmRFZlJBamhKN2JkLVJRd2J3VnNIa3F4NlU3UWV1SHlnd0dxYjVHeThxZEFhbm5EbHFtMzdPUWw3QmhxWDBGRkxmR05SSGJwOEo1SFB4T0RiczUyMtIB2gFBVV95cUxNaFR2UEwxN2h6cFJQQjVERi1vYTVWWFhxQTFaZ083V1JjdUVCMENMejExbGhkbVpyX05JdWlkZmE3YzNRM0RrSW9GUU1tTzg5bUlDVVpKSmJWVm93Sk94Z01tNF9kVjJaM1JxczBMVUV2OElWaEJSN0xrLUNmYkxjLWtzRTF0bmFnTG5sRWxTRERtaHFzUFZ6ZDFOUkVsNUZwNWdxcTczMGwtQXZfOVNtY3UyZlFqVW5ESFI5NVQ0NUhmam1qbWhsZjJyWUE5UHBHTUdpeEU5S1ZYdw?oc=5",
+      "date": "2023-01-17T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Bajoli Holi"
+    },
+    {
+      "title": "In Chamba, a village cracks under shadow of another hydro tunnel - The Times of India",
+      "source": "The Times of India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdlRPSWR3ZmlKRDhabHhkZVd0WHhrZFBTdExCaWc1RGI5eEVtMklKS0JhVzZ6a1dtR3Z6SWlHVG5FZG5wYVl3TXJKU1Z5WVZKRzNrNmRXR3FFNnNIZzgzNlpzYnl1V0p6SE1XU1NPZW52WDJuTVR5VmFFaTdSVmlwZDh3eXFKbnJ3VmUtQUswNkJwTFM3UWs2TUpzVDhmUGtWNmxseFUyZEwtV3RnSzZjWXNOMnItc21WMFFlQkp1cXlnSkRWZ3JTYnZn0gHPAUFVX3lxTE5Yb2ZzUFpnVURtcHhTSDZDTlNxeEVlck1PM0lCaVBxNlBma3dIU3lkVnVDSzhkWi1Wd21RWHZGYnFKTGxBcXU2dkZQblRQSzVKTWZJUTEzQnduRm5YMWI2LWk2LUdOT3pXLWRTaEVYWmg0OVpJYXRoYVloZ000eDQtc21EWHhrWlZRU2F0VE1GZWNJNU91anMyTVRsRUJpYW1reXQ0RUhSeGZjUVdzMmQ0cVM2N2c5RmtqR3g3clBrUE95VmZTbENqWHBVMEJ3Yw?oc=5",
+      "date": "2023-01-13T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Bajoli Holi"
+    },
+    {
+      "title": "GE commissions 180MW Bajoli Holi hydropower project in India - Power Technology",
+      "source": "Power Technology",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nRWRZTlBqT3h2SUFGc3VTYkkyNjFXMUNka2FnWUxURWo1a2ctWEJNT2pBSmtCTlcyNG5jTmQzYmxLNXpMWWhOa0h1VDNhT2pZcG5CbjFPS1lXMElKU1hVU3RJeWlyMl9zTnpzZktPMkV2dw?oc=5",
+      "date": "2022-07-07T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Bajoli Holi"
+    },
+    {
+      "title": "GE commissions 180 MW Bajoli hydro project in Himachal Pradesh - GE Vernova",
+      "source": "GE Vernova",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQankzemY4ODE1MGtrLXEzOXFFMU9rZHZZR0hJQTlNalRLY2hfTkppeTg0UlhLN0QzUkVMd0lOc2EyUndEWEIzNkJFLVpBaDl5YVgyQ0xzV2ZGMF9IaGtlT2Y3b18zdUZMa0owLUFyaEgtbm9YaURWU3NJdVZ3S0k4OUdLeEdEVmhmMmdwTXN6S0t2UFRZaktUa1VWV09HSjJpRTh3d3RZN0EtdkFw?oc=5",
+      "date": "2022-07-06T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Bajoli Holi"
+    },
+    {
+      "title": "GE Commissions 180-MW Bajoli Holi Hydro Project In Himachal's Chamba Region - Saur Energy",
+      "source": "Saur Energy",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV1I1YWhiaUNMenFWR1pkdmxTdWJUeEVxd2dYSmZneEppejVwc00wX0Z0Q1phLWtmVG9ONWpkYmNDajR6Smg3N2hVZkItTWVIeFctb3dDbHdra0dTTUhMMGhva3BHZ1FQUm1DLTJLUnhaX3ppWWZlWFdwLVlrdjM5ckVXYTlRNmpRWVZXT2ZBRnhDZVpkanB3blJmeEo3MU5Ubm83U1ZQVDN1SkNTUFk3WjB0TzRILTZERzc4?oc=5",
+      "date": "2022-07-06T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Bajoli Holi"
+    },
+    {
+      "title": "180 MW Bajoli Holi hydro project commissioned in Himachal Pradesh, India - Factor This",
+      "source": "Factor This",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU05ra0hXS3E2dUlJcFQwQnhfRzJ5cVdVYWkxMmRRMTVTekxIcjkySVJJNGg2M0VLZkdma2dWTk5xbnFlNkJpeU1POFBudTFJbVRhejlIdnEtR1pHLUJRYzAxRWdLbFQyeVlzQUVkMnJBTl94bUF1UUNad05SUmJINUxDWVlzcU80a1loVVRCNEhYWmFfVzJxd2lQZ1JUN1JoSTh6TGFrSkRudDU4RlYyRHpBZnEwYzZKZkZ4alRR?oc=5",
+      "date": "2022-07-06T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Bajoli Holi"
+    },
+    {
+      "title": "GE commissions 180-MW Bajoli hydro project - Moneycontrol.com",
+      "source": "Moneycontrol.com",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON2J4YnRkb3VhVjE1V1M5cWQ5NkhvNnFhTDloYmJXZnY2Q3ZQa3U1UHN4LXpZYWdudFNUTmZBMnB1M3JFZDVfUUVXZEsyRDNTRjdlUFpaeVFPbmtyVEFVVnZkU1lFcm5FelpEanp2ak1oZWQ0YnZPMGF4VWpiM0dkTTRPNTBtUXZSZS1JSkowSk1tUk9QUUcyNmQ0cEdVRGPSAaQBQVVfeXFMTm9PV0RSVzR6MFJ6OERyWHhUTnJWcnRxTXBkRlhPQnFFR1NMeUNBRTFXLWd4NUFiNnc4bVR3TUkzbnlvWl9wX3Z3T3pzUkZKOHR0UC1GdVdmWkZ3UGQxWnNzLVFiSmRieU5feXhBa2N5c253d3EwaUI3RjI1OFlvZElSOWlQcWRvbXUtZlJ3aVdIQTB6X3NpbGJBdjBaZmVGb24tYVE?oc=5",
+      "date": "2022-07-06T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Bajoli Holi"
+    },
+    {
+      "title": "Hydropower project nudges a tribal community out of their land in Himachal Pradesh - Mongabay India",
+      "source": "Mongabay India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWhvSVNTOEhTd2lRLWd3SE1pdmxqRnlTdXZacWhzU2xqRUh1RWtSM3RJV2oxRVdnU1FCRm51TmpiQVRKNGtLZElJeGgxVVd4MXkzWUZRYmlnM1U0Y3hQTzRXaENrNnpYS3I3UDRIbnF3dG1KSmstY2hIT05JeW9jcWxCM0loV09fbFpkVnQyQmlyYTFGdjhHejd5R1RUVlBoaGNkQWRsbU1URzZub1g3ckFCd0o0QXdpZWc?oc=5",
+      "date": "2022-03-03T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Bajoli Holi"
+    },
+    {
+      "title": "A Year Since Chamoli Disaster, Himachal’s Dam-Building Spree Unabated - The Wire Science",
+      "source": "The Wire Science",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRl9aejcyN0EyempIdXF0LW42STBUdzBPVVJhMUN6RklSTDVJWEtWOFFFWXRsSDNVVGRhU29WdDdoWmJpa2F3cUNURWZlSXN1VGptUkdGdnZiaUN1Xzg5aTY4Z2JSZkpJLXhSa25jTXdzZjJ5VjA0dU1VVEpWSHB3NkJXSFRmYWt5QzVGejFSS2dCSUhmRHdHalJOSlNWNDJFZWdQMG9NVnQ4Z2Vxc3NjLThac1Y?oc=5",
+      "date": "2022-02-07T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Bajoli Holi"
+    },
+    {
+      "title": "TNB divests Indian investment as utility shifts effort to pursue growth in focused markets - The Edge Malaysia",
+      "source": "The Edge Malaysia",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdE1jTExVVmhyR2d5QUlMM2tYYVRfMjY3VkZIMGI2WW93MkxNTGh3YXFtZFBVbHZ4NmRJZk9NQjliN3o5NlhTR0NTVGs0TC1nbEVFdVRfY2JWYkZuSDliUmxjMmhtbV9RMDVUX1F2dVZKOTdTOXBYVHoxcnBmczNnb25ZeVR0Umw3ZFBiY1JuMG1CNkR0eXItRzBFSGQ5SXdxZVZLQVgwdmpqU1ZnUFV0UHlQWHZsTHkz?oc=5",
+      "date": "2021-08-24T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Bajoli Holi"
+    },
+    {
+      "title": "Project tunnel work completed in record 5 years: Firm official - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONVNEVW52bmo4ekZNMnVzZkcwd3RLS29qdXIyY1ZUVVlnU0NIbldyb1NsZHk2VXlfc0l6YXEwTXRsUXM5d0tiMnUtakIwVFpReTlwUWV3bVBVdEFGWUdTakRrNWg2bUQzRmtLUUkxTGVodlRzczVZTTZReThNRWhUb1p2b2h4dDdFMnZBa0RqVnhkZHY4bFBHd2dJZTc4dGJ0WDFXUW1fSjFEeGxXYW80QtIBtAFBVV95cUxQSkZhWEUxVG02V042eG9XRTd2NHFKLVpPdzJITTJqUHNfUk5MOHBCZEJHTFUyQ3NhemdsWDB3Y3JWZmp3MXBXMndZbXU5b1ZVdktibFNObjBaUFY4UzdYODlMNWdFZUt2eTFFNkh5M0REc2RLMnNqUjhtajBVbGFKRHVvRGR6QkxJRzYwcmZ2Y1JoOHdLd0Z4ZzNLVmIxTFdoNnpjYWthQVVxckV6cXBuckhJdWU?oc=5",
+      "date": "2019-12-14T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Bajoli Holi"
+    }
+  ],
   "methodology": "Google News (India) en-IN + hi-IN + a small static publisher backup. Phrase match, geo-blocklist (off-region stories dropped unless Himachal named), per-project exclude terms, URL + cross-portal title dedup. No automated sentiment — open a headline to read the source."
 }

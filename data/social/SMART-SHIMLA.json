@@ -1,13 +1,214 @@
 {
-  "updated_at": "2026-12-11T09:42:41.946Z",
+  "updated_at": "2026-12-15T14:31:01.881Z",
   "project_id": "SMART-SHIMLA",
   "counts": {
-    "press": 0,
+    "press": 37,
     "gov": 0,
-    "en": 0,
-    "hi": 0,
-    "total": 0
+    "en": 17,
+    "hi": 20,
+    "total": 37
   },
-  "mentions": [],
+  "mentions": [
+    {
+      "title": "Shimla : स्कूल जाने के लिए निकली किशोरी से किया दु.ष्कर्म, अदालत ने दोषी को सुनाई कड़ी सजा - Punjab Kesari",
+      "source": "Punjab Kesari",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRGRWX1pOVnBQSkR0WU5ZN1ZLejE1Vy10dWNKTVNvREpnOEhNTnlzSXZPM3lnN1RRWGZXbjJ3eWd0d2RHSWZpVU14NUpBcEI1YlhwOGkyWDJIaDNqemtLdXlFSGNndmJFY1dsd09XTjNXZVV1YkhoVHFjOFlMdkMxZ3BfYmRneDFhMDAzaW1DbHlzSFFrZkRWck5EelkxRVpqU0JPdDg0U0k0Ykl0WXoyUFFmOG1XUmg5eFZJVV9TQjFUeUI5UmfSAc4BQVVfeXFMTW1NN0RqelVBY2NTRTZJTVR4X1pnVmZvMENyN0pTazdjaXpQVHBkZXVncjUzd2pMNW4za3NHekEzejhFM1ptVUdWMVFpX1dwRVNkS0NEMVhsaWtUaG0yQUVFRzA4Q3IwTm81MjlTNXZNSGI3MzgzazZPeEFGQ0FKS1BINUZzb1g1TFJrbldpTEZ3M0dZN0JjelhSM2Z3bUdNRWtwZ2tQdXNOb2pyNWZfYnBFWlBSUTdLSHIwZ3NQbmhwbVV4VEx4OTBDaWlhTVE?oc=5",
+      "date": "2026-12-15T06:17:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla SCL"
+    },
+    {
+      "title": "Shimla: Lifts, funicular rail to ease access to The Ridge | Hindustan Times - Hindustan Times",
+      "source": "Hindustan Times",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQVAxUTBhWGlMdEw5V0NsQ2dnNWlWN2kyckRaaEJuMlduMlNVNWVfRS05SFZpOVU3akNrQzJqVmZ2NXZBcFdIUFpZSnJRZGtpcGdaZHBwTVFWcUJrWUw3REl4RGh2Q2JUeVhxZnpZZUkxV2Rtc0FjbTU3QXJFaUY3cHpobmZLRnI4QVZZMHloWHZ6dGpvWFRnOVpYTGlscXJHUEd1cERmMFl2Z1BpMUZtaHBXNGc4b0hOQ2J5emw1YW5LQ1NEMXlLcUVR0gHPAUFVX3lxTFBRbWFmUno3TkVGNkdsclFaS0FXX1VMSk83TDBoRGk1ZnZwcDUxbVVrZlFLZ2pwbmtFcU5yVHZqVUZGakhYTnJhR3ZxN1hNZXU0YWU1M3VqaXUwaG13SVludlVYbTVGd2sxWHgxOE1wWHdSRndjbUFCQS05eG1ITnBLMjBPV180X0k1MFBwWUZvaW1QaEIyYUFHQjh2emtJLVhROUFReVRPSHlyM2xOSzlNRnQxSjBXdWVOa3RIamtQdEd2LUR2MDJtQ1g1LXE5QQ?oc=5",
+      "date": "2026-11-27T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shimla Smart City Mission"
+    },
+    {
+      "title": "वीडियो: छोटा शिमला स्कूल में पुलिस की पाठशाला, विद्यार्थियों को नशा, बाल अपराध और साइबर ठगी पर दी जानकारी - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjRnNG5VaGZ2VHEtc0tZSGxPdkJINnJiLTRkNUltSTRYcTVVelpLTVJWWXhZWWU3d0s5VU1MdDl1enlZMWY4d0xqdW5IdG5jSWdHd1NUTVJvR0tiM1IyaUZjemJwYkI3eUZkVGNURHpwZlRqemJJMmJEOHA3VGdGYmhQNTJ5Y2VEZTVwTXVvQm9KY29xb1ZKd2pvQ2dQeTlXNHVKekpmdFp3U0Q0cDVJ0gG0AUFVX3lxTE0zeWZHdmdIcm9Vc1hOLWlsZHlZV1B4R1RZY2haY1RwSlBmeEhPczhLN3p1Um4xSHotQVJRaUVVWDl0NEY3Ykd1M19lczVKU3NmWkFEOFhWU29vUXcyQmxNdmlhVzF6NkFzVWU2NFlJaHVTaFVhRG9VRzNwUnFOTnc4UVF6ZnhYQURDdGY2aHYtX2NPN190aXZFQ3hqcV9WQzJ0UGtCZTlUTWFKR1hHeFk0bThRYQ?oc=5",
+      "date": "2026-11-19T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla SCL"
+    },
+    {
+      "title": "From Rivoli To The Ridge, Funicular Trolley To Add Zing To Your Shimla Trip - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNU0tBcEtOOGNpZ2k0VkQ3SGhTcHZxUVcxakVGOXRUMkJPNzFZbXR0SlBJMkdDVVg0Skk4RmM1UTJ4Y2NZQjEwdnlRazVhV3UtMXZqclo0Y0ZrdEJlNXF2bnFuai1CMFBQaXhlNzZOVl85TE5KdDRNc2ZKQkRkZW8zS2N2RnV4b2wzQkoyWjVLQ0wwZ1dZS1kydVpocUJFSWtRaFRibGMtc1hKRmNzT0RCdFI5TDYzeDhUVUxvVEJRNVVyUzc3OTR2OEVuMGhYNGZOSXEwbjJMRk5od9IB3wFBVV95cUxQZ3phZjBFRm5haWxocDFScTJtZTRQamtkNnNyM1ZpbE5kVlhsSDdScFpISk90V3FOdWVHcmlPQWVxc2JDRUNscm5nUVJYNzdma1hHQkVqb1lUT01DOFJYZUY3Nl9yTnNfRHJLekhwaER0aWtRVEtxaHc1azVzT012czFkVzIza25zRHhpdjlkbDFSUnFZNC1ZcFBCZ19Dc3FRV2NFa1p1dnZnU0VZUW15NlZ3cURSZGxJRU5SZmgxZnZNUGtpNzhvYldiNk9HNWdoTXVZUmZtaUFCdXRLNkFF?oc=5",
+      "date": "2026-10-25T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shimla Smart City Mission"
+    },
+    {
+      "title": "शिमला स्कूल बस हादसे में घायल छात्र की IGMC में मौत, पिता ने जिगर के टुकड़े का अंगदान का लिया निर्णय; ताकि बच सके कोई जान - shimla accident victim hardik chauhan dies father donates organs - Jagran",
+      "source": "Jagran",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSkY1ZS1nWFZqcC1ncnJCVWJtVXJab0VaOUJjZ2pjRi1HczJiWkttc1hXYlp3eVE5dUVSR3IyOTRmODJDdTFOSjRleGtlaW5YT1praElTUi00WE1xMGZaVklodzk2aEx4SUpUVGthTG1wNWF2NDZ3ZVBNWkN4eWlJRFIwdUQ4dndCUDVyUmNRcGlLaHRfTEl3SjBUaGVjdEY0aWt0a0FIcGhHTi15RW1oRUpONXpxTEhmT055RVgwMENKXzQ?oc=5",
+      "date": "2026-09-09T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla SCL"
+    },
+    {
+      "title": "10 एकड़ में फैले स्कूल के लिए बहन की हत्या: भाई को रोहतक से शिमला ले गई पुलिस; शक न हो, इसलिए दोस्त को सौंप... - Dainik Bhaskar",
+      "source": "Dainik Bhaskar",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaGxJZFdMdV9aS29JZVp2WFFQaVB3cEh1UkFZVXItMkp0ZGxncWZiUDFBUXlQMmxwVWhLdDFWVHRBcXRDdFV1SGxIUFpCaW1LZzI4NHk5NENpY0tqd01RN2k3eUpsUWU0VS0xVk81Q1pBQUk1T2xOcG5OaHpha0p5ZG5tWDVjTTNCVU1QVVlWSDJWelcyUFhvZXZjc2xWY0pxTmlvSFY4aW9ZS2tSR2N5cUhXdGJBSlE4NkNVY9IBwgFBVV95cUxNS1dTMFRRLVlmVjZuUl9WRk5NM3B1cUN4NC0zZVdwR2JZcTFoYTZfbkJVYXB4TEtwZkhrX0Zta2Q3NjJkbmh3ajdQQVdQazBvcG1SMDRRU2VCRjNmVHlnak80TDd0YWFVYkdlYUhSN1VsRkdqQnZIRVAycUdwYnQxc2NuMzVSelVDU1g3aExxTmFJSGYtb2JGTElwVWxYTTB3eUptMnB3ckNmb250WEJXU3p3Y3JmZ3BlRFRQZjNiRWNSUQ?oc=5",
+      "date": "2026-06-30T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla SCL"
+    },
+    {
+      "title": "जिस भाई की कलाई पर सजाती रही राखी, सम्पत्ति के लालच में उसी ने करवा डाला बहन का मर्डर, मनीषा हत्याकांड में पुलिस से खोले राज - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNlN4bDRWT01ZMEFjMGlIREkxemhudV80UXhBb1BiTWJONTdlVnJCVXhQay1ZOU45Y1Q3ZzZJaVRGYi1lTHhPSmZRNmkyV3BSRVBVQlN6UlJNckRCY3hMZ2d4SDVlZUlIRkgwb0FwNnlPQWhoNEdoZ29SdDVJZVhlVHd3RThPMExKaUVWbEVfbTBUajZocjlDTFkyR083cDhpX1psNzYtMDFNNXlwR3BiOFZUOVZfTmstV1hZaXctTEhkLVJ5RUHSAcsBQVVfeXFMTmhOVV9XMUdPb1p2T3JUel9GS0p0R1JKcGt3bnVSQ25sTE5laVhEQWVzbTdSNzVUaHZSdFZtRUVlNHBtbkx4dzFia0RkRVdfX2ZUWW96MTJoaG9oX0dCbW1VZmFFaXZVZ2FrQVFlbUlNZ0Jsb2xLb0tibllxU0RSb0lJZFlocVV3cnFMa1J6b1RMamZZSXk0c3lBT3pWUGI2QlpmeVVyRWhJQXB4Z0Rsb1dOMzJJQVk2dVdmcy1ESzVhZ29QTmZwSnNvLUU?oc=5",
+      "date": "2026-06-30T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla SCL"
+    },
+    {
+      "title": "मनीषा मर्डर केस-रोहतक के शूटरों ने उगले राज: रोहतक के युवक पर शक, हत्या से दो दिन पहले गायब; शिमला में गोलि... - Dainik Bhaskar",
+      "source": "Dainik Bhaskar",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdXFjeTE1UWxjUWJqZXQ0U3F5TTNzSDFONVNabzM3d1dCYXlCN3g4eDlIOVZkb0s4akNrNkNxOVRqNXBkaUtLdXRncGpoaXdSLUkxUHZWWm5VMGNXX0tqN3BMcEVnX01JMUdpZEZqV0J6ckJhSE1kbFhwMUI2a1lod3pqbVR2VFVmdGdpaEJKdXlaWEJ1anpDczVWdGhYXzdSYWNFWlpHOGRDSlhRcy1HZ2djeDIwNkZTMU9qOdIBwgFBVV95cUxNSUw4TS1oWC1uang0c1Zydjc5ODJEZVNZcEVNQ2ZLcUN0Y3RZbWNBZVFoaGtMNEx4ZEd0UjdSbGc2bE03eUgweXctN0VXdmVBM2pORDJqUGRHVXVQd3lkekFiLWtMczJDLWJzZlRxTUt5bHUwRmU2SXhVZ2RLalpaSUJtQTB1N2lmU1MwbG1EcTIySko0MFRHbVpoQzV2RTU1em1va25fZ0p0NFg2eUVmeUc2cElCYWFjcURJMVB1QkhwUQ?oc=5",
+      "date": "2026-06-21T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla SCL"
+    },
+    {
+      "title": "शिमला स्कूल मर्डर केसः गेट पर इंतजार, फिर दिखते ही फायरिंग! CCTV ने खोले मनीषा मित्तल हत्याकांड के चौंकाने ... - News18 Hindi",
+      "source": "News18 Hindi",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSnRMeTRtWVBxQ1NIeURiLWdZSWM0S0VDZ1pMa1BuU1hUUmx3c29zT0UydGhmNHlyUXM1SlVjSklRTW50X2piVVdDSkRJQ3ZPd1RpbTlON3RkRTlodGRXMkpiSFhhWDROYmxLYUhsQTB3ZFNRWlFSMXBRaUN5emhUYTVtSWZqMWowZnhpMmlvemJFWHZ5M3VYX0dKcFUzYm9OWnZPdjFGTU91REZ3NlRtT1E2cHkwazEwRG5FXzdoT1N3MXpoNGRINlJwVXJKQWdHV18yR1VCWmZkTzZyT2hhanQ5aWtlQUpmbUVDRUh3UU3SAfYBQVVfeXFMTTROMG1vVWdlajA2VElzTkppWkxPUnVJRGxURUpKejd2WlpOT2l6dVlLQl9OXzM4bFdQVFZPVHF4UzJjVHV0d3hodHQyUnYwSFVjblZ0bHE5c1RQejE5dGs3NUhvY1lvRHh6LUFtRENvWi1VemVNLUowQ3lLT3lnOVE2dmJDb040V0JfcFdBODZERnlFbU1zMmxNY3AtWEpZbmF6VXZzazJhdXNIckxJTWtPSmhPWUhvaUNyVDRoYmhRQmxnYmVDbTVWTHhGYk4zQU9QUHVKTmtSYmxPOV84bHZuSm0zVkVLYUR2X0dSZGNnM3pKbURn?oc=5",
+      "date": "2026-06-20T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla SCL"
+    },
+    {
+      "title": "शिमला के सरस्वती पैराडाइज़ स्कूल को सुक्खू सरकार ने अपने कब्जे में लिया, 6 दिन पहले संचालिका की कर दी गई थी ... - News18 Hindi",
+      "source": "News18 Hindi",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxORDctQWNwQmt4UTc4YUlXb2xjNDJPbm9BOUpmd0pTRGpQQUROa0ZKLW5xWjRUZndkSm5HVlFCTHp5TXFla3lHQ2ZLVncwcUVOd2dybmRBYzM0UUktcGx6TXhiTzRyVEh3UURPMDFDbGFsN0VXb0dTOUhSWnZnTkZfUktOVk1oblB6cm5OdkJvUVFxWWtNaFR2aGxJWUhzZFRkVGx3QmpVaWh2SkI3Y1RmMTk2YkFrUzdqSjhJQ3pkcW01VEV6cGZab1RZcS1YWHRoV1B4dDdqVWJIRDNpVG1lMWxxa3g2LVNjWlpkdmxVbmJrc3V4dFVtRlpwV0pKVmNYaE9oZUduNGVEdXBKVVZpa1k4Z3hpNXk1NWcxOXNBcWh6d2dRNU5KeNIBrgJBVV95cUxQaWFwT0VGcjZ1MnNtYjRqRVMtaElyb21iWmNrTjBMMkk1WVYyY3piNjlITm9LSnNyV19EaTYybXZtZlNJU0xkUWxCU1FhcUpEZGpPWF9TZHFDU1JoN1BtZzZ5alJFaDBwaXNuVDFXVW9Vb2h1N2VSeFYwWXU2THJDVEdSX2NNQUxuV2tsbnNzM2RwSEU4ajB1TDdET3ZHbW9VRUthVDdtU3BQWTNqdlJUaGZHWlBrOXBOeFFmbThmWFdOX29RM2d6ZG56ekEtdGVHLVMyeFIta1Vad0Znald0cXBxM3lBOGVDallJZnlHQkgxa1ByTVVrbVpmdkhhcE5hZDZRSkVObDJjdzl3SnlNc1BtMDVfUzNGOWRYZmpST1dTbVhacXRzbTVkMTV0Zw?oc=5",
+      "date": "2026-06-19T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla SCL"
+    },
+    {
+      "title": "संजौली स्कूल संचालिका हत्याकांड से दहशत में अभिभावक, बच्चों की सुरक्षा को लेकर प्रशासन ने उठाया बड़ा कदम - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOckFrdmd2TC1VU3FZTHliSERqSXJydnc1cmVxbW1FSnc1UjM0NFpxRzFMbjJXTE44NTVEdFFOX0tWVVVXelViVzlSQzVhQ1I2OFF5b3dXcERtS0ZoNWRCNGpOZmNwU1Zmb0JzM2l5aTNLem50M1YtV1B2cy1hRVJ1dzNhWENIMWpNWlI2Y1otbVpRUFhWSl9GZE8yRzlaYjlIR09fQkN4eVVwOTJOalp4YkFn0gG3AUFVX3lxTE42T0RwWTBtVFJja0hNc3hfQ1NsSU9xTUN4QmhRT29qNlhWUWQ5VFRuQk5mSnFUS18yanNTaHlJX3VHdWFCd1B0NDlZMmJrRGk3M0kyVS1zTnk2TlNuV2R2MDlJTzNGTW5GR09HNWVBWjFRUVM1Z2pOc0ZsbWNfXzFld3JINENieHdIU1lWVVYxOHh6QkNSQkFiajc3RjRYOE42RjBCam5GZHlpS01HUlBkcFg2azA3VQ?oc=5",
+      "date": "2026-06-18T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla SCL"
+    },
+    {
+      "title": "शिमला स्कूल संचालिका हत्याकांड: पेशी के दौरान मुंह छिपाते दिखे दोनों शूटर, कोर्ट ने 7 दिन के पुलिस रिमांड पर भेजा - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTWRRb1NWbGV5V2trMDdzSmtHSUNfV01vUHhnRWZqX29ROUJJc1Y3UXBKMjh6VFVuVGJsZmI3ejdUSTAwdUhlMDV4cFNjMm9MMS1OLWY4UmNKdTZXdjAzNzR0dzhoSmNFeDRWVEZESGVUWUFDNzJacGkzRklUcl9CVkdQOWVvUHJ5OWVVaTluZlBvVTdXSjBhVllTMk9JRmYtYmlPc2NOUDJGWUdLTHN5QTNCZ19oMHphQk81Q3Q5Y0dLeVF1Z1ZZ0gHMAUFVX3lxTE02dFpuSlFsR2hSd2xGYjJVY0VHMlFuc0NLVC1seHhfTF9SMHdTRG5iS21Za0dKNmxoYmFQZ1VjZ1JrdHRzQW1PcHdiVkdtWjJpZTQzZVFzaWFHai15Q1RHRk13MW1GVVhHdXVESnVidmQ0bi1wWXQwTVRqQ2hTeGMxYlp2NVRyMktXNGpaVjJvRWFJSi14eFM5bVFvVU9iRWhiZGo2bFJETXhPQks3ZDhjQmh4aWRDQTh5Vks1b2VKT2dKWGJCM2c2eXp6WA?oc=5",
+      "date": "2026-06-16T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla SCL"
+    },
+    {
+      "title": "हिमांक बोला- बहन गलत लोगों की संगत में थी: शिमला स्कूल पर कई लोगों की नजर, इन्होंने ही मनीषा मरवाई; सिर में... - Dainik Bhaskar",
+      "source": "Dainik Bhaskar",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcU5DQUR4c0ZFZWZBTy1mWHRQMjh5RHRITmxBaTZxbUdIaE9MY0ctYVM1bHBrZ2JWZHhTUkw5OE93SjBycW1GM2xFc1RkODFTWHBmYS1SSm5wVkszSEdFc1cyS1JaYVo4c1pTV0hWRDFDVGZyWFdUbFdCTzAwbmozTFBIOVlPbjBpWGNJdjFsNGhkVFh0N0d1M0dfU1ZPMy1KaDEzMEF5TjBnVnBVbFo0Tm1xQXBJLWFHcVV4WWhUelFXWXM4MUhMZW45RTBfUnQ2cWFN0gHYAUFVX3lxTE5XVlpsak1pSWd6Wk9hNjJkd21XUG1ZNFllVjhTWTlJczh1NVpJNjJFRldpUlJLOXRnSk5VRG5aVlBwQ25MV2lZTWY5aE9EVmF0U281YzRPNXNmaE1Sa0lORWU0UExfcTdvczU2LWo5XzVnWVpfaTQzMkxtaWFKRS1Wd25fUDJleXhBdm4xTmpMOUtCdGx1UGFyNHozbnkyeWFRa1lhc3RPRlRBTDM0b2RDU05YV05PMTQyUVdZNU4tX3k0bG5DN2ptR2NyQkotNmg5QlVxWFZReg?oc=5",
+      "date": "2026-06-16T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla SCL"
+    },
+    {
+      "title": "शिमला स्कूल संचालिका मर्डर केस: चंद घंटों में शूटरों तक पहुंची पुलिस, हरियाणा से दो आरोपी गिरफ्तार - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZnR2TWhhQXlfTEJFSXFaMElTY3hvVV9lQWc3a2NkRGpwN2swSkNuNlljU1hGbmpwajdrVTNSWno2dVRQUjh2UjJ6NTJZYVkzdmRsVmlKOXFXOE5rSnFmWXRpY2VkNkFtekFDcUozME5Ldno5RnJIS1JIS2h6b29Fd08tdjNTNDZCVGo0TjBLTHFYazVac183UGRENXpPb1NMWGdKSm1xbF9nMm1HVnk4cVRoYkpMSk10UHRuc1k1T0JHSlhBUzd2ZUVrNkEtbzJWdi1YeVdsWVFwQdIB3wFBVV95cUxQYkxJN3Z2aGFmU01RTTdnc1JlWGluNGpZMVk0UkpEVjJFeEJUZGp6eUtHQU56X0hnWTZiOENpd3AtSUhIdVRkZTBfTFo3Q2RoYXlXRkMxV1VXaTgxMjdoREtwMDRsaFgwT0RQNUE2SXZoVDNwenZYMHVjRWdOMS00Qmgza3JBRm5sUGJBN052Qy03TF9rMExrS0hiRHMxV2F6dFBoeHVZelpVWXZBSnRiZExvTWNRMVJ2S1dVQVpQNm14aDBFT0pGNGlWZHNTQVpVb3IweF9hbjZCTkQxbVo0?oc=5",
+      "date": "2026-06-15T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla SCL"
+    },
+    {
+      "title": "शिमला स्कूल संचालिका हत्याकांड में 2 शूटर रोहतक से गिरफ्तार: 2 पिस्तौल बरामद, पहचान छिपाने को हरियाणा की गा... - Dainik Bhaskar",
+      "source": "Dainik Bhaskar",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTDcySkxISTNtbTZ1M3hfTTF5Z0xnSUNqMVRfVURsc0FYbUVsTVZiR282Q0Q3NDluT2tZRFBNZHFpMVR0RE80QmdRZnlMRkoxZmFCalU2U3BSZkUySUFURk85Rk1WQnpnMlJac0JyNUlsZmhDRDdscWtKMzc0MzhpR1VrSFFWZEJMWlZqcjNGRG1qZ2R3dkcxOXFHaUZxRGlPa01BQkRqbllNMXN6ZGpBaTZpM1p0TVJ6bVdLdTU0TXZzdkZGN056ZG9jSFJ0R3hvZWxjbFRyUDdBMzRWMzBlX9IB5gFBVV95cUxOcmxudllrNV9MQXR4OV9lTFBZMTdoMkpLaEY4VTNNQXpfQjdQZnNxVl9FVmhUX3NHVV9KWk5nMXliZE1ycXEzSm5rZ3VIMWpvWHd5cTNXelZ0Mm5KLVVYbTJ4NUVaSEVCbnI5TkRTOUg5elBydHNvZC1NczB4Z3VaWDgxQWRaQWZCT1liS2Y1TVVieV9ZTUZ3d0dldzJocWJkY2h4WE85bzM3UGtGRzZuelFKNEVHTjFSU2VlbTJlb2pHckNxdHJpVU1qV3Z3aHRtS2htTV9RSWdKY2wyMXBEZDZlSTdEUQ?oc=5",
+      "date": "2026-06-15T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla SCL"
+    },
+    {
+      "title": "शिमला स्कूल मर्डर केसः मनीषा मित्तल को मारीं थी 3 गोलियां, 2 आरपार हुईं और 1 सिर में फंसी, पोस्टमार्टम में ... - News18 Hindi",
+      "source": "News18 Hindi",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ2Q1Vk02eEFHbjRtLUtsOW9nMTM2NDFEWjZYSDZRc3RnR2VPS0cwTmxNcWV0YnF4VkhMNU9mRkNFei04RHllams1NVRaSi1mR2ZrSFF1elYzcHZJOW42NHAxSDhMRDktMENiVkZxVldVZXlTZFNxd3Blc3RDTFJlUVR0dFJwbENuMEUtOU50eW12WlA0VjVRc0FaZS12MFNSQ0F2MHFNTURfTUk3ZkpFUVJYa1ZkWnJhUk04d1N4Nl91cFd4b1I0ZGNkOWhabFhGWVNoSzdKUHdURjRfUGg00gHkAUFVX3lxTE1BWldfQW1rQkY2Nks2TEtPei12M2dSTEpBbzRoYnc0VGhodGVQdWU2VFFvY2RxaVphOGRDTU0xMGxUT19hRUJZZFNvUmdLZzlRVkNIWFpCak1ycTk0RHk4SU83cDlLYmNZTlVGQXFPN1Ayd2oyZG5XcDVRemtubWI3SlZxdHE2ZHdLN0Q3QUtVakJfN0tOX2Q1YzlKYkV5dHJuanU5SGJYR2FrcW1wZmcwS2NwTm44a3RrMjhoa1pRZU1raVlCZzlXbUcwYnF1ZFlmalVRbzlLbkw3R0NVSGN6M3NEMQ?oc=5",
+      "date": "2026-06-15T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla SCL"
+    },
+    {
+      "title": "Explore multi-storey parking at Lakkar Bazaar amid rising traffic: HC to Shimla MC - The Times of India",
+      "source": "The Times of India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVjhaYnN2WUtPQTZNTkgtQlFOeHpGNkJNWEViLW5MTGxTa1RJMjdyTGNtSWIyRWtmQjNNUmxDVDR6Vkd5Y3NvNDFjeWc0eDRUdl9JaUZxQ3RKOG11ZmUxYVp4enZLaW9VblhHOHZQN193UkotMDJZZjgyNUhBUkZFYlNRbmprSDRjLXVZQWtUdElacXZqYWNXdE1kZkZOcDcwdkc5d0RqYml6QlNZVFRsa3QtSEwyOUhxZzQ2TkEwSV8xVzZDa040WF9CX3V2TXRWSUNHVF82VU04TzNlX3ZFYWFyMDVfR2xiOEVEZHdXNjPSAfYBQVVfeXFMTzBzRGxEcDNmVE1IVFpMM0JhU0JwYWFDQTdUXzlad1NzSy1aRVJNMWc4UVloYlR3NUx0dkFPX3JHTi1NWVNvRHkzcGdBRlE3YkdKSE8zZDdnYlIyWUU0WDBGYjlmY2ZraGQ1TkNFcm50ZC1BVmVKaVFMeU1JWjdacndfZGlPb0MzUWg2ZkdFenlSdmtNZ1J6VEdjSDFCVzdxQUJMcUJiU0RQdGJIU2ZlNkRHaFFSaU14d1V6dm1xMkF3cGtsMGRIUndvdDlLTlY0Nm1RVWhSVGRiMTRZYnBsOUtJa2g2VmVBXzRrT3RRbnJ2bTBLNnZR?oc=5",
+      "date": "2026-05-15T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shimla Smart City Mission"
+    },
+    {
+      "title": "सरदारशहर के शिमला स्कूल पर ग्रामीणों ने जड़ा ताला: टीचर्स के स्कूल नहीं पहुंचने पर विरोध, सीबीईओ ने मौके पर... - Dainik Bhaskar",
+      "source": "Dainik Bhaskar",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY25pSkRCYWtBU1k4NFp0dW1xb1hraXAzVXFOaUhWQWtvLVNUQmo2U3k5N2FkNjRtdi1rZzhXckRGdkw1aHJlV3F4Z0RWZEF0WFpKTlNBbGpJY2VDMXJ5YVJKeFZPUmwyNVM3b1d4TDVrOC1EQW1iTEtWNzFvM1hWR2J1UUt4Q1l4WGhvdUZ6NFppTUZueWoycVNVbk9JSFZIZ2J1QjBoRzN3ZDJLd3o1Q2JYcnZYeFp0WXpHNzVac2lrS2Q2V1h5dVBnRdIB0AFBVV95cUxNNlRNcy1PSGM1a3JUc3hvOXc2blFzWXZfMEtuTkVUZmd1MlpDNDBoQUhBWHVnSHFYZG9YVEhGd0NVbHJEZERrYk9oN2VmQWpKanhVc0E5YlE4cUdZc3F2U0xwOVp0ZG1ORU9QNmZnMGpaOEUtVjNBYXVYZEFWLW55OF8yUFdTOG1YTFBTTHdYSkk1OFNyUDZKbzRsaGhoX1R1VHBOQl9oaEdMUmQwQTFwdGQ2WWdKaU5za041OXlUdktvV21UREV5VXNlbzg4dWFX?oc=5",
+      "date": "2026-05-05T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla SCL"
+    },
+    {
+      "title": "Shimla: स्कूलों में छात्रों के मोबाइल फोन उपयोग पर पूर्ण प्रतिबंध, शिक्षकों के लिए भी तय नियम - Punjab Kesari",
+      "source": "Punjab Kesari",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeUNDNEtPUjhvYlkxRDVUQ3l0QWRhTjJhaThndjdPdFNwTlhDNkk0RmxybGYwdi1VdkJNNHF0cTU3RUMtaHRlbncxM05SSThPZ3Q1dDZnUUFTXzZMTE9mNHZSdnhvN3JtdnJfcjFyWnZEbUtUR3FxM3FRZEh4Z3A5bFpsczdhYUpNN3dnNXgwOW0tRmhaMTFIatIBoAFBVV95cUxQWHJJdEhJLTVQX0lLVlJYQ1dLQUdtaE5HNmllR0E5OVZueEE4ZFRhOWNPV1F0R0g3elBIN1cxRXdMZHJoalJ4U2tYaTc1QkZtdHluN25OU1Mwa0ZjU196V1lPVi1CVmdqakRrWXhOekVQYk1vOEp1SmRHTXFjU3NQM3BPNE5jSnFKX090LVplWno0MlNTVXJWTXVFVldmay1D?oc=5",
+      "date": "2026-02-11T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla SCL"
+    },
+    {
+      "title": "10 Deputy Commissioners,19 IAS, and 6 HPAS officers reshuffled in Himachal Pradesh - HIMACHAL HEADLINES",
+      "source": "HIMACHAL HEADLINES",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNXBMWWdraG1yY3JYX2pER3JkX3JCTUF6RWVVRjdmemVma0hkekFuVlBDLTROYnFnSWlRSlVKOFBYZmhEd1ZjeF9RQUF4VGtGenI2Z2dWQW5kVGtUek9Ua25zMENRb25xMjh0d0UzaU5Lc3pwaVpmZldoRzRkdURiWTkxZ1Z3aXRsSko5SE5STkFxS0lSRkY3UGxMQ3lXeHludFZfMDdhNmdBWDVienc?oc=5",
+      "date": "2025-03-26T12:31:05.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shimla Smart City Ltd"
+    }
+  ],
   "methodology": "Google News (India) en-IN + hi-IN + a small static publisher backup. Phrase match, geo-blocklist (off-region stories dropped unless Himachal named), per-project exclude terms, URL + cross-portal title dedup. No automated sentiment — open a headline to read the source."
 }

@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11T10:02:30.929Z",
+  "updated_at": "2026-12-15T14:33:06.510Z",
   "project_id": "SHINKULA-TUNL",
   "press": {
-    "n": 0,
-    "positive": 0,
-    "neutral": 0,
+    "n": 12,
+    "positive": 4,
+    "neutral": 8,
     "concern": 0,
-    "avg_score": 0,
-    "avg_magnitude": 0
+    "avg_score": 0.125,
+    "avg_magnitude": 0.183
   },
   "youtube": {
     "n": 15,
@@ -18,12 +18,12 @@
     "avg_magnitude": 0.707
   },
   "overall": {
-    "n": 15,
-    "positive": 13,
-    "neutral": 1,
+    "n": 27,
+    "positive": 17,
+    "neutral": 9,
     "concern": 1,
-    "avg_score": 0.587,
-    "avg_magnitude": 0.707
+    "avg_score": 0.381,
+    "avg_magnitude": 0.474
   },
   "top_positive": [
     {
@@ -33,12 +33,12 @@
     },
     {
       "source": "youtube",
-      "title": "Sir you are my favourite sir in online classes ☺️  keep teaching and keep shining 🌟🙏",
+      "title": "I love indian army .",
       "score": 0.9
     },
     {
       "source": "youtube",
-      "title": "I love indian army .",
+      "title": "Very good video",
       "score": 0.9
     }
   ],
@@ -54,9 +54,10 @@
       "score": 0
     },
     {
-      "source": "youtube",
-      "title": "Superb 👌👌👌",
-      "score": 0.3
+      "source": "press",
+      "title": "Over 1250 km road length constructed by BRO along Indo-China border in Ladakh - Daily Excelsior",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEVNT0xvenhneVVTRnZWbzZPRWhhR2VTTnNEWlFfUF84WTM2ZUJPMU5UcjM2d1BsMXYxUjROeXpMWlRCbWh0c2Z0TkJRRmZQNEY0aTJSck9Ta0MxQTBlSVBNNVp2SXZGdDVib2pBNFlGQWdPcGxVVjA2UFQweVoyWWt3SFotbDlON2U1cVNSbEJiRkdnTFB6UnFwYlBaUGRUSjZwXzMzaG5pSFJNeXfSAbIBQVVfeXFMTVhmZzZudmlrcUN4YWQwMEpFc0tsUnhPSHJjcWxYRkY2dkVERWltemVkOWc1aVVQcXZKd0NOcFZXLXpkVl9zZy01N3JPYk5BcjBCVzFZaWdRRXNEcEF6NlRtclhhSHlkOVduX3Fldlk4X0pYUW10SXhLczRWVnJ6TzdUTlBhNnhCTnVVckEzMkdLS1J0dDVielR3dXpqN1BTSmpsbWt2blJ5UkxDMk94cHRjdw?oc=5",
+      "score": 0
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11T10:02:25.444Z",
+  "updated_at": "2026-12-15T14:32:18.274Z",
   "project_id": "RENUKA-DAM",
   "press": {
-    "n": 0,
-    "positive": 0,
-    "neutral": 0,
-    "concern": 0,
-    "avg_score": 0,
-    "avg_magnitude": 0
+    "n": 17,
+    "positive": 4,
+    "neutral": 11,
+    "concern": 2,
+    "avg_score": 0.053,
+    "avg_magnitude": 0.159
   },
   "youtube": {
     "n": 6,
@@ -18,12 +18,12 @@
     "avg_magnitude": 1.05
   },
   "overall": {
-    "n": 6,
-    "positive": 3,
-    "neutral": 1,
-    "concern": 2,
-    "avg_score": 0.05,
-    "avg_magnitude": 1.05
+    "n": 23,
+    "positive": 7,
+    "neutral": 12,
+    "concern": 4,
+    "avg_score": 0.052,
+    "avg_magnitude": 0.391
   },
   "top_positive": [
     {
@@ -32,14 +32,16 @@
       "score": 0.7
     },
     {
-      "source": "youtube",
-      "title": "Bharath Mata ki Jai",
-      "score": 0.3
+      "source": "press",
+      "title": "Centre’s expert team greenlights tunnel designs for Renukaji Dam - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNejBLbGlocWhOZHJ6WGZVXzBMc0drZ1I3WVozcUZqdmlvUmR5UkJJdnRDSUttZTJmcEk1SWFZM0ZjbGJmRkRUa3hHRW5GVEJWRTViWUpOdl9OYkVJeE9EMnhnbjhiV2RMSjJBWTN0T3hBTV9haUdPMHVzYkRpbDFjQkk4b0pYdFg3MUhNY0hXQUdQNFJlUzZ4TDNxLVkwZ2VxNU1VVXhTS2lGTzTSAa8BQVVfeXFMT2hUckVqN0JTRkRnU0VUUkZoUlJOSGhMZkNrR1VHeVJqMUxyazBRSDJBYVF4eHJTUU9ka0xfZno0OV9mQU9EU3d0U2YxSDExbXE3VUEwNENSNEhaRnNiYWprRW02Nk14ZC1QdUthc2tlWk9YR2FGeTVSd3VEWWFXUFlSOWxxcmt6RGZuQnkwMC1tdENCTmxNYktQU21SdVFHWGRSNlJaME1LXzIwaWlhdw?oc=5",
+      "score": 0.5
     },
     {
-      "source": "youtube",
-      "title": "Thnx pib",
-      "score": 0.3
+      "source": "press",
+      "title": "दिल्ली के लिए बड़ी राहत, भीषण गर्मी में भी नहीं होगी पानी की किल्लत, जानिए क्या है प्लान - NDTV India",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdTdJWTZOemxjMTlpV3JqUDFKODM4ZFU3c24xYlB2QThINVpkcmxna0M2b2RwYUJxT2RYQ3h1dUZ4cTVYQU5HMTBqcHE4b0l1NG9XN25IdVRpSUpkNWwyUEw5N0xyd2EwYmdsSUtVMWFfWFJIQmFiRWJqUm9vWVBRTFZfQjJyWFc0Q25TeXBwd2h1ZzNKb1p2dllmSmF6RDhrNXh0VkFGRXBqVzBKZGpmLW00dS1kZzhhcTZhQ0dUcTNfYmplYkt2Njg2MlNCdjNwVHd5Q1FnZ01ZT1hhZ3ow?oc=5",
+      "score": 0.4
     }
   ],
   "top_concern": [
@@ -49,14 +51,15 @@
       "score": -0.7
     },
     {
-      "source": "youtube",
-      "title": "BUT RIVER FROM CHINA EITHER NEPAL - HEHHEHEHEH-",
-      "score": -0.3
+      "source": "press",
+      "title": "Lakhwar dam delayed by three years, hits Delhi’s long-term water plan | Latest News Delhi - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTmFRSGFBckk1amlpQ19mTm9CZ3Z6VGJJN0hQNVktdmFBOEJ2YlRKRldHMWVySVdIZXBKd2lKTDVvX2RuYzk2WTUzSFNKTEE1T0tBV0ZaS0Z5WXJDSmRuSklCUFVmNHN4WnZzU2JqS3REWmg0OUdsZW9fdm5QR215R3RBc1doOGlNZkZuMzVsMjhUcC05TG4zeDMydXRXeVJRbXBpOWpXQkhpeHJqUGVwWDBfQ2VmTVM3LS1JZ2NUeGRUSkxIaWV6Sm5QQlJHODJHNDVqedIB2gFBVV95cUxPNXVNMUtvZXBfRWZEWUlfVUV6WmdCRVRVUnhSUWNkbk5pUmxuQjNhRjl5ajRQdjQxSGZrTzV1M0hoXy1scFZOS2FhTTRJbWNEanBEdUljTDloMWp3TGFWY2tCWEdINGZCRHc2WC02UjZwSU5NY1laaUt2RkFwWmx0c01Jclh2a2xlclAyWEE0QjluczRLYVJQbmU4RTZZdDZGQW9PVmhJZFlTWkZRLVJvd1E0Y2hvbmQ2TE5LaGlEaG1Nc3VjOUczQV8yVFVkbXRfOE9adV9jXzVUQQ?oc=5",
+      "score": -0.5
     },
     {
       "source": "youtube",
-      "title": "Nitin ji sunkar hamesha se acha lagta h , kaam v sabko saath lekar karte h , mai BJP ke samarthak hun , par atal ji ke v",
-      "score": 0
+      "title": "BUT RIVER FROM CHINA EITHER NEPAL - HEHHEHEHEH-",
+      "score": -0.3
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

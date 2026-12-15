@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-08T06:19:44.442Z",
+  "updated_at": "2026-12-15T14:31:50.206Z",
   "project_id": "AIMSS-CHAMIYANA",
-  "count": 0,
-  "suggestions": [],
+  "count": 1,
+  "suggestions": [
+    {
+      "category": "litigation",
+      "severity": "medium",
+      "kind": "issue",
+      "duplicate_of": null,
+      "first_seen": "2026-12-15T14:31:50.206Z",
+      "title": "Himachal Govt strengthens healthcare workforce with appointment of 756 Assistant Staff Nurses - HIMACHAL HEADLINES",
+      "summary": "Auto-detected from press: \"Himachal Govt strengthens healthcare workforce with appointment of 756 Assistant Staff Nurses - HIMACHAL HEADLINES\" — review the linked article and edit before promoting.",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRXZKbDBXSlFxZm8tS0VWN2hxSTZOSFhwd3lJRnJybXNSYzBRTUJwNGFnNmkxenlZeGlZelB5SkVOY3psMDFNSzdRZGcwbWhwU20wLWlVZTlxQmF3TGNaRS1ib09vb0Job081U0Y0Rm5HbldOTFJ5UFVxWlRhdkk0cDlvbnc4YnJndkVmY1JrbElWMldoNVU5MHVYWnY5LTNGQXZrb3BLR2FCS2pQXzVMVXoyNGR2NV9vMmExbEt1NEF1SUVad0tydw?oc=5",
+      "source_name": "HIMACHAL HEADLINES",
+      "lang": "en",
+      "date": "2026-12-11T08:44:13.000Z",
+      "matched_term": "ngt"
+    }
+  ],
   "methodology": "Keyword scan of press snapshot. False positives are normal — a signed-in moderator reviews each before promotion. Categories: incident, defect, audit, grievance, litigation."
 }

@@ -1,13 +1,174 @@
 {
-  "updated_at": "2026-12-11T09:57:33.473Z",
+  "updated_at": "2026-12-15T14:31:38.236Z",
   "project_id": "PEKHUBELA-SOLAR",
   "counts": {
-    "press": 0,
+    "press": 16,
     "gov": 0,
-    "en": 0,
-    "hi": 0,
-    "total": 0
+    "en": 15,
+    "hi": 1,
+    "total": 16
   },
-  "mentions": [],
+  "mentions": [
+    {
+      "title": "Himachal Pradesh Issues Tender for Solar Project - Mercomindia.com",
+      "source": "Mercomindia.com",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQnBteTIyWEl0dldPY0xSaGdwQ3IwM1hwdzhFT200VFRIQXBSMHhUWnRzcnhHNUVtdGVITzA4X3h5QXBpdC1Zb2F0dlRVbldxTzVqdmpHZjQxTWw0ZE0xc3M5NTBCa1NiQkNJZ1paRmgwTkZLUEJHMS1YenIwbmZyREFB?oc=5",
+      "date": "2026-12-15T12:12:48.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "HPPCL solar"
+    },
+    {
+      "title": "Himachal eyes 500 MW solar capacity, pushes major hydropower projects - The News Himachal",
+      "source": "The News Himachal",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1B6bmVhSWdtSjVfeVlPdjYwck1tUDU1VlN2cGpPS0VQQ3AyTVNYRGFWcG5heWtXTlctN1laZnh2cmJoa2l4enNkMUNXN1RwMGtPWm5yaGZCWmY4TENZcGcyWjE2U1FneW1TS2UwUWdMVGdETmVDR1RBZUdVN1FJLXdtVWtSb3ZjWmhwR211OFZpVFdjaU5YeGszTDh3RDRTNzA2SVdZSWg?oc=5",
+      "date": "2026-11-22T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "HPPCL solar"
+    },
+    {
+      "title": "Ball in CM Sukhu’s Court Over Pekhubela Solar Project Vigilance Probe after Vigilance Initiatives Action on Mahasangh's Complaint - HimbuMail",
+      "source": "HimbuMail",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSUFJTUxTb21VcFFlOGg2RGlvbmJjLUV2Q0JlZGxXLXlXelhXbmplQTVabzJfRjZfWUJwb1c0eUZLWXJiYmR1SmthcVMzT284LUU2dkdwUUFMbjlfLXNOMWd3a19lbjZ2U29mb2ZRTWhWVVdVWG9VaDNCY0dhU21hLUdCNjRMM0hlR0cxOVpwdFpqQ3FsdzA5VkV2bEJEWGZTaHBLdDZwZWFic2VNYV9Yc3VWeFFuNXhKTHhyOHR6YlRHdjVnem05YlpqZk82SDVubnduTXZ6ME45QkhjT3BYN2kwYTl3SHd0dVk0dFhHRkw0XzVxb2pzRDh3?oc=5",
+      "date": "2026-11-21T08:56:56.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pekhubela solar"
+    },
+    {
+      "title": "Three solar power projects generated Rs 49.46 crore revenue in three years: CM - Himtimes",
+      "source": "Himtimes",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRF9XM2hfc1dvUlBXNmNXOGMxVDUtMVZsVmUzQm53T3lkSDY2YlllbllQaG5qNng4S1VlYi13SXJyWW1TUl91UEJ1dWxOLWxJbnZndEM1b0JPYVpjelllZlB4VjE3dnhER3ZmMVQzOE9GbzhxVkpiTjBfMHMtQjZnN3JaRkNKTU44dDdreWNXUDlkLVllWmo2SmZhY3QzTWJq?oc=5",
+      "date": "2026-11-17T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pekhubela solar"
+    },
+    {
+      "title": "Vimal Negi case: CBI chargesheet flags irregularities in Pekhubela solar power project - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSllNdVlacHIzTG1zY1pUOGRvZ1VrTVZ3Vy13VDE2UnZ1VmRZV2ZEeGluQ1lYOWNwS19ETkgtUHNmaWV1eExaak9fb1pRTExRa18xdXBPdGQzaE00YzMxZzRLSUk5cjd5TmYwZjJFVE1vVnE5TmVxZzR4VTJoaVJjUmpwUXB3Q3AxVk9hMzVVckJsOGFId2xXTnhCSWlPdDRyUGlJZU9vTWJacXR6ZGhRZENuamx3eEo5UjZORUk0M0NGTlFXRjRULdIBzAFBVV95cUxQWXVLa0ZJbjJwNVVJTkV0blRhOGRXbUlHMmlBYmtTZjNuMWViLXVWaFFXbXU0dU9oTURJZWlhbnk2d1lnUkZDZmJNNU1uS0FuMGJZZXdwTDFLNmpSRWhsdjFucUVpSnozV3RtLWhmNDd1WFgzM0R5Z2ZIMkhMVEFNNU55d3IxOXhZV2RobFZGd0UxdFE1ckl4ei11RnRoZUVJNTdEbFlYN3V2SjA0TkVoZEhWN3lnWkVzUzVfeFJCekNnVHRyM3ROazFtanM?oc=5",
+      "date": "2026-06-10T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pekhubela solar"
+    },
+    {
+      "title": "Pressure from seniors over solar power project drove Himachal chief engineer to suicide: CBI - The Times of India",
+      "source": "The Times of India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRjUySXIxcmlHSXh4Y3FHejVHcVlfUDl6bjM1QlVkSVl5VEotTXFiSGJ4TFZjLVozdkNYaGVjdUZhVGxGTWpsUWN5bnAtdFhrVW1fMkNtTExOaFd6WFdTdVZLUXBnMnROSUFvalV4dmxWM2pBT1RuS1lmdWxJN0UyZFZjcjFfdG1GejBLa1NtV3hJVVNwLXh0LWlPMWFWQjZxZUpLTFFOM21Jb042dDFraHY4U1A3Ump1amVDdnhicnBJUUtVNzQ2U25wdlplVGtsaExyaEF0aDVSdHVia2Myd3puMDctMXRfckdRT0hPMS1GQTBNTXBhZm95NEFvUdIBgwJBVV95cUxOaE4wa1ZqLVkzREhRQTB5ZWx2V090blpLLWNJWVFta21BWDRWSG9Eb19DTDdGTXdWWE9QLWJYWUx0b1Y4LTlSZWszVnd2Uks1OWo1aGE1X0hoaWlZM0xwbUNlbjBfX2ZobE9mbzJid1FMLXVZOUFKdkRJZjg0YVNhN3kxZk55Qjd6VDBxaC12eU5tRTFUX0tHR1doYVpjZ0hNSXA0TmVQUUpQaWUwYjB0Ri1GYS1EanZyRG9wQVdkRHg2XzFEc2R2MmI1dmtwaWlOUmQyaWQyd0JDNUs2WnZXeHE2WVRpYjhELUJCbDhvOEx6ZnhEY2ZWRXFJSnRwNWlpa3hB?oc=5",
+      "date": "2026-06-06T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pekhubela solar"
+    },
+    {
+      "title": "Himachal Pradesh Tenders 6 MW Solar, 4.2 MWh Battery Storage Project - Mercomindia.com",
+      "source": "Mercomindia.com",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEZfNUZCaWNwRF9OY0JXYWtMUXVIZWJWcEdBNUVEWGRjUVM0MHllS1VxZzhCdmhwWEI1MXNRT2oxRVdyLWNQa3RkaFU2V0oyeG9tVDQ0S0NLMTRJbDJWQnNWcmM0MkRwUENOaWxZYWxwSFVmWGI5LXhrVW1fVGNnSk1CVDg2dTBqN3k4TjdpOHRvcjRSdFE?oc=5",
+      "date": "2026-04-17T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "HPPCL solar"
+    },
+    {
+      "title": "Pekhubela Solar Project: CM Sukhu says Rs 50 crore forfeited of private company - The Indian Express",
+      "source": "The Indian Express",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNG5ZN2Y5N3Z3YkhFc2U5V21rN0lJdXFoeUNTMkVyYnhXR3NYLWxNbUYteHR2bllWMXBqQXEwNUwtZ056aHl2VUtyV1ZzMEJjZ0ZMVDlNZzM0TFdwd1BXMjVZRVJHZWVOOU5ta1ZERHVYZ2IyZWJHbl95aE10QjQ4VjdVS1laVFVFZzFpZ1l2ak1qaVJrTjZYSnIydUtWc0xuOHU5bC1YT1k3LXg1Y0xQZF9Jd09NVUJLTmZKRVRLWUtlS1IyUUpn0gHOAUFVX3lxTE1Wd2dsZGJQVEZoeVJzX2VCbk9xaTZ5OE5McExiN0ZqRlNSMW02enJ3ZnVZWHBLUnFNZmNDSi0yM3BBS1Z0N0FMYndWVExzR3BjMWsxazVXQTE0U0o4M3Fkb2EydzM4OHozdkxoaDhIWU1hVFM1WENZeVRyZ1I0Qmx1TmtQRFFGUHJWMmlaN3ZZSTFTeHg1a2hlcHNDZXZid242SnhxWUJLZUlMdXozWnVFY0Q0a2JvNy03WFQwM2FnZ2xsSVpfcEZXWXFmZlF3?oc=5",
+      "date": "2025-08-25T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pekhubela solar"
+    },
+    {
+      "title": "\"Corruption, mismanagement\": Former Himachal Minister Bikram Thakur slams Sukhu govt over Pekhubela solar plant project - ANI News",
+      "source": "ANI News",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdXpGN1RURm1ncWVQN3FGMU1aMWllTlVvWWwwMjJkYmFBcFlfdDNVZkoyZ3hBeFpRRW9pYnpoVmNfaFd6dy1xc3Vtcmo5UGlvVElGM2RGSURUdFBnYUViVWVuVGUwb0NwVS1nVGVVTmUxcmJKWW9PM095dEFtNnNOenpqLXZoSTA3cXFRbHBtV2Jfb3ZKanFIZU5ua2ZCaDhmLWVYeHZNbUhIV01QLUZmNGJ1VlJQcS1hSFMyaEVlTnU5djcycUN2RmVUeUJxLVc0Z3BYN3U4TXNyMTgzaFh0Z0x4eUdRdmx1a19lLVk1LUZwSTRxYjRVUnBEVGMxS3R5c2JCMENsY19fckds?oc=5",
+      "date": "2025-08-12T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pekhubela solar"
+    },
+    {
+      "title": "Pekhubela solar power project may hold key to death: Una MLA - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHlyaTZMZGdubHBKVzVQSDdRclRPYkpQczBUZG1Ob1YtSXF4c3VEdTZLR1p1ZFZXNzhXS2NCSTBvUUhXUXMtZVJWX1p3dndMTV9xaVo0LUFmUG5jbURPSEJlMWFmR05wOXdtaTN3LWVISkJTd0ZIVE5aTXpGaWtOZWxTOE40LUhuZG9DLXpfM1B6WWtMbWRNRC0zZVFNb2J2Rm9WZVVB0gGqAUFVX3lxTE9CdnlTS0thMFBERlNNMHJPX2dSQmFyT1VKUmFXR2stOVRudUpTLXVpSU54bG9CM1RtclJsUXlHRmNLeFBMQkcyVWxjbHlqVS1HRG5Ib0xielJMUW04aVN5R05Fa0hfbkRVemNsUFp6TksyWGpQWFZkV3h2b2VLUllLa2RYNHBTSHNNV05fVkxKUC1pRUgwc0ZpS2tfeWViSzhXVi1qeXF0MWd3?oc=5",
+      "date": "2025-05-26T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pekhubela solar"
+    },
+    {
+      "title": "बीकानेर में बनेगा दुनिया का सबसे बड़ा सोलर पार्क, पीएम मोदी ने किया था जयपुर में शिलान्यास - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd1p0RlhGV3B2V0xwSG9VemIzc0cyaXRTYmdPOFVmd2lLRzVmUUdkTGJ3VHFyenEyaGxqc2xqc3FZeEM1dmFvNmp3bG5rVlZWSWw2SHFKSldtQ2QwZTlXWmVhU3NxWEVwTlhlQVhhdUpMVVMzVktOa3lKMmNlMlZuQjBuUEZHS1BpY200M3AxWldfRktDZU9YeDVYMjNoQ1k5RVZSaVNXeWU4Zy1BeVdSVVhFd1RQaUFWeGZQQ2UtWExvSEYxeUczZUFCdmdCZ0d6N01B0gHYAUFVX3lxTE4tOXo2Q2VCcWhkR2JIcVA0alNSZTZGV2JuTldwRzAzNk1JZzdvVjQtTXN2QklhOVFDeWxjNkt4SmZYNUpFR25lNlAzZkhqTU0xdlFXSlRWeU8zeEl0emI1WGhSenZUeDZLWEIyZXRMV2NVZ18tTVR1QTRnVWlmYS10czFHbHRMby1YZ0hnZE1HT0xLNE9pVkdORHdBZlhrYXlxeWJVUGFRRVU2VV9EcGpZMlpOVzZrMnozbUkybG4tN0JlbWRmS096X3FDUXlHZDFxM2JBWnBNeA?oc=5",
+      "date": "2024-12-20T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Una solar park"
+    },
+    {
+      "title": "Sukhu inaugurates 32MW solar power project at Pekhubela - The Times of India",
+      "source": "The Times of India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS0NubzdRWFFkY25RS2JoVWtqTWZiX1ZxWXVpX0xuWFZTbHVUTGdHUmZsYzloOWdyVG5aTi1qMWczSWl2YjZxbGh3bjFRWTJRa2FlQW42YWRSNEp3OUs5cEM0OVdzU3UzbktFOTF0TTRFSkpadEJfNTl3MHhXX3VJSGVLT3A0NnJtc3FWNGtUU0JsaVhtWmhOQTdmX2UweTF5TGtMcXVpYURLR25wa0tMVTdWNmxoTE82QUJLaHNLS3A4eFdNcnM4X9IBzgFBVV95cUxQY2JiUXZfX3JPTjV2UmJMRGxiU3VPUzk4b0tGNVYtZWw2SE5FQV92ZmZVb3lNWGk4UU1FSlk5TkJxZ0NEcHVmQjRWVlRhNkdXeU9yOE5SbnplZmhSVk4xVlpPMUU2Vkt0aDgzYy0wTmRVM2hBOVJubGxGM1ZkYWdDSmdQN0EwQXNhZVo5TmZoZVJwc2V1cXNycVl4VzhEV3JMTWZHczJsZUxKaG4yalQ3UnNSd0lHNi0yRWQ0cktzalNtX3c4R19mWGM1LXNVZw?oc=5",
+      "date": "2024-06-21T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pekhubela solar"
+    },
+    {
+      "title": "Himachal CM Sukhu inaugurates 32 MW Pekhubela solar power project in Una - ANI News",
+      "source": "ANI News",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV3pNZ2dZQlllRzE2Sjc1Tll5dlBlZ0hCajNub0ZYLUxJQkZGaGZtd3BiRjV2bHpzN3IyQk5LeWsyWTZ2YzBTVnpxUFo4ZzhiU2ZGMlIyVDd4MEtLSTRrVEZmRm82MmQ0c3c0VC1fZE1zODlQblpnaU9kREJfNGh6NHZ2YlZDVzc0a0N2NTlFVTJ4ZC1LWGpkU1RzM3psT0xmd1lITW9vNWMwQjlSNS1kVDJwZHNsaDZrQVgyOWEzM1loR3hJZFZLOXZjSmQ0cXdQdkdv?oc=5",
+      "date": "2024-06-20T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pekhubela solar"
+    },
+    {
+      "title": "32 MW Pekhubela Solar Project Goes Live, Boosts Himachal Pradesh’s Power Generation - The News Himachal",
+      "source": "The News Himachal",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPekx6aVRZd0paY01RVUFRbldldUpLd2VLbFlLalQ4UjJCVk1hOWVrWVpmYTJwTXU4RFhlUkVOVWtPN0tIZlZSQldZR2hPQ3Y2ZU1IVW5XRk9PY3B2WXN4eWZZMTRwWktCYUN4M3V0VzYtTElHVXV4MW5YN2sxVWs1WDZCdFBOMDFmRHppaVVzVElaazJacFJuV05Gd3hfaGtaNlJtWThKajhzRjQ5TktlRXBFSXVHLXl0UGc?oc=5",
+      "date": "2024-06-20T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pekhubela solar"
+    },
+    {
+      "title": "Pekhubela Solar Project to be commissioned in 2 months; to generate 66 mn units power a year: Sukhu - ET EnergyWorld",
+      "source": "ET EnergyWorld",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPazMxUkZlY0hIUGVBRS1EUndPa1h3ZkhKZ2FzbE81bHJaUmdNYm0xeGVVZkI5R0R4aFloWElsekRMTEU0S05XeVdtMDdfS2ZtNUJSd1Z5Q1ZsbVhqTkZibnU0QU9meWlVc1hGa1JkekkxZE40YUpTcXo1cEJTRXctR2h0eHZ6MDVvR1BGdW1yenkyMjRQUTUxcXhYZGtZdUFLODUzb2pWaFFubmM3UXVoRk5BcDF1bmZrQXF2ZXNsd2w3UXgxOU8wMjh6UTFFVU5GSVdReWtrSGoyTjNuekRXd085MXVLWWgwc3JUVzhJcU0wRlpRY0ZON21R0gH_AUFVX3lxTE9veUdhWFE4eUliaXNkVFltVUdsbUxUM251a192TEhaNXExMW01ZE84T3ZkQ0RIeWVLUUZRNGxJQ3R6eUxORWNpT21Yc2hvWWdFejE4THlPQm5Fd1ZERUhGUTZZc1ZEYkJHb0lERU54bjFQTHd1eXI2MG9rRGhaSUZpckZDMFFvQVh5ZGxhWGpEdWFGUURudTZ1MkUwYi12bWVLako0WW9MSk82Wm42NmI5V21hQTlDdXBlb1NyY3pPZ2hzQXVScWIzSkdnTEJGLWZFYUEzUjB6Z2FDbDdKdURvb3FkbW0zalhaY2NEOWdYLTZwb0dLYUVyYVl0TlhvUQ?oc=5",
+      "date": "2023-12-09T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pekhubela solar"
+    },
+    {
+      "title": "Pekhubela Solar Project: 66 Million Units Power in 2 Months - Rediff MoneyWiz",
+      "source": "Rediff MoneyWiz",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdmpjUGNILVNtejE3ck1VRVRIbGRPMVk4YVRLTVpCdWxRemtKdVVRdjZ3VnM3MUg4Sml4aGNLU1ZNVUFFSG1qMGFtODhFaTgwbVJhbVBld3VKdVNJd25lTGpHSzZsbTJwUlZlRHhEZHZYQUFEVHU0TU5mVmpaczVmWkZwTWp1cjRORU5aekswXzBKZlU4dUNldFlPZFQ1cExVNnBWdjFwT0NJR24wRkHSAbMBQVVfeXFMTnp1Q28wVlJqRjBjRHAxVEJHcnd2aWhoT3JmeEhSQkRUTGl3bm55TThuNG8yWWJEdlIycE5nc01YNWxtWUpwMGppamtGWktnTzFyY2d0VVNkOG8yWmRlUFdaUG5ILTNfNnNsS0t4YUM5b19kejh5SXNnRVV3UFdhY0tkVEdFOXhxZmJVcVNvTnRQeWxpa1hSV0t3WjVJVGo3TnNaR3dNWGFSZlVTNzRxZWZ4blU?oc=5",
+      "date": "2023-12-08T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pekhubela solar"
+    }
+  ],
   "methodology": "Google News (India) en-IN + hi-IN + a small static publisher backup. Phrase match, geo-blocklist (off-region stories dropped unless Himachal named), per-project exclude terms, URL + cross-portal title dedup. No automated sentiment — open a headline to read the source."
 }

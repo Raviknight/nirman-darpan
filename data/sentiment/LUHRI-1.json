@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11T10:02:26.545Z",
+  "updated_at": "2026-12-15T14:32:25.399Z",
   "project_id": "LUHRI-1",
   "press": {
-    "n": 0,
-    "positive": 0,
-    "neutral": 0,
+    "n": 12,
+    "positive": 2,
+    "neutral": 10,
     "concern": 0,
-    "avg_score": 0,
-    "avg_magnitude": 0
+    "avg_score": 0.075,
+    "avg_magnitude": 0.092
   },
   "youtube": {
     "n": 3,
@@ -18,12 +18,12 @@
     "avg_magnitude": 0.5
   },
   "overall": {
-    "n": 3,
-    "positive": 3,
-    "neutral": 0,
+    "n": 15,
+    "positive": 5,
+    "neutral": 10,
     "concern": 0,
-    "avg_score": 0.5,
-    "avg_magnitude": 0.5
+    "avg_score": 0.16,
+    "avg_magnitude": 0.173
   },
   "top_positive": [
     {
@@ -32,31 +32,35 @@
       "score": 0.9
     },
     {
-      "source": "youtube",
-      "title": "👍👍👍👍👍👍",
+      "source": "press",
+      "title": "केंद्र सरकार के अधीन स्थापित होने वाले चार प्रोजेक्ट हिमाचल के हो जाएंगे, हाईकोर्ट के राज्य सरकार को प्रोसेस तेज करने के आदेश - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX0ZoOXRJN2ZHOTlfM0xweEJ0RFBId2JHOXNzYzVDQkpUQ2FNRUxyWU1rRFdjYldfMjV0ZkpiMmhXTlU2bmhLdEpQbXVpSExXLTliY0dCT2s2MEZrSUNNNUVDbnVQN0pyOUtCaUoyUngtX2xzQ0F3T0FHdFFCQTNxUXhaNEpEMG8xN0c2THRwYVl5MWNzU0pzM2lUSmkxQW9NU0REVHVxUXJWNXZ3NjFkMTJRTXlPR2tHU3JscEpKU01SYzZUS3pNYUpvVUY0Z9IB0wFBVV95cUxOS1VzVTNZNzMwQVVBeXVBM25lc0dZLXdMSzk3elpKdzNfb0RYWWxGUWVuRVpxTkEtNWtTa3QwMmxmWkNjR0dRWjFnU2RXWGNHV2ZTZWQ5QlY3MkRLMHRmcVRiUzBsVlRxSktwV2tQdFREbnNkTU9XWHI2M1R0djNQMVlpOWcxYXRTbEFDakhBQ3RkOWRacnhkMHU0QnlkdEkzM0tCejBsZmpVTGZHNDNneGkwNHkwbnlQcEhCTkd4QUZ4eXR1WTBFTmNNaDJFektDbFd3?oc=5",
       "score": 0.4
     },
     {
       "source": "youtube",
-      "title": "😀😀😀oho guru ji...",
-      "score": 0.2
+      "title": "👍👍👍👍👍👍",
+      "score": 0.4
     }
   ],
   "top_concern": [
     {
-      "source": "youtube",
-      "title": "😀😀😀oho guru ji...",
-      "score": 0.2
+      "source": "press",
+      "title": "RECPDCL transfers Luhri transmission scheme SPV to EnerGrid - T&D India",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbXpXSXlEV2VOUHp1Q3JFUDBNbl9CcWdnanlzVU1TY2laeXdwZ1hJZXEzLW9yVjd2Q2w5R08xb0Y4d0ZqWnM0aHRmb2FPYmxQaGxxdzNxQ0paaEZTTmNCRlRUUGN6WEJOMExOM2YtUWZQQUdHNHJPWC1JZGNaODZtVlA4b3lqV0Z1U2FfcNIBkgFBVV95cUxPMFdPdGZrSUJnNzViTV9oODRNazFTTHRtNWptUUZPYy1ZUjJzajVMdF9QSDFwY3J1cVNMRExNLWVBcHFTV3BOUU1yV2FpYlJDZ3BQcVZ4ZEY5c1ZBTm5saEVkR1VrYmJFWHJOYURjRWFpTmR5NVI4MkJZWWFyRjV0OGZWcFBCdTNWM09pZDNQNnZxQQ?oc=5",
+      "score": -0.1
     },
     {
-      "source": "youtube",
-      "title": "👍👍👍👍👍👍",
-      "score": 0.4
+      "source": "press",
+      "title": "SJVN signs PPAs with GUVNL for 658 MW green power supply - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbG5JcDFtRkRQUUJjTVVfZnplaGthempWLXVsaEF4NmlMLWcwc2RLMGFLQzQtbk0ySHBtNzczWTlsaDUxbnMxNGxTcjhxbWxJcVhDbklIX1REZEtFdWYyV3RtZENkZkJEMWxHdVBQSllQS0dyTlB6cDVWTEM5SHpkSG02bVF5NFRlLUJUWHlMWmNMNmNSazJtUXZzM3NlY1RwbHhIbVFWaDdpWG5SeVhQOTlSOWxYR2tqeGY3aw?oc=5",
+      "score": 0
     },
     {
-      "source": "youtube",
-      "title": "Great sir👍👍👍",
-      "score": 0.9
+      "source": "press",
+      "title": "SJVN signs PPAs with GUVNL for three hydro projects in Himachal Pradesh - ET EnergyWorld",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYzBKMmFiMmhBNTlyRC1wdWo5eHBGZHBJUDdQTHI3TlhTelh3bzlLYnMydlltSkVBZ0VDMUdJc3ptTk5EbXBnbWozR0M1bXl0RWR2eFh2dkY3c1NISnpoa2J1b1VvV2IycmJMNUExNHdWSXRHTkNlOG4wcUh3WEI1UE52SThCNWE1N0xUMUxtSjAzQm9fd2tpc0ZKRWVpdExBUGdBeGU2OC12bHlUNEg0ek9mMzZmYTY5b3dmM3Y3cEUtVWFfNFpUSkJ0eUhqeFBaWlHSAdcBQVVfeXFMTmtRNDg4TFRXZi1BOEtERWR3X3FyQVRVUnJ6ZkF6U1gwcVZMMUR1Q1RwcG9VNkNHY3JQd2Z2Z0huVF9DNkhCcHpjTlNzNzg1RVplZEZJT0JTYm5oRG40d3Zkc1dvTTNqdFA3RlNsMkNENTF0cTB1eHB6OHd0LThWd3VBekNnWXJZc0FBamVYcUJFUHBUM0VCb0kxQzNRT1VOUTQ0YmJvM3hGend1Qng3ZGVxRWFyWE5OVjJ3dzJBalRyZDFWWkM0TU90R3NWWl8tRVU2b0lHd1E?oc=5",
+      "score": 0
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

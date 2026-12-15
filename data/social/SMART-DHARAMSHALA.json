@@ -1,13 +1,214 @@
 {
-  "updated_at": "2026-12-11T09:51:20.424Z",
+  "updated_at": "2026-12-15T14:31:23.757Z",
   "project_id": "SMART-DHARAMSHALA",
   "counts": {
-    "press": 0,
+    "press": 30,
     "gov": 0,
-    "en": 0,
+    "en": 30,
     "hi": 0,
-    "total": 0
+    "total": 30
   },
-  "mentions": [],
+  "mentions": [
+    {
+      "title": "Dripping Springs library celebrates four decades of community - Community Impact Newspaper",
+      "source": "Community Impact Newspaper",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQclpKclpQWmdQRm1ObTB1ZXdRR3FOenZSTVVrelpaZEVSUlEyX1FHUmxKVlNVdVVFTDkzb0wycWJoMUF1VEdzUmtzeGJubFlqMVl4QU41a2kxX2N4M2RVenppdFFGV2RjbTJ1ZEpzTlBoWWk4cDhERzI1TzQxbEhVdmtMVWxVQUlJbmgtM0pFR25zTWtGblU1OTdESng4WlMxSlRfaF9qSHk2RExrby14QUVrUFo5ajRqcUdjRm1JVEN4MGFIZ1djLTl1MHNHQQ?oc=5",
+      "date": "2026-05-20T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "Dripping Springs Community Library hits the road - Community Impact Newspaper",
+      "source": "Community Impact Newspaper",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT1BxMVFOMlJQRzlYOGJ0dk5CaDk5NGEzQ3pSQ3V6enpmdnJ2eGJrdXBwNG9sV3VhdFA4WVFsQW9KbkdORUowcU1oaDZqcmZhT3VUZ1pNX0V4dW0yN1dXeENtTDFGZjg3QnVSQ05MSmFaS1I2Zlp5clBhREhrbTdpSzIyNGhYMXU0SzE3SWtxREkweUNNVjNVbEhRb3F4MXFQcGFTYjg1MFV4SlNMa05OUTNuMC04T2VHYkdSVDNB?oc=5",
+      "date": "2026-04-24T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "Dripping Springs Community Library connects writers in spotlight series - Hays Free Press",
+      "source": "Hays Free Press",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaHp3aUFrOGZQeGhubjlLRzN5b1pxbW1XUmtkZmVsYnRReDlodTFJSXA3dFJXVF9tV3ZyanFNdHJlVmhYR1NWdmJPS0VzV19GSEp4MU40MWJjaHBlM1dsTnc5UjNhTExnMzBUUzctM2NPTGRmSloyaWtNTlZuQTdqRGJQT0lWbzhhNXpRWEtjd1gwNWxHbnM3blNrZU0yVzBWVmlueHVzY3UtcV9aMGtSSHhlWXp6UQ?oc=5",
+      "date": "2026-02-18T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "Dripping Springs Community Library raises funds for new mobile library - Community Impact",
+      "source": "Community Impact",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUGN5U0YyaXJ4QW4wMUFJWTA0Ylg3T3hfWUM1Qlk4T0tyZTdKbWdhSlhRWDhiOVhncmNGbDliLXAyUVpwUVV2dXNyZXRVNjRwak44OHBTeHdWelZ6X0FxNXV0M2FzeGFNajh5c0pfUVpWXzV3R19KSm9zYVZBM0xrelF1d0tpNlZsMWk4ZVJEMEpGWWhlTmp2dURHX3VSVEx4SjNMdU1iN0pMclJUNWlOUUROUXhFWjdhcEpFWG9VaVBJWElRZ3dveWZmT3diNkplUm5OdnlObXlMR1B4MVE?oc=5",
+      "date": "2025-11-25T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "Ethanol boost: Davangere Sugar charts ambitious expansion amid India’s biofuel push - ChiniMandi",
+      "source": "ChiniMandi",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdkxHS0hNMS1wZVJva2VLUHhKVDh6VXpyU1NvbUx3cl9HTmxaX3NvZE9Eb0xtWTRVc2xfRlZzT3Q0NnJ6SlBoT3BydVpySnJaZ2tXRUwxWmtib0ZxcGVaSXBuMG1BamVWNWc1NENkX3BINDlmQzgxMmdSQXB4eGlzZGFMSlRGcUppelhCdk9uUURyd3pzZDdTa1VYSjJRclgxNzh4VmdUdjV4ZVJfc2c?oc=5",
+      "date": "2025-09-01T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "Davangere Sugar Charts Ambitious Expansion Amid India's Biofuel Push - ANI News",
+      "source": "ANI News",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMV94b3drS1JtVEd5algyNTZMTDdkVlpfMjRiaVF1SV9ySGpuOFVOZVlNOEFkRUNpNGVKSWhnS3E1V1VSLUxuR3RyQ1BNakVRWi0xaklrdlA0Z0llODFnWTNwbE9UUUpyb2hqQTRvWVlhTHVKY0l2OEVQQUxfNHZDMnpya3Y4RXgzTk9JekhaU1ltSEYzYmhjd3NpdUQ3dnVuSWN0eE9MbE5LMEVieXIwRFVOVGNsZTAyYXRF?oc=5",
+      "date": "2025-09-01T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "Davangere Sugar Company Announces ₹149 Crore Rights Issue, Hosts Virtual Investor Meeting - scanx.trade",
+      "source": "scanx.trade",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPODRqVHNUTHA3T1gwbEd2Rm1kRV9xT1VIMUZMUF84MmxVcVVIemt2MzRhdk5WVE9oSTA3ZGI3NTJtM1FMR2tCTHphYzJha29Ka3J6MG52cm5YUE8ySGh3Z3FSblZPclVUUjFvN1hMRGVranlkd255STJiLVU1QzJlckhRNEhWOWxGdFNDMDdLVWFLeFBNTzlXU2I3NUNnRk9PVWh6VGI3RGpqS3FFdG1wZGVHVFFISXZHM1dIYnc1STJFZnJFM3RnQU1KdmlMZW5UY1RkYktVM05NWDE2TXFkRU5jdVdaeE0?oc=5",
+      "date": "2025-08-19T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "Dripping Springs Community Library looks to future - haysfreepress.com",
+      "source": "haysfreepress.com",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYXg0bldBSDFHQWpiMFh0aDRYbU9aRUJGWjAzN24wMnRuazYyNWlnNGhzV3dSaTdZTUtDUldyX2l4SHFBLWRhc2pyVjJtTUhjMGNlSDViSjh1bTAwTDJ6Mzg5RnQ5SzZvZkZPbTA3a2hxZkJIa3BiM2x3U3B1d080Ml93SlVfWlJvay1pMmlPRTFzUnE1N1U2WGxn?oc=5",
+      "date": "2025-03-26T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "Davangere’s Pre-Paid Auto Service Stuck in Limbo - newskarnataka.com",
+      "source": "newskarnataka.com",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRnBsZEJ4bGFsOVdSRmNaRDhMVXFiWHhYYXR6TzhJWjV2azhiQXctZkZ5ZWlyMnZxd0h3aGtOMll5R1BxbUxNTU9LSGJRaHZNVzBlU3VIV2l1TmtlVFZ4Y0I1S2xaZTZhUUZ5aDN1WWp4Zm5SUWxtajJzWGR6Y1BmOXppRXd4UlR4QTZRSC1vUXJnS1BacUVRemJB?oc=5",
+      "date": "2024-12-18T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "Remarks by UN DSCL/RC/HC, Imran Riza at the International Conference in Support of Lebanon’s People and Sovereignty [EN/AR] - OCHA",
+      "source": "OCHA",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYjF4OWlZMElBa3NBc1dIZ3dfamo2QTFqcjJyNGk3cWtoWjBtMnNJSzRfdVNFVHBWa1Nva1NzcUQ0UTcwUUE2MGw2ODc3OC1YbVpMZEFENTl5VVpUSXh6WVZGMnZ5MHEtMDJSWnp4VVNobTRwOWJYTDg2dldxd2JnZC03ZzlrYjJneGlGWHAzY3ZMNnVidjdqOWRtRmNaVmhpbmVna3BpT09ad0s2ejBxTEFrU191U2s3RTdOOUR2R2dTdXRxekxjOUkySmpudUYydExiZ1Z1d1BOdmthMmJQUm4wSG1EUQ?oc=5",
+      "date": "2024-10-24T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "Smart City projects nearing end: Has Doon become better? - The Times of India",
+      "source": "The Times of India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVWZONTU2d3dUdmswYUY3MmxHQTJZX3I2Sk1GN2NhZTBENnoxNDMtaklqYjg0ajd6RURtd0JTcVhxR1FkNzFRQkRXMEh2M2NVOHVBaWRKY21BM2hFQW8wQnRZeHoxTXFQNTl4cUtpTS1TOWpPQlFjZm1XeXhTSG5FN2J3eDVHRFI1c1VKN3dWODQta1FzX0pFTUdOOHlsRjUxUkwwUEE2UkJKdmNfS1loNnNCNDAzVVowWmVjcTVZVFZuU0ZUdUtqOVN30gHPAUFVX3lxTE1SZkZJczc3amVhWUZ5Uk9xYUtTNDUxTzNTTTJpd18wYnE2R0ZWTURCNVBfRmw4VVp4LU9KNVdybXJrOV9TZThPUjFzd2pSZEtKaERKQ1VsNW9Wc3N6aFBDNHpESndUS0xSdUw3eGpWVXJ4bS01eTlpS0hqOW0wNjI0VHlxQm9URHpLY25lRjcyNkh6aHBNLVR6RmFRV003RWVhQjNhbjdtZ3JUU0JBLThZTzVRMzdVMmdDcVQxMnRabjc3bzFmRjI0c0J3YmRycw?oc=5",
+      "date": "2024-08-11T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "Find out why Dripping Springs is getting a new library - Community Impact",
+      "source": "Community Impact",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcmdxbFlTUHVzanltdVp5S1JxOC13TVI0Q09GRzVTWFR5Q0dpYlhvRVFweFhURlJ4NG1aWGJ6Z0VwNm1JY0ZDWGp4Q0Y0eVhwV1UzUXl1bGZHWC04S0p2bnI2bTFBLWxfcXVxdFFfOF9FQmFLT0h1aHlQbVdWb19HdEN0WEdVenhBSHMwT2tQeVZFWFNkZ2dpLXgwLXNqUmFRZFhQSHpKMGoxTkU4OVRYY0NReHJtLWJiQUw4enI4OS1qaDVWTXRV?oc=5",
+      "date": "2024-05-13T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "Dripping Springs Community Library raises over $335,000 on Library Giving Day - Community Impact",
+      "source": "Community Impact",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeXQ0bzRNLXRSVFZYbllsUXJNOERmU3h5SWd3cmJZa1NsRTlwSk5zb2t0MWkwTmxpU0ZhOTNORmNCdHNEU3RFejVDUnBIUFVlMVFGWTZvcGpUUFlzLUV6T253Z3VaRFRKWDJqTGdzRjUzd0JwQ0Fia25YcmFsczdHb1ViaDI1RjZ3TFpwblZtdUptOWYyOHJPRi02R0lFN1E2bFk2SmdOX3VSanVXVjFWZ0RrZ3lNN2Ezam5QZUN6dUcwRVg2dTdLbjc2UnZrZFBFc1ZKWHhiRE4tQWdZRmxEdUVjWQ?oc=5",
+      "date": "2024-04-10T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "Colombia: 17-Year Jehovah’s Witness Authorized to Refuse Blood Transfusions - Bitter Winter",
+      "source": "Bitter Winter",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMkNTNnVSVGZFb1JYY2QwcGpUN1ExZDVtcHpuRk1kbjB4eFh0ODl0RUtYX2gwRFJ2N2RXN2dDOUFTeWo4OHY2NzlPRW5lc1RsU0R3enk2anRPZmg1NnFCQWZza3ZRWGxSd2ZZYjVXVVlWUXNSdXFyUm5PMnM3VnA4dnN4UXVXWWVHM09EcEdTZ1BGT29IR3dhTWZiRFdfemlB?oc=5",
+      "date": "2021-06-10T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "How to Create an Admin Account in the Mac Terminal - Alphr",
+      "source": "Alphr",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82eUM0RWVfQURwaEVSMW9mbWFVTkZIdFRET2NsRlFha2g4ZHV1bUkydDZxZVVhb0RPbU13Y0lVTzMycWZxX1diTlpXcE9TYVFpd1ZsWXdvVTUtTVZV?oc=5",
+      "date": "2021-05-23T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "Dehradun Smart City takes measures including Integrated Command and Control Centre, CCTVs and Lockdown passes to combat COVID-19 - pib.gov.in",
+      "source": "pib.gov.in",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RWlFUR2JlN3U1N29xNWdIUG9yZjdPOVMwdEJISHBiTThTbGNrZ19JODB5dUxjVWRvVFExZTZiaG82dDlkYU9fclBHdndxV3h5UXRielFkSDZGUDRiTzJyUnhsRHlyWFhN?oc=5",
+      "date": "2020-05-11T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "Iba-1-/CD68+ microglia are a prominent feature of age-associated deep subcortical white matter lesions - PLOS",
+      "source": "PLOS",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZV9OMWlNZFJlejBoYTNPSkdXeDNWcXdVZVRDRTYtZWF6bVdXdEVuVFl6aktsQS1QcEJHUW1CQ1hoNUhDMzJXTm1FUDROMXJLOEpabGQ2VVZoeUlHa3JVX251bnZGOElFV2l6VDFDNWROcFFkTzAzdWpWQVlFSTBoU2YxRGhvNlY5?oc=5",
+      "date": "2020-03-15T12:35:22.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "IIT Roorkee, Dehradun Smart City Ltd sign MoU for city's makeover - India TV News",
+      "source": "India TV News",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSVo2Mk5FNF96d3VxUWdJa3ozWkJwVU55bUFldkxHNEs5aDZSeWxLbjlWMnd5d3dLSFphZk4xNmFwWml5SmNsaUJheXVVc2tPaElMeEhad1VfYXdIYnlZTE1XdWMyTXRGV0tPTGxyTUc4OTBSclh2cHB3dVpxRjBoVFYwN0ZqaFVDSFd4d2pIMGtucnNMTGIwU1lTUmd6RFowY01DM0RzcWwyUm12LWfSAbMBQVVfeXFMTU0xaWR4TU90Z2V3d0lYT1ZTMVRqZzlxV2JXQ0xqa0V1aHhSNTlqNmtHdGhWc2lsME1jenhkZTgxa0hWSzhiQXZ0WWNLLXhrX0VCOVNhMm1nc2NUTEtkZHY1Zk9TZE00eDU5ekxLcmJoN0I2dE9oQXFiVDRrdDNxYlNvN3FTaHExcjNscVFueG56QUlNRG9MZUVMelQ5QXh4WDVteFJvS2NQVGNObHh0Mkl6MDg?oc=5",
+      "date": "2020-02-29T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "How 5000 school kids in Dehradun helped put 550 kilos of plastic waste where it belongs - Citizen Matters",
+      "source": "Citizen Matters",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTmdsdjNUWlNXX1RBcDE2QlNPYnEtZ0s3SUpVYTUzNWJENFkxNTNUelJ0b0RUV1h6NVBmZkNzX3NxdjJUQ3NOS0QtamJ3NFZRUG15azc0a3F0MC11Z2FwYU10T2xxWjFYRHdjQlcyWVFhXy1nd3R4ekNWdmhWaUJRVERvQ2VoQzJJbHh6NkhFVGltb0ZLREQwVU1R?oc=5",
+      "date": "2019-10-25T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "List User Accounts on Mac from Command Line - OS X Daily",
+      "source": "OS X Daily",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56QnNHSFYtTnF6aVB0cEZNXzAyeVFIc1FpYS1QVUNpV2U4cXc4OWtldzVRYWtVZlNLZUkyX2YwUTRobklIUE90bWI1WXZFcnF0TmZGejFLZHJKZWRVOWs0bzZoUHBtTDRIaVNyUnhEMzFkWUNHZllr?oc=5",
+      "date": "2016-07-05T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    }
+  ],
   "methodology": "Google News (India) en-IN + hi-IN + a small static publisher backup. Phrase match, geo-blocklist (off-region stories dropped unless Himachal named), per-project exclude terms, URL + cross-portal title dedup. No automated sentiment — open a headline to read the source."
 }

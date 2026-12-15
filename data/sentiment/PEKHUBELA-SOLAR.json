@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11T10:02:31.073Z",
+  "updated_at": "2026-12-15T14:33:18.501Z",
   "project_id": "PEKHUBELA-SOLAR",
   "press": {
-    "n": 0,
-    "positive": 0,
-    "neutral": 0,
-    "concern": 0,
+    "n": 7,
+    "positive": 1,
+    "neutral": 5,
+    "concern": 1,
     "avg_score": 0,
-    "avg_magnitude": 0
+    "avg_magnitude": 0.171
   },
   "youtube": {
     "n": 4,
@@ -18,12 +18,12 @@
     "avg_magnitude": 0.4
   },
   "overall": {
-    "n": 4,
-    "positive": 4,
-    "neutral": 0,
-    "concern": 0,
-    "avg_score": 0.4,
-    "avg_magnitude": 0.4
+    "n": 11,
+    "positive": 5,
+    "neutral": 5,
+    "concern": 1,
+    "avg_score": 0.145,
+    "avg_magnitude": 0.255
   },
   "top_positive": [
     {
@@ -32,31 +32,35 @@
       "score": 0.9
     },
     {
-      "source": "youtube",
-      "title": "🎉🎉🎉🎉",
-      "score": 0.3
+      "source": "press",
+      "title": "बीकानेर में बनेगा दुनिया का सबसे बड़ा सोलर पार्क, पीएम मोदी ने किया था जयपुर में शिलान्यास - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd1p0RlhGV3B2V0xwSG9VemIzc0cyaXRTYmdPOFVmd2lLRzVmUUdkTGJ3VHFyenEyaGxqc2xqc3FZeEM1dmFvNmp3bG5rVlZWSWw2SHFKSldtQ2QwZTlXWmVhU3NxWEVwTlhlQVhhdUpMVVMzVktOa3lKMmNlMlZuQjBuUEZHS1BpY200M3AxWldfRktDZU9YeDVYMjNoQ1k5RVZSaVNXeWU4Zy1BeVdSVVhFd1RQaUFWeGZQQ2UtWExvSEYxeUczZUFCdmdCZ0d6N01B0gHYAUFVX3lxTE4tOXo2Q2VCcWhkR2JIcVA0alNSZTZGV2JuTldwRzAzNk1JZzdvVjQtTXN2QklhOVFDeWxjNkt4SmZYNUpFR25lNlAzZkhqTU0xdlFXSlRWeU8zeEl0emI1WGhSenZUeDZLWEIyZXRMV2NVZ18tTVR1QTRnVWlmYS10czFHbHRMby1YZ0hnZE1HT0xLNE9pVkdORHdBZlhrYXlxeWJVUGFRRVU2VV9EcGpZMlpOVzZrMnozbUkybG4tN0JlbWRmS096X3FDUXlHZDFxM2JBWnBNeA?oc=5",
+      "score": 0.6
     },
     {
       "source": "youtube",
-      "title": "🎉🎉",
-      "score": 0.2
+      "title": "🎉🎉🎉🎉",
+      "score": 0.3
     }
   ],
   "top_concern": [
     {
-      "source": "youtube",
-      "title": "🎉🎉",
-      "score": 0.2
+      "source": "press",
+      "title": "Pressure from seniors over solar power project drove Himachal chief engineer to suicide: CBI - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRjUySXIxcmlHSXh4Y3FHejVHcVlfUDl6bjM1QlVkSVl5VEotTXFiSGJ4TFZjLVozdkNYaGVjdUZhVGxGTWpsUWN5bnAtdFhrVW1fMkNtTExOaFd6WFdTdVZLUXBnMnROSUFvalV4dmxWM2pBT1RuS1lmdWxJN0UyZFZjcjFfdG1GejBLa1NtV3hJVVNwLXh0LWlPMWFWQjZxZUpLTFFOM21Jb042dDFraHY4U1A3Ump1amVDdnhicnBJUUtVNzQ2U25wdlplVGtsaExyaEF0aDVSdHVia2Myd3puMDctMXRfckdRT0hPMS1GQTBNTXBhZm95NEFvUdIBgwJBVV95cUxOaE4wa1ZqLVkzREhRQTB5ZWx2V090blpLLWNJWVFta21BWDRWSG9Eb19DTDdGTXdWWE9QLWJYWUx0b1Y4LTlSZWszVnd2Uks1OWo1aGE1X0hoaWlZM0xwbUNlbjBfX2ZobE9mbzJid1FMLXVZOUFKdkRJZjg0YVNhN3kxZk55Qjd6VDBxaC12eU5tRTFUX0tHR1doYVpjZ0hNSXA0TmVQUUpQaWUwYjB0Ri1GYS1EanZyRG9wQVdkRHg2XzFEc2R2MmI1dmtwaWlOUmQyaWQyd0JDNUs2WnZXeHE2WVRpYjhELUJCbDhvOEx6ZnhEY2ZWRXFJSnRwNWlpa3hB?oc=5",
+      "score": -0.6
     },
     {
-      "source": "youtube",
-      "title": "🎉🎉",
-      "score": 0.2
+      "source": "press",
+      "title": "32 MW Pekhubela Solar Project Goes Live, Boosts Himachal Pradesh’s Power Generation - The News Himachal",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPekx6aVRZd0paY01RVUFRbldldUpLd2VLbFlLalQ4UjJCVk1hOWVrWVpmYTJwTXU4RFhlUkVOVWtPN0tIZlZSQldZR2hPQ3Y2ZU1IVW5XRk9PY3B2WXN4eWZZMTRwWktCYUN4M3V0VzYtTElHVXV4MW5YN2sxVWs1WDZCdFBOMDFmRHppaVVzVElaazJacFJuV05Gd3hfaGtaNlJtWThKajhzRjQ5TktlRXBFSXVHLXl0UGc?oc=5",
+      "score": 0
     },
     {
-      "source": "youtube",
-      "title": "🎉🎉🎉🎉",
-      "score": 0.3
+      "source": "press",
+      "title": "Pekhubela solar power project may hold key to death: Una MLA - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHlyaTZMZGdubHBKVzVQSDdRclRPYkpQczBUZG1Ob1YtSXF4c3VEdTZLR1p1ZFZXNzhXS2NCSTBvUUhXUXMtZVJWX1p3dndMTV9xaVo0LUFmUG5jbURPSEJlMWFmR05wOXdtaTN3LWVISkJTd0ZIVE5aTXpGaWtOZWxTOE40LUhuZG9DLXpfM1B6WWtMbWRNRC0zZVFNb2J2Rm9WZVVB0gGqAUFVX3lxTE9CdnlTS0thMFBERlNNMHJPX2dSQmFyT1VKUmFXR2stOVRudUpTLXVpSU54bG9CM1RtclJsUXlHRmNLeFBMQkcyVWxjbHlqVS1HRG5Ib0xielJMUW04aVN5R05Fa0hfbkRVemNsUFp6TksyWGpQWFZkV3h2b2VLUllLa2RYNHBTSHNNV05fVkxKUC1pRUgwc0ZpS2tfeWViSzhXVi1qeXF0MWd3?oc=5",
+      "score": 0
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

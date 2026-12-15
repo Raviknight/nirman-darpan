@@ -1,31 +1,64 @@
 {
-  "updated_at": "2026-12-11T10:02:31.035Z",
+  "updated_at": "2026-12-15T14:33:15.742Z",
   "project_id": "SML-WATER",
   "press": {
-    "n": 0,
-    "positive": 0,
-    "neutral": 0,
-    "concern": 0,
-    "avg_score": 0,
-    "avg_magnitude": 0
+    "n": 11,
+    "positive": 1,
+    "neutral": 6,
+    "concern": 4,
+    "avg_score": -0.145,
+    "avg_magnitude": 0.2
   },
   "youtube": {
-    "n": 0,
-    "positive": 0,
-    "neutral": 0,
-    "concern": 0,
-    "avg_score": 0,
-    "avg_magnitude": 0
+    "n": 12,
+    "positive": 5,
+    "neutral": 3,
+    "concern": 4,
+    "avg_score": 0.1,
+    "avg_magnitude": 0.65
   },
   "overall": {
-    "n": 0,
-    "positive": 0,
-    "neutral": 0,
-    "concern": 0,
-    "avg_score": 0,
-    "avg_magnitude": 0
+    "n": 23,
+    "positive": 6,
+    "neutral": 9,
+    "concern": 8,
+    "avg_score": -0.017,
+    "avg_magnitude": 0.435
   },
-  "top_positive": [],
-  "top_concern": [],
+  "top_positive": [
+    {
+      "source": "youtube",
+      "title": "Very informative  … should put more documentaries on water restoration and conversation and also drainage system of delh",
+      "score": 0.8
+    },
+    {
+      "source": "youtube",
+      "title": "Very Well Researched 💯",
+      "score": 0.8
+    },
+    {
+      "source": "youtube",
+      "title": "Best way to show reverence to the river is to help those affected reverse the damage because that is who we are",
+      "score": 0.5
+    }
+  ],
+  "top_concern": [
+    {
+      "source": "youtube",
+      "title": "If people can't help themselves no one can, Drains and Open Nallas can't function as garbage dump stations for the local",
+      "score": -0.8
+    },
+    {
+      "source": "press",
+      "title": "Technical error behind inflated Water Bills: Shimla Jal Prabandhan Nigam accepts - The News Himachal",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMF9sTnB5eW02WXFxcHVxYVRiWEpsSW1NY2ViZ2I0MUw2eEYzRjZpRTNWZUxiNlRsT1VpdkVEdU1MamtyekdCMnNFaTR4LW01YlVTaHRkS0plRnJ0WE45bFN2OWRaX2tqOGRQUTl4VEtZeEdPbngxTGx1cTNGOXdid2JFRFdzeHZyYzQzRnlsMGZkVUxlNUNNMDJmQlQ0RnREN3l5OE5vc2hMZ0drWC1NMFJrVGhSSVU?oc=5",
+      "score": -0.6
+    },
+    {
+      "source": "youtube",
+      "title": "Sri Yamunaji is not happy. too much pollution and also sand mafia. Sri Yamuna is worshippable and should be respected",
+      "score": -0.5
+    }
+  ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."
 }

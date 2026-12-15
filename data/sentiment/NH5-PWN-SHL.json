@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11T10:02:25.390Z",
+  "updated_at": "2026-12-15T14:32:12.867Z",
   "project_id": "NH5-PWN-SHL",
   "press": {
-    "n": 0,
-    "positive": 0,
-    "neutral": 0,
-    "concern": 0,
+    "n": 14,
+    "positive": 6,
+    "neutral": 4,
+    "concern": 4,
     "avg_score": 0,
-    "avg_magnitude": 0
+    "avg_magnitude": 0.3
   },
   "youtube": {
     "n": 5,
@@ -18,12 +18,12 @@
     "avg_magnitude": 0.56
   },
   "overall": {
-    "n": 5,
-    "positive": 3,
-    "neutral": 1,
-    "concern": 1,
-    "avg_score": 0.12,
-    "avg_magnitude": 0.56
+    "n": 19,
+    "positive": 9,
+    "neutral": 5,
+    "concern": 5,
+    "avg_score": 0.032,
+    "avg_magnitude": 0.368
   },
   "top_positive": [
     {
@@ -32,14 +32,16 @@
       "score": 0.8
     },
     {
-      "source": "youtube",
-      "title": "Parwanoo -shimla mein Shalaghat khan se aayega ?",
-      "score": 0.3
+      "source": "press",
+      "title": "इस शहर की ट्रैफिक समस्या को खत्म करेगा 27 KM का फोरलेन, बनेंगी 13 KM लंबी सुरंगें, चंडीगढ़ से होगा कनेक्ट - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYWxRdGgxTXYwdUQ2TUhwbWlCQU1pVVVjaUpzcmluSnpldVFSM05oQXZuZ19yaW0yU2VVQkxlSktiQnJEVjB0VnpkZldyZ0RhMklnS094aWF2dlJPN1A5Q2dWWlh5TFRSampmbGZvQmVERy1iZVVxMUdwR0c0cTRiLXdCVGpIaldkQXFtLWh4alZIZk8yOHNyMUpka3FzYUtIeUtmOU9mRy1lSlZBZHYtLUZDZEtZRU1rVDFWaWoyemhmeVRsSzNwZzc0LWtfNzlWbS1uM9IB2gFBVV95cUxOYVlDS0pFdXloT1htbFpUZDlsU1dHYVFPS1ozc0JCcnJzVE44R05DdXJJMVROU0V0dVhwYnJCYUowUERDOXVndW1oTmhVV0xkTFBMcUh2Tk5ITWZvbGVGbkRWU3lvaTRLRWNtbzZFaEZNTEhCZkJ4RUNMY2ozRV9tdUpFSk5MbHJwdzI2V05CLVozRnJOSWZWZklna1NXeG52QTg3ZmZsWnRDbVZ5ZE1JM2M4RlQyZmtKemtRTkhqNGptRC13Zm93UnRIQ2RjYnJWT0FoaXVWVGg4dw?oc=5",
+      "score": 0.5
     },
     {
-      "source": "youtube",
-      "title": "It's khaithloghat",
-      "score": 0.2
+      "source": "press",
+      "title": "Kaithlighat-Dhalli Four Lane: 4800 करोड़ रुपये खर्चा, 15KM और 1 घंटे की बचत, कटने से बचेंगे 22500 पेड़ - News18 Hindi",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPV25yR2FDSXJhOUlzTFZxQmpEVEx6NHlnRmd6LUtpOC1SMFZ0c3FrY0twVWloY2tBdDRDN0dIZFRrZGc0ZFhtSmtoOWVzTTUxYnVYVXZCRWdaaWF1Mk9oM1V2VFRWRm1RN3pOeHI0UmY1QndVOER6THdhLThLREIwUG9vaWhXcVd1QWpPMnJFZ1lGZDkyaVpyT2kxRXBKUVRMOEpsaGJzd3pvTjNyYzRuQ1BlUkQ3QWdKb3JqbzlNU3FHak51dlRRZHluZ0dkTFI5aVNGeVNlVWhONEE3dmVOT05zRU8yRDBfV3M0aFZPWENGWExabkVsNVdoeHRZRnhqRWFrWWcwMktTbHk00gGSAkFVX3lxTFBVRTBzc0ZFNFBLazYxbDNCQy05dEI4MEVYTVNSMXJtZDNIZ1FKa3lTTWgzbnFTUHBJQkJHVXgyQ05QZWpZdmJmbnZLNjJKemp0cHNkblJoN0FBRjJrUjU1UHZxdm9qY01uNkN6R003NXg5QkZ5Y09EeEJTajJCRWFxQWJQeWJmZXZxZjBQQ3ZJUjVJenBtNDV0bkZvRktGcmZCb3BjM3RTX25JT2hURDBybzhvejJnMU0yMURDRVQ5Snk5bGtSa3NjOEFKTmNMUUlaRWZYaU84aHc0elQ0WnFWbmJNNE9BMUpZM0o2ek1QTTViQ2xkeEZXTF9tQUgwd3JDTEdJaDI0RHZmMG9JTHVMcnc?oc=5",
+      "score": 0.4
     }
   ],
   "top_concern": [
@@ -49,14 +51,16 @@
       "score": -0.7
     },
     {
-      "source": "youtube",
-      "title": "Maza aa ra hr naa....\nJab tandav hoga to sab beh jana ye❤",
-      "score": 0
+      "source": "press",
+      "title": "Shimla orchardist suffered Rs 40 lakh loss due to NH-5 four-lane work - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbl9IVWhERldmUnFvTUFXMXpKRDNVcFpWT1Q5RDZjTnRsVHR0bm5feWVqdjl4eWJaQjBzUTlWS3hobWtGN2RKYVV2aFpmYm50YjJEYVR6YWp0aGtFYVA3RnJRaEI5Wm54NEZpRVEyVFZLdkExOXkwcWVFalpsbkxoR3kxYVhUWm50NGNnZE9qS2lVaE5rUzY0Uk1NZ0RKY2ZzMWJaUENFc1hxaTNW0gGzAUFVX3lxTE8wUmlsc2EzRjEzeHVnYXJXN0hfUFV2dmpsbVFid0FvN2ktMHpTRENKWUdEUWVnaTZIakRjcVhjczZGUFFVSmRuYTBPRVp0Y0RoQ3phT1lJNE1iZTByQU9TdWJ1TDJucjZubEpXbXVPeEJzSmVyOVNUM3BRV1l0MDV4cElBNkIxdERFXzR1Yi01cVBkTXlOUkUzTzY4NllsX1Q0cm1PaU5FS0FIM1d1cUFsZWFr?oc=5",
+      "score": -0.6
     },
     {
-      "source": "youtube",
-      "title": "It's khaithloghat",
-      "score": 0.2
+      "source": "press",
+      "title": "Landslide at Shimla in 2025 an 'act of god', NHAI tells NGT, rejecting compensation claim - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNHo2bDBRdUc1MnV6NkNxZ0JnOVBfX2hvYTFOUlVRa1pGVmlfM3NmYUF4UFlsaUIxbmRId3AwcDlqLUtPZWtteWQ4dUcwaG5UdS00TGU4UW1SbXlycEJYbm5DNHdJQjJKb0FiWEpXSWxLdHN2emNzTFp2dXpYaFdFdVJhWWpvcmt6dTZxNXVyd3VKXzNLZ2pGS2JWOUtpM2Q5LU1jeGpkTzktaUh3TTRXUXNWbVVIMU9uaGtQTWNwT3RVbV9IQjFSUXFuQmY0dWFKZGfSAd8BQVVfeXFMTmd2c0NHT2YyRFl0bHFuRUZXeU5rRGtBdzQ2cDBqeGVZWnBLaEF1V0ZhS0hOdFBPaG12NmVJdlJjeDMza20yOEN5dG91QUpBV19jcWxaOFZjTHpJeDR3U2ZhM29IRlpIcHV6SHMtUjc3UVl0LXA4MmgxZXlpcXhxeUZfemhlVHlyYlFyd05IN2ZxbjVVZUpURFNOZ21FSGQxbV9qMkRYM0F5T3lFQXEwcUo4SGxIeXZXRjNiYXE0Mi1KSTlZaTJoSjVmWGZzLTR1NGVZNVEzUG5RYjFRb2FRVQ?oc=5",
+      "score": -0.5
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

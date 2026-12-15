@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:02:28.016Z",
+  "updated_at": "2026-12-15T14:32:36.001Z",
   "project_id": "ATAL-TUNNEL",
   "press": {
     "n": 0,
@@ -10,20 +10,20 @@
     "avg_magnitude": 0
   },
   "youtube": {
-    "n": 14,
-    "positive": 11,
-    "neutral": 3,
+    "n": 20,
+    "positive": 15,
+    "neutral": 5,
     "concern": 0,
-    "avg_score": 0.557,
-    "avg_magnitude": 1.071
+    "avg_score": 0.42,
+    "avg_magnitude": 0.795
   },
   "overall": {
-    "n": 14,
-    "positive": 11,
-    "neutral": 3,
+    "n": 20,
+    "positive": 15,
+    "neutral": 5,
     "concern": 0,
-    "avg_score": 0.557,
-    "avg_magnitude": 1.071
+    "avg_score": 0.42,
+    "avg_magnitude": 0.795
   },
   "top_positive": [
     {
@@ -38,7 +38,7 @@
     },
     {
       "source": "youtube",
-      "title": "Love this video.very informative.",
+      "title": "your voice nd the way you explain are amazing",
       "score": 0.9
     }
   ],

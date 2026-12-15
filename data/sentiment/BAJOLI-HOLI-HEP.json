@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11T10:02:31.073Z",
+  "updated_at": "2026-12-15T14:33:17.743Z",
   "project_id": "BAJOLI-HOLI-HEP",
   "press": {
-    "n": 0,
-    "positive": 0,
-    "neutral": 0,
-    "concern": 0,
+    "n": 13,
+    "positive": 2,
+    "neutral": 9,
+    "concern": 2,
     "avg_score": 0,
-    "avg_magnitude": 0
+    "avg_magnitude": 0.092
   },
   "youtube": {
     "n": 8,
@@ -18,12 +18,12 @@
     "avg_magnitude": 0.65
   },
   "overall": {
-    "n": 8,
-    "positive": 4,
-    "neutral": 2,
-    "concern": 2,
-    "avg_score": 0.275,
-    "avg_magnitude": 0.65
+    "n": 21,
+    "positive": 6,
+    "neutral": 11,
+    "concern": 4,
+    "avg_score": 0.105,
+    "avg_magnitude": 0.305
   },
   "top_positive": [
     {
@@ -33,12 +33,12 @@
     },
     {
       "source": "youtube",
-      "title": "Aapke channl sasbcribe krne ko varsha jariyal danser ne bola h.good job",
+      "title": "Super videos 👌👌👌👌",
       "score": 0.9
     },
     {
       "source": "youtube",
-      "title": "Super videos 👌👌👌👌",
+      "title": "Aapke channl sasbcribe krne ko varsha jariyal danser ne bola h.good job",
       "score": 0.9
     }
   ],
@@ -54,9 +54,10 @@
       "score": -0.2
     },
     {
-      "source": "youtube",
-      "title": "Please take the road to bhara bangal also,",
-      "score": -0.1
+      "source": "press",
+      "title": "In Chamba, a village cracks under shadow of another hydro tunnel - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdlRPSWR3ZmlKRDhabHhkZVd0WHhrZFBTdExCaWc1RGI5eEVtMklKS0JhVzZ6a1dtR3Z6SWlHVG5FZG5wYVl3TXJKU1Z5WVZKRzNrNmRXR3FFNnNIZzgzNlpzYnl1V0p6SE1XU1NPZW52WDJuTVR5VmFFaTdSVmlwZDh3eXFKbnJ3VmUtQUswNkJwTFM3UWs2TUpzVDhmUGtWNmxseFUyZEwtV3RnSzZjWXNOMnItc21WMFFlQkp1cXlnSkRWZ3JTYnZn0gHPAUFVX3lxTE5Yb2ZzUFpnVURtcHhTSDZDTlNxeEVlck1PM0lCaVBxNlBma3dIU3lkVnVDSzhkWi1Wd21RWHZGYnFKTGxBcXU2dkZQblRQSzVKTWZJUTEzQnduRm5YMWI2LWk2LUdOT3pXLWRTaEVYWmg0OVpJYXRoYVloZ000eDQtc21EWHhrWlZRU2F0VE1GZWNJNU91anMyTVRsRUJpYW1reXQ0RUhSeGZjUVdzMmQ0cVM2N2c5RmtqR3g3clBrUE95VmZTbENqWHBVMEJ3Yw?oc=5",
+      "score": -0.2
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

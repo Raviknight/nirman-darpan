@@ -1,13 +1,204 @@
 {
-  "updated_at": "2026-12-11T09:31:57.651Z",
+  "updated_at": "2026-12-15T14:30:36.284Z",
   "project_id": "NH5-PWN-SHL",
   "counts": {
-    "press": 0,
+    "press": 19,
     "gov": 0,
-    "en": 0,
-    "hi": 0,
-    "total": 0
+    "en": 10,
+    "hi": 9,
+    "total": 19
   },
-  "mentions": [],
+  "mentions": [
+    {
+      "title": "NHAI to Survey 500 Houses Before Resuming Shimla Twin Tunnel Work - The News Himachal",
+      "source": "The News Himachal",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLU1yWW12RmlmY3NNMFNxbzhibV9iZUhZV09pM0FQeVJEU21SQU9wRk5BSkFwbFBrcGZING9Ra25rS1FiOS1HaWEwV19qdi1jYzFpTXJzaGxVbm9ZajRMTEI0c19BYUt1Ni1RSi1jMVVMM1dYbC1EZmI0ZUg2QXh3UW1WNkhHTXQ5dk5ueURHMzFfenBkbHRXOE1hZU4zN1Y4TExlcw?oc=5",
+      "date": "2026-10-10T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Kaithlighat Dhalli"
+    },
+    {
+      "title": "बालाघाट चावल कांड : दिल्ली-भोपाल की दौड़ बेअसर, अब भाई की गिरफ्तारी से सियासी साख पर संकट - Nai Dunia",
+      "source": "Nai Dunia",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcm1VczJYUjdHVnFNSmstYmRxVnlUa1E5d3JFVWI1Tm9yeVAwOVVjamxsT3Y3OWM3Vzc1bVJfOVZQLVk2WXBuWlB3YUk3MmNDQWxEbnpGc1ZEYlYyMElNSUdEQ3VZZkxRRm4tQXh6QmtzMEpCVy1TeUxGWEtfMl8wUHAybDFEYmZpcnlFTlVWOVh5MUdVS2Jmd2tIaktfam1maWQyYWptcEF2U19rQVhiQVhLMjE4YnRB?oc=5",
+      "date": "2026-09-22T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Kaithlighat Dhalli"
+    },
+    {
+      "title": "इस शहर की ट्रैफिक समस्या को खत्म करेगा 27 KM का फोरलेन, बनेंगी 13 KM लंबी सुरंगें, चंडीगढ़ से होगा कनेक्ट - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYWxRdGgxTXYwdUQ2TUhwbWlCQU1pVVVjaUpzcmluSnpldVFSM05oQXZuZ19yaW0yU2VVQkxlSktiQnJEVjB0VnpkZldyZ0RhMklnS094aWF2dlJPN1A5Q2dWWlh5TFRSampmbGZvQmVERy1iZVVxMUdwR0c0cTRiLXdCVGpIaldkQXFtLWh4alZIZk8yOHNyMUpka3FzYUtIeUtmOU9mRy1lSlZBZHYtLUZDZEtZRU1rVDFWaWoyemhmeVRsSzNwZzc0LWtfNzlWbS1uM9IB2gFBVV95cUxOYVlDS0pFdXloT1htbFpUZDlsU1dHYVFPS1ozc0JCcnJzVE44R05DdXJJMVROU0V0dVhwYnJCYUowUERDOXVndW1oTmhVV0xkTFBMcUh2Tk5ITWZvbGVGbkRWU3lvaTRLRWNtbzZFaEZNTEhCZkJ4RUNMY2ozRV9tdUpFSk5MbHJwdzI2V05CLVozRnJOSWZWZklna1NXeG52QTg3ZmZsWnRDbVZ5ZE1JM2M4RlQyZmtKemtRTkhqNGptRC13Zm93UnRIQ2RjYnJWT0FoaXVWVGg4dw?oc=5",
+      "date": "2026-09-08T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Kaithlighat Dhalli"
+    },
+    {
+      "title": "Landslide at Shimla in 2025 an 'act of god', NHAI tells NGT, rejecting compensation claim - The New Indian Express",
+      "source": "The New Indian Express",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNHo2bDBRdUc1MnV6NkNxZ0JnOVBfX2hvYTFOUlVRa1pGVmlfM3NmYUF4UFlsaUIxbmRId3AwcDlqLUtPZWtteWQ4dUcwaG5UdS00TGU4UW1SbXlycEJYbm5DNHdJQjJKb0FiWEpXSWxLdHN2emNzTFp2dXpYaFdFdVJhWWpvcmt6dTZxNXVyd3VKXzNLZ2pGS2JWOUtpM2Q5LU1jeGpkTzktaUh3TTRXUXNWbVVIMU9uaGtQTWNwT3RVbV9IQjFSUXFuQmY0dWFKZGfSAd8BQVVfeXFMTmd2c0NHT2YyRFl0bHFuRUZXeU5rRGtBdzQ2cDBqeGVZWnBLaEF1V0ZhS0hOdFBPaG12NmVJdlJjeDMza20yOEN5dG91QUpBV19jcWxaOFZjTHpJeDR3U2ZhM29IRlpIcHV6SHMtUjc3UVl0LXA4MmgxZXlpcXhxeUZfemhlVHlyYlFyd05IN2ZxbjVVZUpURFNOZ21FSGQxbV9qMkRYM0F5T3lFQXEwcUo4SGxIeXZXRjNiYXE0Mi1KSTlZaTJoSjVmWGZzLTR1NGVZNVEzUG5RYjFRb2FRVQ?oc=5",
+      "date": "2026-05-22T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Kaithlighat Dhalli"
+    },
+    {
+      "title": "Shimla landslide that damaged apple orchards was ‘act of God’, NHAI tells National Green Tribunal - The Indian Express",
+      "source": "The Indian Express",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMmZzYS1nZ2FOUmxEVjFRUEYxWUMtYl9zcGtPUHh4eWFJcktLX0V0eEVFMXU0bHRUb3BFUFJpTkpCNklVVzlsMEl1NVNDa0ZQdFM4VGpDV002dzdPQWRHZ3lhdnpoTlhIWGFTdlNXbTUtZUFJcTZFVGludmNDcmFneUNLd3dOOG9hRGQyd1NnTU93V0ZnSUpHbFhKWFpNS05xcnJUetIBqwFBVV95cUxNeFI1aU04V0Z5QU5zZTdEMlpWTm8wd3hLQzlHVjhGcjMwTnV1V2VMenNRelZBY3JrQTBLUjlONWltanE2OXViUzBfWU1JU1pMRFluSU4xUWlGUWFPWklXM0R5d2ptTzFzcnBXSG9YWHF1dWlJVGNMQzIzcy0wZHZsZ1lDVjJseWQ3TjVBanpnM0pYYlBoaWRwaGhSaVZmSk92b1RnZkMyaEUyRUk?oc=5",
+      "date": "2026-05-21T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Kaithlighat Dhalli"
+    },
+    {
+      "title": "Shimla orchardist suffered Rs 40 lakh loss due to NH-5 four-lane work - The Indian Express",
+      "source": "The Indian Express",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbl9IVWhERldmUnFvTUFXMXpKRDNVcFpWT1Q5RDZjTnRsVHR0bm5feWVqdjl4eWJaQjBzUTlWS3hobWtGN2RKYVV2aFpmYm50YjJEYVR6YWp0aGtFYVA3RnJRaEI5Wm54NEZpRVEyVFZLdkExOXkwcWVFalpsbkxoR3kxYVhUWm50NGNnZE9qS2lVaE5rUzY0Uk1NZ0RKY2ZzMWJaUENFc1hxaTNW0gGzAUFVX3lxTE8wUmlsc2EzRjEzeHVnYXJXN0hfUFV2dmpsbVFid0FvN2ktMHpTRENKWUdEUWVnaTZIakRjcVhjczZGUFFVSmRuYTBPRVp0Y0RoQ3phT1lJNE1iZTByQU9TdWJ1TDJucjZubEpXbXVPeEJzSmVyOVNUM3BRV1l0MDV4cElBNkIxdERFXzR1Yi01cVBkTXlOUkUzTzY4NllsX1Q0cm1PaU5FS0FIM1d1cUFsZWFr?oc=5",
+      "date": "2026-05-19T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Kaithlighat Dhalli"
+    },
+    {
+      "title": "कालका–दिल्ली एक्सप्रेस रूट परिवर्तन से कई स्टेशनों पर रही रद्द - Hindustan",
+      "source": "Hindustan",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOX3JITWJOejVaY291aE9RQmprM0MyNVpCb096SEdvU1NpUV9oV2NvWkJMbDRqTUNGaTRHdU0yUU9wbmh6Y0xraWhKQzVyR3BEcEg3S3NvUjhqU2V6OENfam5BRzJsb0Q0bUgyZ0R2b094N3BUbklMZHZIUlM5ZnYwWURlbFhZWjFSeW5oOXE5RFlEVjJwcXBXd3RPcW1DSFUxYU5NUng3OWQ4RFAxUHMtMUk5bTByVTBDLWpMcUJvSFMzdVM4S01TdVBEQkdzd3N5aHZ4aUgxN01iWGptdjhVY1A4Q2trR0RaYk1qTzgyQUlubWNJajVzZGpxbThvY1VKeU1nZDZfYnEyOGvSAZACQVVfeXFMUFJJR0trMVpYeFJQRjRaRHVUcmF1OXYyNzRlemx2aVhRU2lOTmRGY0NZWXlIQVhqN3dxa18zN0RkZWYzNU8wZjR0UDRrck96VF9jbHExZWszbkZHd0N4alRFc3ZBVGFRajBpUFM2Z0M5dDFJQk9kazJxRkpXOWM2QlBjV2p2TUsyQnpGR19yRkxPMlpPaGJFdEdycXp6LWNLVHd1UldISGRUczBMSWNfQnp3NFZ3a0l2UmR6YldGdXpLRFY1bzRjVmc0SGpUODlUNG41dFpMNHdGOGVQaFktbWZ5djJDdTVOQ2cwajVua24xaUg2Tk1faHprbHhXcU1NcnRiYjl4LUFYTl9uSEx6S00?oc=5",
+      "date": "2026-01-13T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Kaithlighat Dhalli"
+    },
+    {
+      "title": "टाइम से पहले दौड़ पड़ी शताब्दी एक्सप्रेस, प्लेटफॉर्म पर धड़ाधड़ गिरे यात्री, मच गई चीख-पुकार - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUlMyV0tkQllKWHFfaC1uTUdpMlpiNFpmcjV1RlIzNEJlWUgyTm1uc0hVaFViZnNxdTg2aGwxelVseGhOeUtQajg3c0dZMEJxdEdvWTZnUzR4TDhHM3RRR1lGbm94WmJBc295YXNVWG1OR3Y1bUFvcG9CRU9YWkNGV1hxZzk0RzFyZjN3dkNoNENBVzBBemNhYUJNWElDLXhrdnNDVURWX1JwMW5SamVobl94b0JHRlR6U0R2cFZDX09JM1ZfVFdyU0dfcjZmTHdZOHR2Z0h1bFVTeEVDVGpNdWI0S0ZUelI3dWtkTlVsYjlobEozN1J5eEhpVkhhd9IBgwJBVV95cUxNMlRHZnZxb2pqX0xHMUl5SzV2aWMzZm9ELWhjQjFlYjYyN1VMZzhaUDBkbUFpbG1UaWJxX3FuSnhvN2t3YkwyQWNXVkZiUDAyUlZqdnhybFBnUkszRzhySDlzd3Bjc0txSmxFS2JpQld0Q3VBaEFsakNfOWdOTlp2OF95eDdCNEpNYjI0OGdYUGdoN2pSR3dCc1lyMzNXeV9ZazNKS0c1RXdCY3ZDN3Z0c0xsbDlxUGNNTkNuYWYtLXlvb0RUS1JWc21yRkE2djh2a1p2QmFrU2NEajJqNk11SjRsU0FueVo3cEZJMUM3bkthOVE5X0ZVZHdyRHg5OC1tdHJn?oc=5",
+      "date": "2026-01-04T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Kaithlighat Dhalli"
+    },
+    {
+      "title": "Narrow escape for girl boarding school bus as Shimla road caves in; 4-lane work halted | Hindustan Times - Hindustan Times",
+      "source": "Hindustan Times",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZHF3WDNQVF9YT2RQb193Ym9lZlJNMjg2LW40aTk0LV9wZzJYWk9Kd3VwSUt3Y2FNSVc3RVkxWDlXLW95Zl9fXzFENG81XzMwYUQ4cTFINGRtTS1uV2ZkekQzMWNzNVlMQWs3Vlh0eGpnck9RLXY4b3Jya2RNMGhoMFhmaGxxOG1FOUtGQ3lIT2EtWkpqaGpmZkRSMWlBa2JtWlBnT0lPZ1lweTBnUjByb3FxRzNKaUVCcEhqaWxXdVhVVFAwRW9tSjBmQ3JKNTRhb1JldXo1OUpkSU9VY3hTWDB0cTJqLWJVTndGVmx5LUJFUdIB9wFBVV95cUxQTTI2aU13NFlZeC1rcDRVU3lHeHBOdkpodnI2SDhfV0F1blJZQ0ZPRi1ReEVFY2NtaGlfNHp6SGxjUmFZaVRXMl9WaHk3SThjZnhMZ0kwZ1ZHdDY5akxPazA3UFlaekZBN3VYVkoxMTIyd29FdjdJVXNIYVdCdEdxdkg3MU9nOVd6Sl9wRUp3UEw3RkhFMl9WbjlYZ3JuNVVTUV9qN3pOWHRGalBET1ROUVUyUGxHZk1pcUtLazZ6MGJFNV9NS0hKQ3ZBMWMtREhwWG5adUUzWk1oTlJnMUFCQVNGd0Q5QTZJUHI2UW5VQU42V29OOS00?oc=5",
+      "date": "2025-11-23T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Kaithlighat Dhalli"
+    },
+    {
+      "title": "Kaithlighat-Dhalli Four Lane: 4800 करोड़ रुपये खर्चा, 15KM और 1 घंटे की बचत, कटने से बचेंगे 22500 पेड़ - News18 Hindi",
+      "source": "News18 Hindi",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPV25yR2FDSXJhOUlzTFZxQmpEVEx6NHlnRmd6LUtpOC1SMFZ0c3FrY0twVWloY2tBdDRDN0dIZFRrZGc0ZFhtSmtoOWVzTTUxYnVYVXZCRWdaaWF1Mk9oM1V2VFRWRm1RN3pOeHI0UmY1QndVOER6THdhLThLREIwUG9vaWhXcVd1QWpPMnJFZ1lGZDkyaVpyT2kxRXBKUVRMOEpsaGJzd3pvTjNyYzRuQ1BlUkQ3QWdKb3JqbzlNU3FHak51dlRRZHluZ0dkTFI5aVNGeVNlVWhONEE3dmVOT05zRU8yRDBfV3M0aFZPWENGWExabkVsNVdoeHRZRnhqRWFrWWcwMktTbHk00gGSAkFVX3lxTFBVRTBzc0ZFNFBLazYxbDNCQy05dEI4MEVYTVNSMXJtZDNIZ1FKa3lTTWgzbnFTUHBJQkJHVXgyQ05QZWpZdmJmbnZLNjJKemp0cHNkblJoN0FBRjJrUjU1UHZxdm9qY01uNkN6R003NXg5QkZ5Y09EeEJTajJCRWFxQWJQeWJmZXZxZjBQQ3ZJUjVJenBtNDV0bkZvRktGcmZCb3BjM3RTX25JT2hURDBybzhvejJnMU0yMURDRVQ5Snk5bGtSa3NjOEFKTmNMUUlaRWZYaU84aHc0elQ0WnFWbmJNNE9BMUpZM0o2ek1QTTViQ2xkeEZXTF9tQUgwd3JDTEdJaDI0RHZmMG9JTHVMcnc?oc=5",
+      "date": "2024-08-22T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Kaithlighat Dhalli"
+    },
+    {
+      "title": "Distance from Kaithlighat to Shimla to be reduced by 15 km: Officials - MillenniumPost",
+      "source": "MillenniumPost",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMnd0bVdWWllUOXh2UWl5X2JWNFdxTjd0VURmaWxFMnhVNWtLLVV5eGVpdmNuOU9JbjY3ZDZUZzhKaG9BZHNQR0lfSUhZdUNUQWx4UGN4UVdiWXNIcEVsZVE5cDRQU2RtWmtoZUU5UmF3a0hSdjFEVGQzWVo0QXVfczUwYkZ5MzNaTGZpWmVaOVp1NnRibjBHWjUxcmgzdHNZUnYxSTMtXzFLRFZZejMwNlpR0gG3AUFVX3lxTFAyVDA3enFUeWJucVRhdlpOd3ZkRkhpWk0wZm1RSGV0WDlUWXdrZHVnNFA4amxWYzhYM3FGbElNbHh4UVVLdGJpVFIyWEwxMlFpZHdlNDZuVVkwMEpPYVpta0lRTTVjSXN3UUxvUDBOc05yM0wxQmFOanZ3MklYNTN5VXVlME9UZ1hzX2xyb3hmWlFuMlVtT3ZZNUcxMUE1Um1sY0tocWN1eHVRV3ZDdTFDa1JDYUZHZw?oc=5",
+      "date": "2024-08-21T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Kaithlighat Dhalli"
+    },
+    {
+      "title": "Kaithlighat-Dhalli Four Lane: शिमला का सफर और होगा सुहाना, कुतुबमीनार से 3 गुना ऊंचा पिलर, 5000 पेड़ कटने स... - News18 Hindi",
+      "source": "News18 Hindi",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOLUlCbl9RUDB2akE3M3RlVnp1b3J5dGt3NlRLYXNodkQ0UUV6d3huelZyNDdTLW5HM0lnaWRTbVRiZkw3U1dqZWhWTDRWYmRkNThtb1lDcW5QZlBaTUpFWnl5TXlZaU1OR3Q4UVFWeUFhWFNWY2o4LWlQOEtnUG0zUzE2VUZnSnFEMy1VdUFmekFrNk9wdWhEZVZPem55dFE4QWNEbjZ4UnhBb2R2b3BXZGl5VVpfZ003OEFuWU9UaGRrNEpDQ3NMOUhvM0NsT044S010R2tHUkNFYmFIeXlSS3BZenZHRnAxM29DVnBtU2FXLWRoWUNzN2JmQU9XUnV6ZnlZcTVfVWhTZ1JheXNnRk9JaEt0YmxRN25YenZQMkpVVFhLbXlTZ2l2Q2FJNVZPWjJkMm9Ua9IBvAJBVV95cUxOLU5FRUZielFMV25FZ1k3YnkzWGhKcHdpd1NkSWVwZnFMR3U4dGVxUjlscVBtVVhyZW9ERjhLMGJWbXlyZVBCMWZjaEQ5RzZxS1VISkdDZy1oRTJuR1JHMWJ1ZGZkd25Hb0EwTmdkWk82dXc2Rm85Z09SNmRKR1VpYThUNkxHbTdSNTFRdERKUVllTWg2TThPRGFyQ1Q1Mk5ReDhfcVNJVzlndS14MUxLOUEyNHROMlZUNW1sdkQyRVBqeEc2ME96WEp2V2VrZC1BNTZzQ2I4emw3ZFJBUXNoZ2ZIbGxDMVY0QzBCRGs0ekFablhBcTZNY0VVTGZNbEMzTDZ1MXdaajE4ZUpMdkwzMXhZQzVGeklfZEdtOWVMREp6TWRWRkpBdmNOay05ZENieWV3ckFna0VEUWhm?oc=5",
+      "date": "2024-07-24T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Kaithlighat Dhalli"
+    },
+    {
+      "title": "Uttarkashi tunnel collapse prompts NHAI check, orders at Himachal sites - The Federal",
+      "source": "The Federal",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcW94YnVfR0pHeUVkZUd2WUV3U3VBRUlIc2l2allCMWtRUlNVdnJiLWNJdXVrbVl6UTl2WUllcTd0ZFdheC1ac0RHU2FpV1ZTWlZSNlN5aTRKSE9QSTViZnl0VGJEUVJMN2xpb1hwQnkwWE9Kd3Z5bmg3QktHOXVPZTFzTzZHR3pEOHhZLS1SaHo5ZmJFaVd0c25XMFh1blBSa0xsbFVyc19nWkRCUDMwaTdRdWstUzB3dmJ2UW0xb201cHF5MVJ1T000aEpHYVlmM3pfNzJB?oc=5",
+      "date": "2023-11-22T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "NH-5 four laning"
+    },
+    {
+      "title": "Construction of Fourlane National Highway between Kaithlighat-Dhalli Begins After Years of Delay - The News Himachal",
+      "source": "The News Himachal",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeE45aExMWHJGQVBpY1RVOXlfUWVxTG9WaEgxZGpCdmh4aUxoRnhYSnk3MzBMWVVfV1QxM0RpNlFuWVhCZnIwaHFuX3E2S3E0X2FQUFBIUHNEZkdNN3lZUkxuX2NjUTk5SjdzVUxBellmQ1F2Yl9uNHlBdmdRbF9hYXlCRzUzbWFXeTg4clFDY2RkZEJrVHRhV1VWaWFGbGZIcVhSQThSOV91VTR0Z19MQU5fUTZ3ZC1HX0EySDRuZlhjU3Q0anBrUlU5ZUFoQQ?oc=5",
+      "date": "2023-04-24T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Kaithlighat Dhalli"
+    },
+    {
+      "title": "Extradosed bridge to come up on Kaithlighat-Dhalli stretch - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObHJIUmNzeDJNNjFCcWlaTGp0LUhVU1Z4TmxKSkFZek95RUdoQjcya3F3OENTOUVIVU9YTm9iVGNxR1ptenQyWHd2THh0Rl9uVTl2RWhGU1gwQW14cE92cENRXzRaWjQybVoxZXJfTmE3TXFNQkMzMzAwQW1ZYmRGWGY3Zk5kYnZfdkF2OEVTTWdWS1dWbUdFSU9RS2xfamd6VktJOFR1d2p0MjlxS0HSAbIBQVVfeXFMT1VtNlhpR2hQSEl5VjlkU0J6RDd5aXQzY2JOTVg2aS1jRTFzTm9KOEgwZWpjLUk2a21POV84UnBNdnpMd19TYVl5SHA2dnYtcFdzWnUyUHI5MEhNbHZUbWJNM3VKbnNDS1doZndYb2tLMVV2cmNpRXM5TjVvbWVpMzRBRTRIVlRoM1FGV0p0NU1LWW81R3JzbGNzVHRTd3ZidUpPUEc0aXE3T3lPNnVyYjBnZw?oc=5",
+      "date": "2022-09-22T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Kaithlighat Dhalli"
+    },
+    {
+      "title": "कालका-दिल्ली एक्सप्रेस आज से शुरू, कोरोना काल में हो गई थी बंद - Kalka Delhi Express train started from today - Jagran",
+      "source": "Jagran",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWhuM3pNQjJwQ1B1VlQwQXVQbEs1MGYyQkpnSG9CM0N3T2J3REowU0o5WWwzYjM1X1JuVkVtNVZMcU00MThMbF9BaE5lbndQVmdNMHQ3aFpuQlVSMVY3bEQxdjFLcUNIdEczVHJQNE8zSnoyWmEwZmI1d2I4dlB0T3A5aHotbm40SHl4a1VtYXpNV21xOGNXbGFTcmpBU09fell1WlFVSmRGUFU?oc=5",
+      "date": "2022-08-18T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Kaithlighat Dhalli"
+    },
+    {
+      "title": "रेल यात्रियों के लिए अच्‍छी खबर, दिल्ली से कालका वाया पानीपत और कालका से दिल्ली वाया सहारनपुर चलेगी पैसेंजर ट्रेन - Good news for rail passengers train will run from Delhi to Kalka via Panipat and Kalka to Delhi via - Jagran",
+      "source": "Jagran",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUS1SUmRILUxLX1Z5UkhvRjNfdU4xRkRiMmNFTEs2ZG0zaVNPUWNxbXJjcFBzUXJSeUVXRXVzRExXblRhaGw4M3lHQVlvYmFIc2llMXFyS3QwZnpaM3FXeG9VYXRCVG1GUUhVRVJpMkF0MWYtbDNaczdRRVAyNW1ISndBNkFOTjBYVWp5b29FMF9ROG9IdHlzcVBranZFYmkzcXgydktoVmxzQmNyTHFta3ZvUXlZdmJqcmw3ajIyQi1STlBEX2xrVWJRQy1XU2s2akZuRHJlT3RvWURZNUVOVEo3Ty0zNHVTMy1CbUtZSlpOYS1GUUE?oc=5",
+      "date": "2022-08-17T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Kaithlighat Dhalli"
+    },
+    {
+      "title": "मेरठ से सफर करने वालों के लिए राहत की खबर, 15 और 18 अगस्त से दिल्ली के लिए दो ट्रेनों को हरी झंडी - Jagran",
+      "source": "Jagran",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSlBDMHZ0ZzcwQUU5anVRcGMzUmxHUDhyUU0za3lnYll6MWhDcU1fWUhyUzRyMHZlQVJjazA0TWhaaDRMYTNVeDZ5S2tITk8xZlpoSTM3SllSRXlCcDU3YktYaFdlZjRGaUx6eWl0R1NxYTY4bkd3emJvV2pUQWhXSDc2ZGMtZEFQNjhQemk1VFU0ZUc4T2tkdXZYZEFLeDdacVAwRUhMSkNPaVlaRld0dmVsM0l6MjBmUl9YdV94ZTJ3WS1fNGc1OWlCaDMydGxuUDZHVkR5SUFrZko3V3lDNG1R?oc=5",
+      "date": "2022-08-02T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Kaithlighat Dhalli"
+    },
+    {
+      "title": "Tender awarded for four-laning of Kaithlighat-Dhalli section - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3Nfb2lHYXUtbk9Dcko1aVBiZUZ3S2lUT19NN1pzUTBSRUw0RzB3aGdXTktoSUFkTFllOThlYlRVNnRNQmp1LUpRRVRDazVyYTJQNUVmWW9CMkNqX0JHcWQwc0c5TUFmNTFpaGdsWFhqYi1aT18zd2REdXNuY2FyVWxyZWRRYUR2X1FoRUpwa1FLVkZfTjQtbXhGOV9fS1ZCa0F3d09aYnJfU3dHX21tVtIBtAFBVV95cUxOazB2NlhrTWZndS1ORzlRUXktLUhBOHRpbDZpQ0VpLWkyTjY5OGJyRVNQOVJLWjhlejNjaGU3Tk1CeUR1OW0xSl81cWhVRTZDQUVnRUQzTWRyckNaM19nSXc2VG5HckhfMmdXblJNUW1IaWdndXJPZUpKZzRyclNZVGFKZjNUakJYWm9qY2xyR3l2emQzM3ZnUnk1X1VVSUJaM1hRQ1hFUmo2M21iRVh4YXl0UVQ?oc=5",
+      "date": "2022-07-14T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Kaithlighat Dhalli"
+    }
+  ],
   "methodology": "Google News (India) en-IN + hi-IN + a small static publisher backup. Phrase match, geo-blocklist (off-region stories dropped unless Himachal named), per-project exclude terms, URL + cross-portal title dedup. No automated sentiment — open a headline to read the source."
 }

@@ -1,13 +1,34 @@
 {
-  "updated_at": "2026-12-11T09:41:31.741Z",
+  "updated_at": "2026-12-15T14:30:58.554Z",
   "project_id": "JJM-HP",
   "counts": {
-    "press": 0,
+    "press": 2,
     "gov": 0,
-    "en": 0,
+    "en": 2,
     "hi": 0,
-    "total": 0
+    "total": 2
   },
-  "mentions": [],
+  "mentions": [
+    {
+      "title": "Officers skipping meetings a 'serious matter', says BJP MP Suresh Kashyap after DISHA review in Shimla - ANI News",
+      "source": "ANI News",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYjFIcHFyMXp4LVBRUWkta09pbklUVTZua2Y5dVVOd1Jmbk1pN0dPdUZOczFNM19yRWRYT1pXNGlsSnJzT0hWZDh5bWt6ZnVJZWJfTGV5UFN5V20tYUd5TEIwbExtQTBzOHZJRGRSM3hLWDR5bnUwTGkyMEhoR1p2T1UzN1ZmVlBDNTVEa1d3TUJTWXN6WnJmTGd5TmszanIzbThLQjJ5TGVpQXNFR2p2Skc4bjM1WTdzbVloSGZBZWxRelhOdDdrOFZJX1BXNXRUY2d6cEZ1akxWSTFDSUNnU1p0dERKS1FWQ3ctRkZkQkJFblhra0M00gH-AUFVX3lxTE13SHBlWWRNaFI0eVI0YnZlcUtUNDhTOHFmcUJyaHBBakRneHdrZXBQZGdxNHdlQjI1dmFHVFJudXRRRnRMV0ZWaHhVVkxSQXBLVUdsNXFwUWp6LUtoaFdCVUVEb19pY1Ayc0N6Q0tRb09rRkx1TE1ac3FnTkdsWXl3UVJaa1ZwYVk5MXdqdTREZUE5NmJvVDJzUHRKOW5oVk4tWG15NWRPeGI0WW4yYXFaOWl1SEdFWi1aZ0xKeHQzVW41aXZyX3BlRm1HTnh1TGluR2NRMVE1MWRxeHpBTi1fOGhGOC1tejF1VHFwblZCTk40c1lJQ2VsdlhhWHln?oc=5",
+      "date": "2025-11-24T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Jal Jeevan Mission Himachal Pradesh"
+    },
+    {
+      "title": "Union Minister for Jal Shakti approves 465 crore as Performance Incentive fund for 7 States under Jal Jeevan Mission - Sarkaritel.com",
+      "source": "Sarkaritel.com",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbHF5bHB2U0E1Zi05WDVTclpGSlFBcmpISTRIRnVWTmEwTU1IX3ZFMjlvekZxVlQ2V3lIRFhxVGt4QnRDZjc4S3hTaFJ1Z1JJRVRsSTVzS1lLYnlud2xha21BaFRWT3VDRHNhaDRJR2w4RUxFdVFWRF90a2FLWGN5cVpFaGxpZEhGRk9kWllhaTV4SnVhOHZBdUVGd1Juc3JnR0hMcnQ2V3Q3QjBQVC1TN3gtbnFVLXF6c3FoeDg4SmJTTTViamEydXlUSUFkOUNsVDdxMWVLdTBEd05B?oc=5",
+      "date": "2021-03-28T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Jal Jeevan Mission Himachal Pradesh"
+    }
+  ],
   "methodology": "Google News (India) en-IN + hi-IN + a small static publisher backup. Phrase match, geo-blocklist (off-region stories dropped unless Himachal named), per-project exclude terms, URL + cross-portal title dedup. No automated sentiment — open a headline to read the source."
 }

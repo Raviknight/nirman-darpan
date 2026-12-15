@@ -1,13 +1,214 @@
 {
-  "updated_at": "2026-12-11T09:50:16.233Z",
+  "updated_at": "2026-12-15T14:31:21.400Z",
   "project_id": "AIMSS-CHAMIYANA",
   "counts": {
-    "press": 0,
+    "press": 98,
     "gov": 0,
-    "en": 0,
-    "hi": 0,
-    "total": 0
+    "en": 43,
+    "hi": 55,
+    "total": 98
   },
-  "mentions": [],
+  "mentions": [
+    {
+      "title": "हिमाचल के इस सबसे बड़े अस्पताल में 22 दिसंबर से 8 मार्च तक शीतकालीन अवकाश, जानें कौन डॉक्टर कब रहेंगे छुट्टी पर - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNUI1R3d1NGppY3VpcXhIUHE4QnlvS25vU3F4Uy04TzktWHI5SlI2YVZKeVNhUl9aRTN1MzRhT3BFbjYwclYzblNuRUVWbXhoZnlIRmZwYjU5XzB4Zm1vYTZDbnU0akRkOW5jNHgtVmppQzVfcGlWcnZ0bGpPUU0ySU1aTnlYODJJZ2staDNpUFZKQXptT0lZdm9fVEpoYmFucll0c0NFTTAzakhBcDdIeGhUTG1kdlV0ekNiRG14eE45aG1F0gHKAUFVX3lxTFBkVG1jSmVJNDZGZzIxd3VtWWlDR3lRTlpkenRqbzNxdmNvQ3Q5X3Bndlh6OUtuejY0MjJvOF92WkxBLU9OV3FGZDJ5QlZxemlqbkdsWmZyVk5ENjc2RWNUNks3dnJ5cVRpSnUzRER2empWVGUzR3dELTczRUs2Ny1XX3hjRllyQ2VRMkFnRFF4dktPWlQ2VFNHajdnZFlOVV9CRFI3Qzh4N0J4NzN5OTVKdDY5aDFQbV8zaFlobk5BWTAzdTFsQ1BJaHc?oc=5",
+      "date": "2026-12-15T09:28:41.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "AIMSS Chamiyana"
+    },
+    {
+      "title": "Shimla : चमियाणा मेडिकल संस्थान में 22 दिसंबर से शुरू होगा शीतकालीन अवकाश - Dainik Savera News and Media Network",
+      "source": "Dainik Savera News and Media Network",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQlRNYzZKTU94QTRnYW1STTJvZWw0emc5a000Q1o2YXFlM1NtMmRIdUJwQnZOemNzM0o1c2IwNENUbkd0U2VoVTJZR2N2bnlyMkZtMGxIR0VIMkJ3UjlCQ2JWZzQwWTFWUndRTldsN0IxZFBxb0dpZm80WWVHWEx4NkZ3bGRBSS05NG44TDBJdmlQbm9yWTVmT3k5SGRPQjRoMG11atIBrAFBVV95cUxQTE0zMV9pOGY2M1dDNDhQaUpGZmNnVmhoVEt5V245M1VnZndYa0RGSzl4eWxYMml5QzJqb3ZVc3RnRTgyZ1otdDhuLWxwbUlUT1BGRDZPdEpTbVNWa192UkxoWHhucXNZeTFVdkE5Nm4tTnlTblZrRVVld0MyS0pjM1dzUlJKUG5KQ3NWTDduWU5FT09pRWNyUXQyNE01eE92QlVWdnlCbGJ4aF9s?oc=5",
+      "date": "2026-12-15T04:27:44.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "AIMSS Chamiyana"
+    },
+    {
+      "title": "शिमला के चमियाना अस्पताल में डॉक्टरों की शीतकालीन छुट्टियों का रोस्टर जारी, दो चरणों में मिलेगा अवकाश - Janta Se Rishta",
+      "source": "Janta Se Rishta",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOanBzTkl4Y0xRS3A5OXZHcUlzbTkxZ0VySldZOFc5S1F3QTNNcWZYMnRaLTFtRGNFdDdhRXB1TWlXUGJFdWxIRDRTZ2l6MFJBSUVyVE5RYnFtSGNnYVpDOGEtVkVETk1BUlE5dl9vTk01cEZkT3ZwdDNQSHQxVWNrOFEwd1RlZEw4NFoxTVFjd1pDa2hxd0ZKcmlOUnNGcVFjeDEtWGxhR2Y5aC1nZ3BMWG51WEhJZVJTUmI5Zzh2eTR2QTJXVmNZeFJQbVVkTXBwLWtGU1F3NERhd1VvcC1CU3dwUkdjN1QybUpMdWprdTdOOEplV1NWQTRNbE1YX1BSaFlJekw1UWpXT3NE0gGSAkFVX3lxTFA2LXhYMkI4cnR0LWUzWXdJal9TMDRtUTh3T2lxX0xaYnBDWUFFVFR1TE5sVzZsLTFEWkZrR1Y4a3VsSk1heVZ6VWE4blRtdzZnZXB2XzZYYkNQdnFDbGstYVZ0dmx6M25wa0RuTTRxWk1DUXpxdjRSTWlvOUR3YzJNWHNwcmV6SDRRQlJNbjlrSVFtQkVndUYtS2JwWjRfRDhRUklLZk93bzZYQ2RCU1d1M2tveWw0UHRRYlNDZmZEWEhLVEktelZwVF9seld1aUs0M0tLSDZZeGdUaGJTbG51UzNzeUYwT1MwVm9FVUs3dE9SY0g5akEwYUxudWVyRG1oZ0JOdXpvX3R5MXlWYWtFb2c?oc=5",
+      "date": "2026-12-15T03:07:29.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Chamiyana hospital"
+    },
+    {
+      "title": "चमियाना अस्पताल में डॉक्टरों का शीतकालीन अवकाश रोस्टर जारी, 22 दिसंबर से पहला चरण - Himachal Now News",
+      "source": "Himachal Now News",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZWtGQlJ2WjZDbHFmc0FUejVEMjVGT20wWWtqZ2drOVZvQUstajQxOG43ZUVMMnhneGpRSjJLNnNLazE0enJsNk95X3VaSENmSk0wc1NRcEUzV0NHN3dhSkpNNl90NDRLVW1ISnBQbERhTHc0T3NOT3dVaElXNW5nVElFTjVCSWVXakxraXI2TQ?oc=5",
+      "date": "2026-12-15T02:26:31.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Chamiyana hospital"
+    },
+    {
+      "title": "Shimla News: चमियाना अस्पताल में एक माह तक छुट्टी पर रहेंगे डॉक्टर - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVWx5dTRKVzJ0ajBLeG5YUVpGME9oTmdjM2VaRFoyYVZJcy16TGlSR3ZvMExLQVFPSzAxdkozeGFMVWxOVnhGM0IzVlRGUHh5cHB1emVYbVFiQjBSZmZxcklUdlhsQVp3RHBIS183WWxvVUo0Rjc1T0ZYNHRQNE5VSnFHdDhTcG1PVUFvZ3JGZWVRUVl4LXZ3M2swc1pzUEtDQVBZck9VWE9FVU03VUctaTIxMnVNa285RWUxblRyMDItZTYzOWREUERIb0MySEHSAdQBQVVfeXFMT2RyNHhqNUZaZzAwWGE2ajg0OElja2R5OHlzdnFoYjVodTR4d2dHcWFOa0Rhb3VndThiVE4wbk5qWUdvaWxhWnJJbVlTejVNMWJQWlloUFBXcmZXc3RaUWFSeGc5RENUZ0c1anZkZkg3SE02M0pSbllxYlZtR3N4OWJnbWJsQ3JfelZhYWs3Uk9vV2IxOEJLVEllS2wzbVZETk5pdEtqbnB3ZlAyc05ROTloeW1aVzFtXzVLWDJ4Z2xxWlpTZnpzZ2NlMXd5b0NwSDAxYTQ?oc=5",
+      "date": "2026-12-14T18:29:02.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Chamiyana hospital"
+    },
+    {
+      "title": "चमियाना अस्पताल में 22 दिसंबर से डॉक्टरों की छुट्टियां शुरू; जानें किस विभाग के डॉक्टर कब रहेंगे अवकाश पर - HIMACHAL DASTAK",
+      "source": "HIMACHAL DASTAK",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUEpKMDRSTmJiakZyQm00VVdKODR5MTJoSjNoVS1EcXlvSnd6VEk0YWEtdDBNVG5xSXFQRHVwbThPSzlnSWQ1bllNQ2VrYXZHZW1FUnN2anVnRE9Sbk81a3N0Q3YwS2toWjJXZmJtdGJzbkJPTlJMQVRRVUE0Y0RQMTIyMTJZMzY1aWtHR3ln?oc=5",
+      "date": "2026-12-14T14:06:37.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Chamiyana hospital"
+    },
+    {
+      "title": "Shimla: अब मरीजों को नहीं जाना पड़ेगा बाहर, चमियाणा में खुलेगा प्रदेश का पहला गैस्ट्रोएंट्रोलॉजी (GI) विभाग; सरकार ने दी मंजूरी - Punjab Kesari",
+      "source": "Punjab Kesari",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN1FURzhQczViUDdQeE1tVDhFR2NBbWJoWTl6cHd2RnQzNWF4VWNmbzZwcTJhcy0tQnhGQ08yNkhlbWRUTEpQODlIWkh0ZnNpZDlQOXhMT2ZLRVhTcFpiVVpjSDhwZm4yM0lQVHZXblB5TTlaOTJvckhGYUFtQ1AwMnMyT3dBZklnZmRZRXFid3VDak5SUzRfVXVIWEZSMWVHTXA0S18wZnFORnlSSUNRcm1DRTkyQU0yeGpoMDRqcHlEWHZpTTR6VExoeTZpTXY2UjRLM2RB0gHeAUFVX3lxTFBNRXlxazRvcGM4aW5aN2NUc0xWTFNrbVNaY1dmNFlmRnV5dlQ0Wm9kSFctNXZqam1Ydi1HN2RiQS1yeGZGZzBsZDFJNjVRSnRTb1ktdUVtSjRaSEcweld0aWNOdnVhenNUSDFHOURqYWtWczVrYU1pNUxBWlRYdkJZR0NkLVQ2Z1VWVlBHRmxJOURfdEM4Y25OYXRZRkU3Z3ZQLTNEM09iT3FhQVRwRUJZUjBwS2xCNF9weXUxZXNzWjZPaTRFMno3TF9xNkwtTzlpR09qNWZITWJwNjY2QQ?oc=5",
+      "date": "2026-12-14T13:29:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Chamiyana hospital"
+    },
+    {
+      "title": "चमियाणा अस्पताल में तीन महीने से बंद टीएमटी जांच - Divya Himachal",
+      "source": "Divya Himachal",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVMxaVNVb1R1cXRtUzBpME5udEE2YlYta0hvODJtNkIzOHNCaVFLY2liYnFyUWI2VTJMMF9EWWdneV9CSmlEVGk0Y2JIcGtEN250UXhWN0RZZmpaMDByZk4zVkVHbFNHU0NXemNiWTZUZG1GSjRpVkkwUTlvOHZLNDZTdEdQQzNaTUVNNHhlZXdtLVE3X1BWZ2hR0gGfAUFVX3lxTE50REp0WGxGRVg2R2FzVENRUW1ISnE2Vks5WUdFTFFWd2dlQ1VDQWxIYk12aTA1X2MtZXZnUUVNNnl1djJGMG96bk9RNmQ5SE9lRUdSd3NTYzc4RFJ4NDJ4dTgySTUxdkNCOVBMVkctR1N2Um42c3JYLVRSTWZ2MnVfR2o4ZFNJMURvYWhnRDRTNk9mVEdlWG9oTTluOUcyRQ?oc=5",
+      "date": "2026-12-12T19:25:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Chamiyana hospital"
+    },
+    {
+      "title": "Himachal Govt strengthens healthcare workforce with appointment of 756 Assistant Staff Nurses - HIMACHAL HEADLINES",
+      "source": "HIMACHAL HEADLINES",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRXZKbDBXSlFxZm8tS0VWN2hxSTZOSFhwd3lJRnJybXNSYzBRTUJwNGFnNmkxenlZeGlZelB5SkVOY3psMDFNSzdRZGcwbWhwU20wLWlVZTlxQmF3TGNaRS1ib09vb0Job081U0Y0Rm5HbldOTFJ5UFVxWlRhdkk0cDlvbnc4YnJndkVmY1JrbElWMldoNVU5MHVYWnY5LTNGQXZrb3BLR2FCS2pQXzVMVXoyNGR2NV9vMmExbEt1NEF1SUVad0tydw?oc=5",
+      "date": "2026-12-11T08:44:13.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Chamiyana hospital"
+    },
+    {
+      "title": "Himachal Ministers clash over free langar service at Chamiyana hospital after Forest dept demolition - The New Indian Express",
+      "source": "The New Indian Express",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWUJfV0JOZHZEeDhNcUM2QXVlaEU3LWpiQjg1SU5MRlNSYzVqbm1iMFF0d1RXekloTVNNQzV2alByZGdsdUt6dVRQWmxwQVJhOE9zTDBXZ0VBZ1BkZ3R1Q1JrdlhlTGMxTHhNTEVGSEY1QVdyYnByeGw2UmZtZm9hVjRtLVBreEpMZG5zcHNpLTZUMVdQUFZ1eDlES08zLWdabTgyT05LX0d3Ylg3WWd0cFhZQjJuNThLZXhveGRkYlp6RkZPdEF5ZXpYcGl1eURDR3E1MTZkQllXYlNkN1RXeXBRNGd6UdIB8wFBVV95cUxOSUZRdUFXYU5SNUVINnh2VzZBQ2lDRUd3LS1ReE9UamRQZVBkSWhCT3BDdWtWTklBOU1NUG4wTVpVNC1Dcnl0TVR2MlBxMGhiZEh5ZC16N2M4YWRIakNNYmxUTFU3Q1ZXeFo2VU5EbnVaZ1ZyNDVpM2txMzJ3Z09lOS1DX0lneHQzdS1sR3h2dGxtMHNMeVZYdUJyMVg2TllHOHNoMVQ5MmM4Q2M4ay1KTGtYdlhrVlRiS2VCYXFFeHEyNzBWdFUtTDdldjMtSW5Gbml6WDk2UHQ5MWdWd29mYjU2SjdzV1BNU1lNLUJNZ0FDSFk?oc=5",
+      "date": "2026-12-11T05:23:55.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Chamiyana hospital"
+    },
+    {
+      "title": "AIMSS Chamiyana langar to resume at new site - urbanacres.in",
+      "source": "urbanacres.in",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13NTJKdTI0cndrcFRxWXlMUzc2YUNwWHZqejNOYmViand4WllxdkFqbmVrUUU5Snc1MDY0Rll2MHpBOUg2Z2tOT3VkU1hoU0J5d0tNT2thUUZrenJlb3I3YUxkWWxWVEdjdF9seVNUaWJkYTYyYUgxRFRn?oc=5",
+      "date": "2026-12-08T17:40:30.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Chamiyana hospital"
+    },
+    {
+      "title": "India’s indigenous cattle sector needs applied science to scale beyond tradition | Hindustan Times - Hindustan Times",
+      "source": "Hindustan Times",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPT1J6TVpURXBZUEdXTHNVdC1RczMtYzNHRnNUazRUbnlVV2tCZnhRRXlfRUEzVlp4RlRDMHhqWENaTGdVSlpUNnIzYjJqMlQ5VTFweUpqOUVyMUh4UXU4dC1WdzhvOW11WmYta1RSeS1uOHBrekIzb1FLTUhuTjhJQ1c2TUtMdEQ3RGVLSWJFOE8tcG5vemt4blFRR3pTMklsZHVvRVBHOTdfZzlxNHFHdnFqVjQxa2FqV2ctblVoUTZYSm1VREoyTUo2NW9qZHNmdW95aUdTeVFlMlhrSFQ1aThTR0TSAeoBQVVfeXFMTUpkdnIydmtPYlhvOW4wa2VKS2t1M29CbDJteGpfVWxNNnZydDRveEVPam4yX1ExQ3c0V2JxeUNNVEdkVElhWUFOWHpJdFROZmp4Y0hNOTFBZ1FSTV9RTG1ZRV9zSVJPSWVFZEx2eVU0S2l4T3VIaGI5b29CQTBTWHpEVTdCQ2ZQMW43S1hBQ3RQQ0VXSVdQSzZydHlTSlNpeW5QVnNMMkp5Sk1heTFWZmUwaGFTYnJPTXZkMmJneUdtbTVaMUVLc2hHOTc4RllGREIzT2FSLWhzdmhvQWV4VzVDQUEtT1djYXZB?oc=5",
+      "date": "2026-12-08T17:36:52.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Chamiyana hospital"
+    },
+    {
+      "title": "Vikramaditya allots site, langar at Chamiyana hospital to resume from Dec 9 | Hindustan Times - Hindustan Times",
+      "source": "Hindustan Times",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONFhVQktEdlE5cHVnbXY5VGtQQUNPMGY3M3JkcFplZ3N3YW0yUnZzTzNVZDJmd0lrMDl1aE1DV011TXhiUm9oYkQzNjl4c09VcTlpVnlRV0FhMmpqUEs4UC1fdHRDZ2VkVnd1MU43NDNSMkhCdTRYQjJEUWg0bTdscUFzTmR5YkU3U2ROQmdEWE1WbVd5R2l3SlhPUldGTXpxeTFnOWxGOTNqYzZ2VW9zSnlMQWZxck12UVpWcUdQOUIyNTByWENYaEdVM0F1Q0ZvSXRPbFVyTUNiMkNIcU1SR1lOONIB6AFBVV95cUxNNFV3aTRYbjA4Z3diQmN1R290alhNSGV6OGZUSUIzczNkclNRdURMOEJJanV1ZWUyc2dNZW0zdXBmdkdxN0g5Skp0clNPQzFJc3k0alB5c1lfM1JSUU1Sa2NEREt2Xy1SVGFSalFMYmdNeXVCWTczMlBDcGtNWUxITzRLajYwWnloRDZ2RlVKa0gwa2RzMDFZSi13d0dXM1QzcWFWcEdDdG1DNDVTTFdlVkRCRDNWRzN4XzNnQkZXMVYzaVZVUWhIVFVRVjZYS2phOW5IMlczbDducTA5ZEVBNHpZcURBRUZQ?oc=5",
+      "date": "2026-12-08T17:22:16.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Chamiyana hospital"
+    },
+    {
+      "title": "Ludhiana: At this govt hospital, patients share ward with stray dog! | Hindustan Times - Hindustan Times",
+      "source": "Hindustan Times",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT0xzUzVyQVR2WTZhUnBhV1Y0c1NxYWJMX2tjNGNrdVJCYmY0cHVaejA5MFNVeHRrWTRITzVfcW1rT24tWUZEVVA5NUtHY21HcDdrV1U0V1NSazNRTUZuR09SemdVTEVhak85a3NITWNzV1gyVFQ4dTZpZTNHODMyQXZqWU5scElSeXNRQTMwdjh0eHJvZ1ctQTlXRFhwSXIxRTFqd1BUSURMVzNKY2N0S3JEWV9fYmhDaGo1MlJwWDlyMHdDM3c0QnJYSTRTMnZINlRLdWRvYkw2OGpPbU5RY0tHVdIB6AFBVV95cUxOZVM3SXJyTlcwdTNXSDRmSWRxRlRROGRkSmJSMm9IS29EaUVGZ19CcUhaYlRjLWJoc3I3a3lzMGVwcWw0ZTRYZXA4ZjZYWUxKM3pDaS1OekdrMkw5QzZQUmJfQWNnbWpTak9lYjIyUWxaRzhBU0stR0pjclJnVGFXTEJFZ3JURXgzalZGWDR6cEJTVl8xdl9DdzRPeS1UVTFVOFE4QW5SdmxzeDQ3bVoxVVVfOWNMQ2huY3lqTHdiZnBPM0VQbGRHUDdmWGJ3Ukd2SVpTZ0tsYTVrQ0M2SjVpSXBVOGdzY0VU?oc=5",
+      "date": "2026-12-08T17:21:16.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Chamiyana hospital"
+    },
+    {
+      "title": "चमियाणा लंगर विवाद पर मंत्री का बॉबी को जवाब, बोले- सरकार जगह देने को तैयार, वन भूमि पर कब्जा गलत - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPc1FpX1NvQlNWWUdLaDMyMFI4cUZJVl9WcElxMGp2cTZkOVF2aU9DSjBObHF6NmdzVlZMMUowenpEdzJReVRLb2VXMFF4VmVYaXdjWl92M2xLTEhvbXZ3bmxIam9XQl90QmxBZVhnOVJjYURtN1NrVHBNcnhJeUlXQ1k1b3dEUEVUbVNta0xLSGlGcmdRRTNnOEJqTnptNV9HZ0hWemJwS1RXYTBuaTk5R1B3eDlkMlpBakVxa2prMDJOZnBtbll2VndDcmJpNUF2OE1zdWxOeGxHWmZNVEdmcUlxYk9KcFhHVV9kYjBn0gHzAUFVX3lxTE14UDhBeURVMkZxOE4za2RjY3RLaTZNYlc1UVRGdXk0b1ZQMnRFZi1NbFZxSTNka0ZWZWQtYjlZeGxhb2hXc2ZjNjlpbFlhS1Z2VlNSSWg4bTZRUUQza1NxVDd6Y0lkcXhMcGx6c21uMloyaFkxMHJNM2lSa3NROTBOSEMxNUxGbkFtM0huQ1RkQzcyNnhFYWNaM09zeFBiSVh5bUxhME9YQjJqR19nV0ZLWUplR2xPeVBGZWx6emN1NVBGcS1DcjZ5clF3WkNDcWhraUlBRU9RWVY3Qi14ck5FejdvZHZhNUJiRVl4T3FYWWtWNA?oc=5",
+      "date": "2026-12-08T11:00:45.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Chamiyana hospital"
+    },
+    {
+      "title": "हिमाचल: योग की इस क्रिया में लापरवाही पड़ सकती है भारी, जबरन उल्टी करने से महिला को हुआ अंदरूनी नुकसान - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGw3N3p2dXZubkhHcFVnQkI4T2pUS19NNmstNnR4QUhVSmZnZ3M2RmR3bUhFYUgwcDh5UkN4cDlaSDdCdmlhSjJkN2toeDg4b0FQN29waEoyWDByTVBoUXBDVGdhNHZnaGtvZ1RHOEdCYVNsLXg5WHdTNTJpLTB4RnVFUU82TFU2QlNlVmdKdTZNVlpsX01EUWtwT1kxUlhtNERUeUZJWG1JTkFobTF30gG0AUFVX3lxTFBnRFkwUjlGN2hUNHhTbmYxVUJRT0kxQjlrYkgtejM4YnVkR3VjZkdueC11WWJjd1Q2QXEtZ09pS0VSWVA2Zk1WQUZUclF2RE1uNEotdlozNG9ZM1BESzZuRVcxdE1iZlZOOHk1SkloaWFpcHYxQXVERjg1MFlHblQ1b0lBSTJoX3c1c1FHWF9VVTJzTEZVX3ZadC1UZlZua1BkZXNWb3FVb2ZncXBLdE1QZUt4Nw?oc=5",
+      "date": "2026-12-08T04:04:56.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Chamiyana hospital"
+    },
+    {
+      "title": "चमियाना में वन भूमि पर बने लंगर का शेड टूटा, बॉबी का सरकार पर वार, 'बोले- सेवा नहीं रुकेगी, किसी के आगे नहीं झुकेंगे' - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeUJRUVRFUXdkYlBtZUdkSFk4N3ljVWpOWUhOSzhWZ0VSZmk0akdFM3hVS2VIb0tVbldVVUV1Yy13N2JFZTRpZURDNXlaUmJ4TmRQRkRKRXFEVUMzSTRiRElLb3VTMWF2bzJ5UnZSb0RiLVFDS1VFY0xwM1E3b0RUX0dXSU5CUmhhVHZyMmpnM0FnZHp4aUo2cUI5R1ZETUVRTm9XTEhEZmxwRzR5bFJDVWk3dks2Q3daN0ZtWHE3QnBLcWtJZ2hfal9FTWtkMHp3Z0HSAdcBQVVfeXFMT1NPTjk4UURSNWI3LWdwbjNNTkFqQ1o1VnlFR1N6RUE5cDdFUmhBelFobzJMMmJRUTV0QUQ4clp4a09yN1lOMmROR2xTS19ubE5scWVvWUhYY0tkQnVtWDNEb2xRVDFMeTlnc2dEMHVBWUJ1WXNqSndnZk9wQjNMRzJZVk41TWhqSnpyQTI2WnZySmUzWFQ5NWhUZ0Jid2R0Tl8wbUhhNnh6d2VuSmotSHUxZU0xSVdrekx0NmQwbmZRYThHeHd6RkR5THJ5ZG5KLWk0NWxkMnc?oc=5",
+      "date": "2026-12-05T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Chamiyana hospital"
+    },
+    {
+      "title": "Karthigai Deepam row: SC issues contempt notice to Tamil Nadu chief secretary, DGP and collector | Hindustan Times - Hindustan Times",
+      "source": "Hindustan Times",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaW1neVZ3UC1TVVMtb1BkdFR3X09LMG9FTnJ5ODl1VXRKOWpBaWtOa3NMcVFtVXZzQ1ZhbVFmNlY4LUdCbV9yQnI0dXNTRWdzOGFYMG5kdEVxSjBVLUVERnRyRXVUMHlkeGpyVzRpd2YxNlExSkpralUteDF4NUtZWEZWbjBidHpTQ3RSX0Z4b2NPVVRlNllzNW80UVdOOTQ5QUMwX2xzNU5UUWVtN2VncnptLXpoaU9oQ0l4ZjZfSVAzdkZBM3A0eWowcl9EbVphdzNIc2l5Q0pHaW84ZWpYUHhvMlZzT0tJcUpqLUJ6T1E5UdIB9wFBVV95cUxQZFZ6cy04RDBlOUtJN041QzlfQ0lNYzFyYTdkY3VnbGRnazBiN2tDaU1FaUhPcVB3T3NyRGg4MFlueW81dm9LTGxqSGpyVk52dkU5WV92a21NZU0xcm5XNGJDUXVFb2tCUUpUaW9YZUc3SGpsRm9mR2V1MkFKenpNZkhBQWNLTmFibzlOVWFWLUpqY0cxOTFTZ1V0dXdvZ2xJUjFHWjRXWk1KZEJaZ2dwaS1XaTl3aWVsMVRQLUpwNE5vRUtnZTRIYVk1MUxxZzhHMkgxWF9oOUNGY19sTWpyMkhuUjFtNDMxNlNnbEt6anc4TXpyRFc4?oc=5",
+      "date": "2026-11-27T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Chamiyana hospital"
+    },
+    {
+      "title": "हिमाचल के 7 वरिष्ठ डॉक्टर बने मेडिकल कॉलेजों के प्रधानाचार्य, सरकार ने जारी किए पदोन्नति आदेश - HIMACHAL DASTAK",
+      "source": "HIMACHAL DASTAK",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3o1cVNNc1l6Y1NOMDJvRHNpVkVxa3hmRDhwb0dMbUJuQURGempfZHRzb2xMZ1FrTDFncGVDdTZ3S2dMUUFDT1Btd1Z6N1Y1SERpUVMyR1hodjJaT0dsd3Jya0U4NUdRbGhESHlsV1pabl9yZXN3MDB6eENFUjRJc1BoS0xDU0J1NkwyR3Btck14V3ZfYnZRUQ?oc=5",
+      "date": "2026-11-25T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Chamiyana hospital"
+    },
+    {
+      "title": "Sharad Pawar discharged from hospital, Parth Pawar visits his Mumbai residence | Mumbai news - Hindustan Times",
+      "source": "Hindustan Times",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcVk0U2gwLUwydkJGbmw1bjhEN1NyVkVGTE9mWDVPQ2NfeUtQUTJEcTUtZW5mQy1CUDJuU1M1Y09lZVVFRi1Ka1Y3NXpkUkxwM0N1bWh0VmlSOWdZQ0dmQlFweWNFeEZTSlBHRnJMaFpSeUxTUk5LaExDdXRLUVBpQXZKZnJtbEVJaHNpbC1fVEREUmt3b21BRGh3a2dHakNXQ2xNb3JxN29xcmxoRE1FbmJ6b0kwZV94YW01cGhZNEpZcXF2Q1dnZkt0cmxESWV3UGdLSVhBX1XSAd4BQVVfeXFMTU5UZ2ZQSWxyRVpFcFg5MGpoTTMwUEZSMS1mbDlaQW1NWERXV3Bob0loWjA3SDE0ZHJWUUloUjUwT2Y0WWVtWVg5YWp4SUJDemxhTEI1UDYwVHVpelp1X3lOc1BCTHBxeVNLbnVsVEI1UHZwS1hkaV9lNU4zUU85bFdtUUNQRnlVa3JfZTNkbE56ZXRzRk0wX1A5Q2lHNWNFcjlndXRHdFdURHctb2JtMkpsaDB1OG5QZ3E0UDRuXzVCVllTUTZYZlZhTmNBUFpMVGU0MHh3VndCSnhvdTRB?oc=5",
+      "date": "2026-11-08T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Chamiyana hospital"
+    }
+  ],
   "methodology": "Google News (India) en-IN + hi-IN + a small static publisher backup. Phrase match, geo-blocklist (off-region stories dropped unless Himachal named), per-project exclude terms, URL + cross-portal title dedup. No automated sentiment — open a headline to read the source."
 }

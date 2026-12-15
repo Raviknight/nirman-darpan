@@ -1,13 +1,214 @@
 {
-  "updated_at": "2026-12-11T10:00:30.349Z",
+  "updated_at": "2026-12-15T14:31:45.595Z",
   "project_id": "SHIMLA-ROPEWAY",
   "counts": {
-    "press": 0,
+    "press": 102,
     "gov": 0,
-    "en": 0,
-    "hi": 0,
-    "total": 0
+    "en": 59,
+    "hi": 43,
+    "total": 102
   },
-  "mentions": [],
+  "mentions": [
+    {
+      "title": "Himachal to Resubmit Rs. 34.47 bn Shimla Ropeway Plan - Construction World",
+      "source": "Construction World",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYmtxdHVIYXJaU2V4dnJXT0V2N3dKejJseUhRZ0VpTmx4REtGa0ZCemNSMUVGLTEtaG80WUFqZXp5VXpCLTFUZVpoR09oSC1YOWk1SHRLZE1IU05FYktNRFBqMzV5SWl3bkZ0eDdiZndraHRQTGQ0cGJ0VEg1N21vTnVoV0ZydTA4bkJWcndvUm1RMzEySV9oTGUxUG5YS0NCUldxTVRQVzJnLTJlWml6QUE1Mm1sNzhOZnptbUlCN2xNQTlGUkN4bzJMRTd2LTBUT20zUjVRNFBwdmprMm1pZmZPR3U4eFU?oc=5",
+      "date": "2026-12-15T06:31:24.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shimla ropeway"
+    },
+    {
+      "title": "शिमला रोपवे का बनेगा नया प्रस्ताव, 3,447 करोड़ का बजट: एनडीबी ने फंडिंग पर सहमति जताई; तारादेवी से कसुम्पटी... - Dainik Bhaskar",
+      "source": "Dainik Bhaskar",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS01DYnpVWHhkNUVoZVpVQU5wazVudUh4Sm9vQlBKUnp5bmtvZElrWlQyenExcERXRW1OalhlLXpGRzlzcUV5QmtoNGpDUy1wUXlzYlVPMWUzeGV4cWM4amNmZTRFNG9OS0Z1VDdYLUFZal9pYnVtZ1JvdE43SjNXV0lZNGg4eklKbEhDRDczUS1kcVJ3WmdBMW1ZSTFMTHRZdnRsWnpXZ3V2SHVRSnhNcE4weXQ0N1h3Nk5vTXhR0gHDAUFVX3lxTFA5Y2ZWRk5HMHNKUlRQTFBzblNabTY0c0YzRUM2ZWxNWFpYTHpHc21RUThkVTc1U3NUaEZlLTdBaEUyR2w3eDRMQkh1Q1p4QVM0bzJRVXNFc1lDb2YwYUZkbk56aHNtaTlWaWwzbnJtVFd4LTE3TXlBUFgzbGN6WHlKYlNhTzA0a0otQWxrR1pDcVhLNTlfYjdyVkdTSEhJTElLNG42aFdwemR0Q0hFTkctakJqNnI1Z2hXMy1hUXAyWU12SQ?oc=5",
+      "date": "2026-12-14T20:35:36.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla ropeway"
+    },
+    {
+      "title": "Rs 3,447-Crore Shimla Ropeway Plan to Be Sent for Centre's Approval - The Realty Today",
+      "source": "The Realty Today",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcnhQNEZtaGdmd0FTR0tGdDFpb0R5bjdfVUJabXFtSUpzSjhsbmEtbVU5ZWlPZVJvN1VWSmJPbUZDdlFITS0tRnFqRnlqUGdGSE12bnlndEN4dE82dGdYM0E3bHV1U1R3M3RKMkMwbjlYdGM3WW5TMENCYTdpSmZRTUJvLVpPeGl1c0Qxcy1wclo2Z25leW5LUVRGWVY1d0pSdjh0NzI5QQ?oc=5",
+      "date": "2026-12-12T18:21:10.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shimla ropeway"
+    },
+    {
+      "title": "3447 करोड़ की हुई शिमला रोपवे परियोजना, 1423 पेड़ों पर चलेगी कुल्हाड़ी - Khabargaon",
+      "source": "Khabargaon",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR3h0R0VQZnFnNDlhN0lFYTc5MGhWMDdTUWsyWTJpRnRYdmQ4dUh5QXlkbms1c2lhUDkwX0xSM2gtc3NfQVlHYmpRSHBNY2JLUkw0NkVOTlZsLXR0LTBlN2Z5OWpvLVN5amZwZGtFUVQyUVhoRlV4b3c1bW5uVURqb0JpbWJYNG11bHNGbmxyeE9VWTZ3dnZHSlUwS0FGMnBq0gGsAUFVX3lxTE5Za2k3bElKQmVrd3BWbHZnRU5OdWpJdGZnSlBxRTlTcVNzSFFRLVNwNU5Mc0t2M0dhTkItSjRGNGY4Q1lqZGQzSDZ3WkFtSEJORlk2eHlNdjlnMl8yb2U1bzlKTHM4TDJSdHZocF9sMDlZZzFZTTRsQWoxR3U5ZGdod3BvcHAxV3BYblNmODBCNjI2VHFyekp5WTlfVVRJQjZFRmdKUE1MaFk3RUs?oc=5",
+      "date": "2026-12-11T11:49:26.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla ropeway"
+    },
+    {
+      "title": "शिमला रोपवे के लिए 3,447 करोड़ रुपये का नया प्रस्ताव लाया जाएगा: उपमुख्यमंत्री - ThePrint Hindi",
+      "source": "ThePrint Hindi",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSXMxNE5CclM3cGtwZUJhSHpWdjBPTktlQ1B4Tmw0LWRoYlk5WTlWa3huTWd4SHU4a2lyaTJCWFgtOXNVQ09jcEsyUDd1anFhVjRtbnYzU2ZjSXQwMDM2d2lGR0xzT0UtaFFkRk0yTlFsbEFlNU1BcVVCWWJVRmRkUk12YmYxeEYwUXUwRHhnM0x2VUJFNG42TFZGUE9UU3RGUE1CbEF0UmdaT0hvTTdCVTNVZ05WS3RBU2dremtaQkNwX0JsU1VrONIBzgFBVV95cUxNLTR6TW51cjZteGhjOEhWWUpGcFV0Zm1Lci1iMGFYREg5OTJCR2tzWGFDOGIxVkJ4amJZZDZNdDF1MEtGTDRydjJYM2JfQ3dhem1aVFhfZHA0dWRWMVNJRndvSm8xRVdBbGUtVUo1RGpicFpDaW54U3lsOVdvVWZWal9UMmlTTkMtRm5JeXN5SU1iU2xSUVZqb0kyMHlDVUs3NVhTYllkTkZIWHA0dGdzT1lKY3o1bnAyNTdxZC1jaDBJS01PU3lGZmNLUE5yQQ?oc=5",
+      "date": "2026-12-11T11:20:29.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla ropeway"
+    },
+    {
+      "title": "Shimla ropeway project gets fresh proposal with estimated cost of Rs 3,447 crore - Telegraph India",
+      "source": "Telegraph India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQVBjRXdTOEJiQ1pNMGZHeU1mQ3FjNy03dVFVbTNnWkFSM2VTUmF2M2MtMGFac2JuQUw2c0w5NkhmdUJUMWRQMmNTQkVpNkY4cGllQzEtZ0l1VGVQNmE3dTNkM0Z2MmVKajgxUEpQWERLTmliV1Y5Um0xVmpLdWpfejFSZmwxYVR6QVhsSGNPeGRnSGZUb1dJVEUyRXR1b2pwU0F6bnEyajlJVDl1TkQ2NEc2djhZeWl6ZnZxZXNTejY2RGd0S3Fn0gHMAUFVX3lxTE03OW14NEk3ckpWdXRaRzZYRHhpTzJadXlfREowaTFpdkVpaWcwd1JPVFdOb0NxTHNKbVZ5QXJoT2tSdGE4R2RyaEZWaU1nOU91Tno4MFpEbHg5azdteDJWSktrS01zLW1xcnpvN2VBSmZPTEozbGhmOWRmc01iWXFRaHQwVEdBcmViLWRHSlZtMklqWFBYall6bFRIdU9xWml3TlJtOGhZcUxuX1I2N3RVSXlJSVk3NldFRGNSTV85RzB3VDRTSEpXdmlhag?oc=5",
+      "date": "2026-12-11T08:09:29.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shimla ropeway"
+    },
+    {
+      "title": "Shimla Ropeway Back On Track As Himachal Prepares Rs 3,447-Crore Revised Proposal With NDB Support - Swarajya",
+      "source": "Swarajya",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUTVfb0I4NGNnZ1BYdmRYTUhEbmlfV19VLVZLTHdsQ3dJNnhYWkM4R25HV0JCd3RjLWxRZ3RRMXFvOTFkV254aVVKNFZQTExPbGNjWWpkdjFQRGJqTXlabXhKbFZzX0I4YmFoV1RKOUxhN1BqSEJyeDNQbkZ2akxJTUx3OF9pWWdtY2l6Sk5CMEJTZ29RTW96ZGRpdXZzdjNTVEp0UndMd29OZkE0TUZ6SW1aRXZMczI1Y2M5UWROQlY5cWg1VTVvbG5SLXDSAdwBQVVfeXFMUDZtXzJoaG9jNWNzMTQ5MnM5WUxGQ1Z1QW9fdW5lYm5GdFJHNmlVbE5Bdkx6b3ZjNTlxRTRROXFoS0o0bGRucl9vbFdRQlIwQWM0bmhsYkFRTmU4TWstQmxEWjFmd3RqNmxDRnBTcDcwSFlzX0V0TTBMckZQdWNpei0tOXkwa01QaG52QmV6Qy1zUGg3MHJqeHJhNW9KZGg1TFZSWXJIckozM2R0OWF2QjdGWnVSZDVCR1lscURhTmNSeTM3ZUxHT0l0LXplWnRxbGtoODMwS1hIbnd5MQ?oc=5",
+      "date": "2026-12-11T05:32:47.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shimla ropeway"
+    },
+    {
+      "title": "शिमला में 3,447 करोड़ से बनेगा देश का सबसे लंबा रोपवे, तारादेवी से कसुम्पटी तक जुड़ेंगे - ABP News",
+      "source": "ABP News",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdVctM2M1V053bnAzbTBIMWF3V0tzZDFMT1hGeWZiRHVvWi0xU055eGpNM1NVZENIdDAwUmQzYlp4Z2F5bHdEdGY2eEZlb2xxeUxjcTl0TFA3OGdFUjMxU1FtTUM3cEk1bVY4RDhkQmJSZV9WRmVPT0hzZjhONlBEb21JY3RWSU92cXllYmRYdmlmcTdpQ3gxSW1RclZLYVNYY1FzMll5dXBMY0s4VDh3VzJyNi1ydFZ0VkNVZVNQONIBxAFBVV95cUxOZ3FobEpQYTZOTXJBWUZscmdIcFBSWTJSU0lFOU1rSlc4SGRfQmhfWDlVMElvTEhxcG00ZzFWaHg5b1lSZk5IbHpIb01iTThxQW5QWHZCQ0VvWDhhXzlYODhoX2JRMm81QkZzb0NfV3VZdFZqRU1WUHdVTTZXYTRnaGpiMTA3ZkpVTUY2ZzJLNm9CV1ZpSGE5NlU0REExYkdabDNuRkliSlJpU1AtNS1zck44M3M2elE2ZHktU3ZWTkppMHU1?oc=5",
+      "date": "2026-12-11T03:27:20.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla ropeway"
+    },
+    {
+      "title": "Shimla Ropeway Cost Jumps by ₹1,900 Crore, Four Years of Delay Put Ambitious Project Back on Drawing Board - The News Himachal",
+      "source": "The News Himachal",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUzhnYXo3VFlIWHU0LVVjempaYzM5dFE2U2wxV3ZHNXFhZnBRMW5GOWI0UDBPMkd3Q1NfdEcyRGNTN2pfVnlHSUFKLW93NGJEUmt5WkhkQUVyWFVvQUtBVVpqak9xRk1OQnNLNXVreUFKX0ZLVkhiTEdzbUZEbkRfTWVNTTdsd3daWGIyUVlLcTFXZUFNNnhrbFM2akU2T29CUnM0MzJmR1E0dTNMdlNEV05HeWYwZy13T2RBbUNiTzh6NS0ya0JPazA5cFhBRmlPVHd0Q25EbGx2aHhjRkxKenEtNA?oc=5",
+      "date": "2026-12-11T03:25:12.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shimla ropeway"
+    },
+    {
+      "title": "Himachal to resubmit ₹3,447-cr Shimla ropeway plan to Centre - Inshorts",
+      "source": "Inshorts",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU01wZTJ2ajJBal93MEkyTEZlUGx4M0cxbldYdlZQWGE5VG1kVVQ3YzdEbXJ0OS1tcFpYMFVheHdMdkUwN3I5OUJlSldtR3QwR05MZzBTdDhNU0YwU3VzQURLQThDdjlWVDMtcWl2cXNIUV9SQ2tMSXF5WnlVcTJ4a1oxZTgxUWl6MDMwZDBmeTJ0Q0VtUGt5YmdCYVY4c2tDbWU2emRn?oc=5",
+      "date": "2026-12-11T03:03:37.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shimla ropeway"
+    },
+    {
+      "title": "Himachal to submit revised ₹3,447-crore Shimla ropeway proposal to Centre | Hindustan Times - Hindustan Times",
+      "source": "Hindustan Times",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUHZvMGs4VG9mek91MzRrTXZ2a2plRjYxckpESUZMdURBUS1OMGRabW1kamEtZkNCMC1zN1dLMVRNQy1yM1pvSC1oaTV1NzhyRjUzQjBjdjBtcTZkRjJKQm1FWTFrdklRZnFHRmEwTjB0UUtmODl2WFVWb3A4NHRwOGlxOE1tU1FoR085SUpoWHEzRXN0X2lZR2xRQmRYNjc3eC1kcUNuWXJtVEVwMkJiYV9ndnNzbEpNN2N2eFhXRHVFaGtpYXd3Ykh3QlBieVZOTnRTbjA2QldQTkhGOG5wbNIB5gFBVV95cUxNS1VzUlZBMTZXbDl1b3lNaEExMlQ1Q3RRdTJ4TkF1TWczVWRLbElHVXdfNkktSmhJY3VxRlp2QmxYaXNKMXdlME14ci1YWDdGSzRhX1NYLURMd0xYMzB1Wk5yT2NEZXdjUzByZFNxdEpDWUIxZDFLS3B1c0NoanJGbFVNV2l4bTBtMER5cXhYR25kalFzY0VCNGdxbzBVTERvcGptRk5PY01UaUZOYlJTNWFMRzNBZEdhSExRQjlGT2JUWG0yWE1LR1BRcVlkSWJOLUdMOUdndVZoQ2NxYjgxWGZZMXZQZw?oc=5",
+      "date": "2026-12-11T02:27:10.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shimla ropeway"
+    },
+    {
+      "title": "3,447 करोड़ से बनेगा शिमला का रोपवे, तारादेवी से कसुम्पटी तक दौड़ेगी केबल कार - Dainik Tribune",
+      "source": "Dainik Tribune",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOEtkQ0dSM0xtV0VIU2dQT09GR200bG1NYUg0ZUoxRWdmS1BYS01GME1WSjl2YXhla0prbDBDQkNuRlRXVkk5bVpuRlF5SnVRTzlGQU9aRVZRdXFaUW5WenA2X2VRSndPLU5iMGZwQkRfR3pJczJob056ZlhPSzlPZk9iRGp5VmRIVEhuWHkwNDdaeWFVOEV0UW1POF83S2xFLWh6T19SYnBaeFYtcG16dWw2UFZzV253QUowSGJ6ODZkRmdOejRnd1AwNGV4SGl1SkVmQ3F2Rk5ENTl1OHFQUtIB5AFBVV95cUxNbi1Kakd6a2RaTjFoRXhYMHJ1UHBfUjJrN2I5NzFZQ1l5R1FyVS1FMmFTRGRja29VNVJrVUtJUUtRVHlidjd4aTR5SlUtUkFXMm9oSVJVaU1VSmNtTkttSFUtUEdPRmdPRzFJVkoyN0RKNnFRaV9CaXM4UVhONXZNZlFUbGZUY3VQcjFnM1FuT0FlNUhXaExueWFJRU01bWkxX2dVYnJHSmpOeW92SGllT0NYM3dMUF8tNUdMLUh3eFIzWTJ5SVFnVnk0UG9WNmVqSERSX24ya0Mwb0hWT2gxNXZ4a3o?oc=5",
+      "date": "2026-12-10T21:41:02.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla ropeway"
+    },
+    {
+      "title": "Shimla ropeway cost revised to Rs 3,447 crore - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXZmdjJtRGR5VWhtQUx0VExraHpyQy1XY0dVSl81cGdIbi1YNGlVTF8wOU9mV1FrM1Zfb19ZZTZhUXlLLWlYTzh2VU9XNnhaRGkyZ3o1WWJjdnNJdlQ4NnNldVFwbkN4OUYwUURPT3hHX0FqYWplREJUbGtZS1ZXTVNscEoxTG9fQUFYQWdjOFBDZ9IBlgFBVV95cUxNVDdzWHNhSVYwN0ZSaGVKWGJESmdLMTdnRlY0T0h3MXZielJZWnVXaWVEV0ZnSnlZME1fU3lkN1hENHB1aGRNX3V5ZDFTMi1LVDRKeEtudUxZenBMQS0xQnZEUE9mZm8yWU94dHlURFhCbWk0Um0tVWJTTUw5MHdpeVBiTmtBSHNfa2dNREFzZXFiY1U2TFE?oc=5",
+      "date": "2026-12-10T20:15:40.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shimla ropeway"
+    },
+    {
+      "title": "शिमला रोपवे का नया खाका तैयार: 15 स्टेशन और 14.69 किमी का होगा नेटवर्क, एनडीबी ने फडिंग पर जताई सहमति - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc2gwZHE4Rjl6SzVKZk1kQjMwNXdPRVg5VjJCWm9WTXY4VXVzVXdaNlJHV25RRkk0TFN5YzFZZllCZEJmUjZvWmZuMjY5MHA4UnN4QkJudGJ3ZXZ5OV9WRWtfMFZaVVdQNzNGa1BsYW1wc3lXRTI2blJUYkVCanpWemdIZXd4blZQVXR0RjZPeUJkNzI1Ql9FUnlFN3lXNjZDb0xpbWpwSHpnTExqb3o3TDVibW5Vc01fRVpLLXRHa2pSRFZ1LVFTeWFZTmthYllLbkFScGx4RTLSAd4BQVVfeXFMTXI2TVg2Rlc2YlI2b1lvNmZXU3g4UkpCeEJrZEJ4ZXIzTWN0VDRPZ3N6eVBQU0FYbE9VLU5lZU96cUF5M1ltbTR5d2V0Rm03enUxakJ6b2d3WFplZGJnbXRpNng5QzhINVlJZlh1Q1lka1BLWGNjeHh1ZF84Y3o4eXptdmZfck5zem9EcUpUemFPa3dGb2UwaDB5MmdCNmRXTXY2Uk9leUtLeVZpNUI5ZEpwaE84VmJZYXJDdkVfUjdoMHlYOWJTYmotbnRCdkNFcm9Zd05NeFNYNGFqcEdn?oc=5",
+      "date": "2026-12-10T17:28:30.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla ropeway"
+    },
+    {
+      "title": "3,447 करोड़ रुपये से नए सिरे से प्रस्तावित होगा शिमला रोपवे : मुकेश अग्निहोत्री - :: India News Calling ::",
+      "source": ":: India News Calling ::",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhekNQTU84LVJaMS02cnZGcHBpTW5UMXZiM2JrZXMtOVRweE14TkFZcEFTeEFCY3kxNi1uUk9jUXBUZnVWZW5NemZOOXFPeXpHWFJSZW0yYjRzRFkzYnpOQ1hzdzNERHEwdnlYaEFNZ2Y?oc=5",
+      "date": "2026-12-10T13:02:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla ropeway"
+    },
+    {
+      "title": "3,447 करोड़ रुपये से दोबारा प्रस्तावित होगी शिमला रोपवे परियोजना, एनडीबी वित्तपोषण पर सहमत - Himachal Now News",
+      "source": "Himachal Now News",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOVgzblNfUGJiZVd1RzZuazlBaC1ENVpGOGdEZ2VtdU1LS3ZYNVVoS0Y2T2d3eWw2blQ5YlFzMzhaRWVmYm8yNWd4OHpsczZ4bm1laGp4UHZRYnU5Y2hGUHFja2xKSTlEWW9OaFpvU09YSEdCeTFvNHM5MC1fOEppMk03ZjZueFNUcnN1Vw?oc=5",
+      "date": "2026-12-10T13:01:29.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Shimla ropeway"
+    },
+    {
+      "title": "Meghalaya govt ready to take opponents to Sikkim, Shimla to see ropeways, Paul Lyngdoh tells critics to speak now or hold peace - Hub News",
+      "source": "Hub News",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVU91Vzh0TVRkQS1adTlQcTNPbWlhd3FnczJ2a0JSSDE1TU8zN2dTaUhHbjQtc3dYZzQySml5VDdRU3VadERVN0hBai1TcjJySGxHWGlRT3dwVURuSTRTT1Q5LV85bUE0VWZ6N20yN2IxOU9kb1ZDaUM3R3FQcU9yTWk3dVExZTN2NlZhQkJYX1NzOF9hVnhoTi0wWUNlTlVVYnQ0VlNMQVhKWjNHN2picUJaQldDMHlYZXhlX0FHdWJkRDA1SndmQ3NNYUdsQ0ZaZG1nd3dXZVBKRlVUSzYtNnV3?oc=5",
+      "date": "2026-11-05T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shimla ropeway"
+    },
+    {
+      "title": "हिमाचल में शिमला-मटौर-कांगड़ा नेशनल हाईवे हुआ बंद, नम्हौल में धंस गई सड़क, इन रूट्स का करें इस्तेमाल - News18 Hindi",
+      "source": "News18 Hindi",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZ0R1bllLSlNJcFFZV2ttZVJvOU1UWXNTRVdYTDJQSGZhSjdweXdiejhrSjZuUzRsUWFGTGZfUVdTYkR0OTlFS1hYVVB0OERyTkcxeURZVzRNLVpfX09fejIwVzFNcmxNQ1hCVEF6Tk9kY3Fiemc2aDk0T1FMY2pUVnVJc0JieUVtTVVseUcwSEtucFpFNzl4aWlBeE1aazVOODZ5NURRWS1naGc1REVEdGFIQ1NXMlNxQ0JXcjBmOWR5eWIzc1poTE1SWVRxSmJzYUJGTURCSzQwaUxUMmVCRFFweTRzYXdGdDlVaS1n0gHzAUFVX3lxTFBpT250U0x3ekhjLWZzbVR5WFFyeXhfTmg1NXAxMng1OHJhRnprZXo2NjAzanloVGtMT3dSY3pDYXduOTFFSFQxMGFtVHZEemY3bXhWdjUzeFFIT1pvZzgwcUtyeUdtN3JVdHYtenlaanFWQ0txejBiSTFVeEFWLXR5VUlpRHNNRWtmWFY1OXJSb3BTZ2pnOXVHdW5mRWhwQWd3aGNYODh4TnpycUFZbmNXVkhCR0VTRGJaT3djOGpHOVZsWTJlc1N2b1Fxc21HVlZnX0ptajJUT1ZwdmJaV2x0SE1ienFHN2Ffc1QtSGdWSzVzRQ?oc=5",
+      "date": "2026-10-27T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "RTDC Shimla"
+    },
+    {
+      "title": "‘आप लोगों ने मुझे रुलाने का ठेका लिया हुआ है’, मिर्जापुर में भव्य स्वागत पर भावुक हुईं पूर्व IAS दिव्या मित्तल - Jansatta",
+      "source": "Jansatta",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeFRyemlaajJ2aFRULXVBRlpNRlBwYzByYTBpMWVSYVZHMHVHLVJUMkJ6NnVuRXNVblk3SEpiTHd6ZVNmdXp0SWFLa1hjV1dtTm9YemNKdFJDM2pXMDl6TU9JUGx2c1pGY2I5TF93Qzh6a3dUT0ZIRFV4SVNOdHpEdi1OWjdVdUx4azVEWFd0STlTcTNaXzM1Zk5SNmZVSnNNREtJaTcwbGd2RGhNNlNrWUEzN1lBekNGZVdpWlBMRy1kN2FybTNVZkV6VDUwNERDUUlTSld0VmNURGlKNkVTNVAwYnFHeERLSndLX2xORmo2RmZXaTVRTnEwa9IBggJBVV95cUxQaVBsbEE4QXBpSGVxOE1XeXBSRXNKc0pUcmRvNWlxUHFaUC1JcUJjbGl3QjBIZ0ZoZ0UzenVpeHJxdFdxQTIxRy1peGI1UmdMV2xqZjRfcE9qMTBpWWJlMWRTdUg0ZE9Bc2c0YlJGaE1GTDlUZER3NVZNeWFCTG0tZndwaGhaTTZzRElQemVDRzZfRGVFQmxGejZlYmlQRGREUTJRdlpIaVlJVnFwaTJjc1ZUSXctSXVuQTZwNFBqaHpuM3dQTkpub1c2YWk4dldDek4xY051SkY3ZWZWSWxoRXBhbThWMkNobDM4OEZlS09Nc0NlRzFGR0NFRU1ZRzBpR1E?oc=5",
+      "date": "2026-10-12T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "RTDC Shimla"
+    },
+    {
+      "title": "HP govt to HC: Shimla ropeway project put on hold over ‘financial crisis’ - The Times of India",
+      "source": "The Times of India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdTdWYWdsVnFaUW5WOEdWUjRTTEtUM1hxZ0V3RTdXUlBBLTZhcUVvazM3MTdDeDJWSk1fc1VLWW9IcUxwYV9LaEwxME5nQlZBNExYOEVtemZlY1QzX3FrcS1sbGtXUEloV1hRMnpYMlktQkI5OHQ1Mjk1NDh2RENxM1NuVlJZRUlxYWE1Q084WkV1Q05tRmg2TldyTU4wa2lzelEwTEpDVE9ZYVRmTnp2eEZ3M08zTHBPOVpxNlJQU0ZVZXQybkkxV1VTanlXcmZ1dlRGd01iZWdvd0J6U2gybElR0gHnAUFVX3lxTE9DaEdwYTh2RExxa0txMTY3RjR1YVBGTjhqMm5EQzNDTVlUTzY4SUd5RHY4X0NWeGtYMXB5MTdiS00xaUNFZTRhX0RqVWs5dEtYMTVrSjlHdzB5NkItS0taeGFIV0xQdlFsSmxFTHRJTUZvU1dLbEtrLUNYQlRDazB2SU51cXlOQ3lNVVlqbExJNE05bnYzRmlSa3Y5Z0NhYnB5OFI5R0hrSlExZGNpbVlIZGhjTEJmSEFJQ0NBUWFoWHRZMWo3dWlkNWl3OFlEVl9VYXhidWtWYVpYWkhqckxDVGJOd3F2MA?oc=5",
+      "date": "2026-09-26T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shimla ropeway"
+    }
+  ],
   "methodology": "Google News (India) en-IN + hi-IN + a small static publisher backup. Phrase match, geo-blocklist (off-region stories dropped unless Himachal named), per-project exclude terms, URL + cross-portal title dedup. No automated sentiment — open a headline to read the source."
 }

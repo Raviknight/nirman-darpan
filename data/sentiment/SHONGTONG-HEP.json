@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11T10:02:31.072Z",
+  "updated_at": "2026-12-15T14:33:16.894Z",
   "project_id": "SHONGTONG-HEP",
   "press": {
-    "n": 0,
+    "n": 13,
     "positive": 0,
-    "neutral": 0,
-    "concern": 0,
-    "avg_score": 0,
-    "avg_magnitude": 0
+    "neutral": 11,
+    "concern": 2,
+    "avg_score": -0.031,
+    "avg_magnitude": 0.092
   },
   "youtube": {
     "n": 3,
@@ -18,12 +18,12 @@
     "avg_magnitude": 0.867
   },
   "overall": {
-    "n": 3,
+    "n": 16,
     "positive": 3,
-    "neutral": 0,
-    "concern": 0,
-    "avg_score": 0.867,
-    "avg_magnitude": 0.867
+    "neutral": 11,
+    "concern": 2,
+    "avg_score": 0.138,
+    "avg_magnitude": 0.238
   },
   "top_positive": [
     {
@@ -44,19 +44,22 @@
   ],
   "top_concern": [
     {
-      "source": "youtube",
-      "title": "Thank you sir",
-      "score": 0.8
+      "source": "press",
+      "title": "Fatal Disaster at Shongtong Hydro in Himachal Pradesh in June 2022 - South Asia Network on Dams, Rivers and People",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaV9lY2hCa1JnVzB3OWhBUmx0dlVCUXVGUjNBSXozZV94T1B4QjFMQ29ndWVKUVBMcVZDY2htVkJ2VmYtOC00cDUwZnd4cUdnWVdwaTQwclVrTHJEVXNFak1LdFJlek80RVAtM0ZESGREeDA2VkN3VUt3aVlCblhuYUhnVGFOX0xJRUhFSkpDbm1rWUE2R1RObDlXVEM?oc=5",
+      "score": -0.6
     },
     {
-      "source": "youtube",
-      "title": "Excited for video 😍",
-      "score": 0.9
+      "source": "press",
+      "title": "CPM demands vigilance inquiry into Shongtong Karcham project - The News Himachal",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZmxrVEhhSWQzd3hNekhndXJXSFE1ekRoQmlCMGlSa2hwV0g1NmdVOEc4WDBEWjFEaGN1QnJENi1LczU5eWFMd3l3YlZUNFo1UkNadUlyVHU3Y1lKWmptdVpvLVVjSUlmSWpqRVcyZXFDM3pxSTAyZ1h6Z2hpYmd6dmpubFNPdE1BU1ZUSHRDcy1zNUhWNWlKNHNfN3JYUQ?oc=5",
+      "score": -0.2
     },
     {
-      "source": "youtube",
-      "title": "Amazing fact 👍",
-      "score": 0.9
+      "source": "press",
+      "title": "Locals Oppose Jispa Dam Project in Lahaul and Spiti Valley - Land Conflict Watch",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15cHBQTFRqVk9BV09Qd3AtM0ZvV0I1MU5MX2VxM0dKYmtNa3NLdDR0eTNGRWpXYzhCTHlEcFBMVUg0QWJZRkhiN0ZmMGNhUV84LUtVVm04UEw4Qi1yTzVSOWktdFJIM3p2V0swcGZR?oc=5",
+      "score": 0
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

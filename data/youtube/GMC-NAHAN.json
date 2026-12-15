@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-11T10:02:24.074Z",
+  "updated_at": "2026-12-15T14:32:08.439Z",
   "project_id": "GMC-NAHAN",
   "query": "\"Dr. Y. S. Parmar Govt. Medical College, Nahan\" Himachal",
   "counts": {
     "videos": 3,
-    "comments": 4
+    "comments": 6
   },
   "videos": [
     {
@@ -17,51 +17,66 @@
       "comments": []
     },
     {
-      "videoId": "Pj2eFBqWHBM",
-      "title": "pg college nahan #nahan clg#himachal please subscribe.",
-      "channel": "Priti's Diaries ",
-      "published_at": "2023-08-21T17:27:34Z",
-      "description": "",
-      "comment_count": 4,
+      "videoId": "ZchhghuUuXk",
+      "title": "💥Dr.YS parmar P.G college Nahan😍#viral #shorts",
+      "channel": "Sanjay kumar keys",
+      "published_at": "2024-03-10T03:15:02Z",
+      "description": "Dr.YS parmar P.G college Nahan  #viral #shorts #shorts #viral #youtuber #college #pgcollege #nahan.",
+      "comment_count": 1,
       "comments": [
         {
-          "comment_id": "UgxZvrxLC1z0uCXOS454AaABAg",
-          "author": "@ranjanakashyap3319",
-          "text": "Me bhi essi college me pdti hu mene aapko kbhi dekha nhi pr apni profile to lgaao mam😅😢",
-          "like_count": 0,
-          "published_at": "2023-08-24T06:20:57Z"
-        },
-        {
-          "comment_id": "UgxQkHBXJluEAnm2ZMJ4AaABAg",
-          "author": "@adarshdhatwalia7164",
-          "text": "Hamirpur vs nahan",
-          "like_count": 0,
-          "published_at": "2025-07-26T14:05:54Z"
-        },
-        {
-          "comment_id": "Ugzl02IyIdzay9JfcYt4AaABAg",
-          "author": "@sujal.pathania07",
-          "text": "Chamba or nahan \n\nKya lena chahiye",
-          "like_count": 0,
-          "published_at": "2024-08-27T10:23:30Z"
-        },
-        {
-          "comment_id": "UgzuxqVT6_oE9QuHECx4AaABAg",
-          "author": "@aadityasr.",
-          "text": "Ye medical college hai ( mbbs ) ki uska campus alag hai?",
+          "comment_id": "UgyasqzFCw2jZVQ3vSV4AaABAg",
+          "author": "@rainachowdhary",
+          "text": "this is not for ug candidates ???????",
           "like_count": 1,
-          "published_at": "2026-04-07T10:38:37Z"
+          "published_at": "2024-10-03T18:29:45Z"
         }
       ]
     },
     {
-      "videoId": "9_x9FM1dS8s",
-      "title": "नाहन मेडिकल कॉलेज से मिलेगी MBBS की DEGREE, राष्ट्रीय चिकित्सा परिषद के मापदंडों पर खरा उतरा कॉलेज",
-      "channel": "Punjab Kesari Himachal Pradesh",
-      "published_at": "2021-07-15T10:25:16Z",
-      "description": "Nahan #MedicalCollege #get #MBBS #degree #college #meets #criteria #National #Medical #Council #himachal #proude ...",
-      "comment_count": 0,
-      "comments": []
+      "videoId": "2N7Y00kNaIo",
+      "title": "Dr.Yashwant Singh parmar govt medical college Nahan The worst healthcare facility specially gyn-LR ",
+      "channel": "Discover With Lakshu",
+      "published_at": "2025-07-31T00:12:15Z",
+      "description": "इस वीडियो को डालने का एक ही मकसद है की हमारी स्वास्थ्य सुविधाएँ medical ...",
+      "comment_count": 5,
+      "comments": [
+        {
+          "comment_id": "UgxH6mY97uDe2jv2Gll4AaABAg",
+          "author": "@AnjuSharma66867",
+          "text": "Very Sad 😢😢 बहुत बुरे हाल है मेडिकल कॉलेज में  \nबहुत लापरवाही करते है, आज से पहले भी लोगों के साथ ऐसा हुआ है पर डर के मारे कोई आगे नहीं आता 😢",
+          "like_count": 2,
+          "published_at": "2025-07-31T03:26:44Z"
+        },
+        {
+          "comment_id": "UgwCMWvonMwc0c1FVyV4AaABAg",
+          "author": "@mystylemake",
+          "text": "Bhut bure haal h nahan hospital me😢😢bhot k sath esa hota h😢",
+          "like_count": 0,
+          "published_at": "2025-07-31T04:17:01Z"
+        },
+        {
+          "comment_id": "UgwFX6W-MH940sHlBnx4AaABAg",
+          "author": "@ShivaniThakurSirmourHatti",
+          "text": "Didi 👏😭",
+          "like_count": 0,
+          "published_at": "2025-07-31T10:23:40Z"
+        },
+        {
+          "comment_id": "UgzOyXpL-CDwvkKxo3R4AaABAg",
+          "author": "@kishuchauhan9827",
+          "text": "😢😢😢😢",
+          "like_count": 0,
+          "published_at": "2025-07-31T07:30:29Z"
+        },
+        {
+          "comment_id": "UgwBqK1z_ulpWCpG5SB4AaABAg",
+          "author": "@KanikaRana-z5u",
+          "text": "You should sued them people",
+          "like_count": 0,
+          "published_at": "2025-11-11T12:46:46Z"
+        }
+      ]
     }
   ],
   "methodology": "YouTube Data API v3 search for the project name (India region). Top 3 videos by relevance; top 20 comments per video."

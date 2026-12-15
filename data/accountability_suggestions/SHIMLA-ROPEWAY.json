@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-08T06:19:44.453Z",
+  "updated_at": "2026-12-15T14:31:50.212Z",
   "project_id": "SHIMLA-ROPEWAY",
-  "count": 0,
-  "suggestions": [],
+  "count": 1,
+  "suggestions": [
+    {
+      "category": "litigation",
+      "severity": "medium",
+      "kind": "issue",
+      "duplicate_of": null,
+      "first_seen": "2026-12-15T14:31:50.212Z",
+      "title": "Himachal to resubmit ₹3,447-cr Shimla ropeway plan to Centre - Inshorts",
+      "summary": "Auto-detected from press: \"Himachal to resubmit ₹3,447-cr Shimla ropeway plan to Centre - Inshorts\" — review the linked article and edit before promoting.",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU01wZTJ2ajJBal93MEkyTEZlUGx4M0cxbldYdlZQWGE5VG1kVVQ3YzdEbXJ0OS1tcFpYMFVheHdMdkUwN3I5OUJlSldtR3QwR05MZzBTdDhNU0YwU3VzQURLQThDdjlWVDMtcWl2cXNIUV9SQ2tMSXF5WnlVcTJ4a1oxZTgxUWl6MDMwZDBmeTJ0Q0VtUGt5YmdCYVY4c2tDbWU2emRn?oc=5",
+      "source_name": "Inshorts",
+      "lang": "en",
+      "date": "2026-12-11T03:03:37.000Z",
+      "matched_term": "sho"
+    }
+  ],
   "methodology": "Keyword scan of press snapshot. False positives are normal — a signed-in moderator reviews each before promotion. Categories: incident, defect, audit, grievance, litigation."
 }

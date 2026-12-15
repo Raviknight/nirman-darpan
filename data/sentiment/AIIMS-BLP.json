@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:02:28.978Z",
+  "updated_at": "2026-12-15T14:32:44.114Z",
   "project_id": "AIIMS-BLP",
   "press": {
     "n": 0,
@@ -10,22 +10,27 @@
     "avg_magnitude": 0
   },
   "youtube": {
-    "n": 40,
-    "positive": 30,
-    "neutral": 9,
-    "concern": 1,
-    "avg_score": 0.44,
-    "avg_magnitude": 0.535
+    "n": 38,
+    "positive": 31,
+    "neutral": 5,
+    "concern": 2,
+    "avg_score": 0.447,
+    "avg_magnitude": 0.553
   },
   "overall": {
-    "n": 40,
-    "positive": 30,
-    "neutral": 9,
-    "concern": 1,
-    "avg_score": 0.44,
-    "avg_magnitude": 0.535
+    "n": 38,
+    "positive": 31,
+    "neutral": 5,
+    "concern": 2,
+    "avg_score": 0.447,
+    "avg_magnitude": 0.553
   },
   "top_positive": [
+    {
+      "source": "youtube",
+      "title": "best youtuber for medical i mean yeah man i will c0me for this 2027 lets go",
+      "score": 0.9
+    },
     {
       "source": "youtube",
       "title": "the song.....omg it's so nostalgic of 2020 era , every tour had this back ground music......btw the campus is soooo pret",
@@ -35,14 +40,14 @@
       "source": "youtube",
       "title": "Ya Allah help me getting in this institute its my dream to study in such nice college and full fill my dreams.... I want",
       "score": 0.9
-    },
-    {
-      "source": "youtube",
-      "title": "Nice camera angles and college is also very good 🤝",
-      "score": 0.9
     }
   ],
   "top_concern": [
+    {
+      "source": "youtube",
+      "title": "Ye aiims ko dekhte hi pyarr ho jata h",
+      "score": -0.2
+    },
     {
       "source": "youtube",
       "title": "Bhai is saal milte hain\nMay be I'm coming in 2026",
@@ -50,13 +55,8 @@
     },
     {
       "source": "youtube",
-      "title": "Bro how is the department of pediatrics is it worth taking in bilaspur",
+      "title": "Iam  joining ❤as nursing officer in AIIMS Bilaspur",
       "score": -0.1
-    },
-    {
-      "source": "youtube",
-      "title": "😮  Biya  apka  konsa  attempt tha",
-      "score": 0
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

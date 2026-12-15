@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:02:31.107Z",
+  "updated_at": "2026-12-15T14:33:24.167Z",
   "project_id": "GMC-NAHAN",
   "press": {
     "n": 0,
@@ -10,53 +10,33 @@
     "avg_magnitude": 0
   },
   "youtube": {
-    "n": 4,
+    "n": 1,
     "positive": 0,
-    "neutral": 4,
-    "concern": 0,
-    "avg_score": 0.05,
-    "avg_magnitude": 0.125
+    "neutral": 0,
+    "concern": 1,
+    "avg_score": -0.7,
+    "avg_magnitude": 0.7
   },
   "overall": {
-    "n": 4,
+    "n": 1,
     "positive": 0,
-    "neutral": 4,
-    "concern": 0,
-    "avg_score": 0.05,
-    "avg_magnitude": 0.125
+    "neutral": 0,
+    "concern": 1,
+    "avg_score": -0.7,
+    "avg_magnitude": 0.7
   },
   "top_positive": [
     {
       "source": "youtube",
-      "title": "Me bhi essi college me pdti hu mene aapko kbhi dekha nhi pr apni profile to lgaao mam😅😢",
-      "score": 0.1
-    },
-    {
-      "source": "youtube",
-      "title": "Chamba or nahan \n\nKya lena chahiye",
-      "score": 0.1
-    },
-    {
-      "source": "youtube",
-      "title": "Hamirpur vs nahan",
-      "score": 0
+      "title": "this is not for ug candidates ???????",
+      "score": -0.7
     }
   ],
   "top_concern": [
     {
       "source": "youtube",
-      "title": "Ye medical college hai ( mbbs ) ki uska campus alag hai?",
-      "score": 0
-    },
-    {
-      "source": "youtube",
-      "title": "Hamirpur vs nahan",
-      "score": 0
-    },
-    {
-      "source": "youtube",
-      "title": "Chamba or nahan \n\nKya lena chahiye",
-      "score": 0.1
+      "title": "this is not for ug candidates ???????",
+      "score": -0.7
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

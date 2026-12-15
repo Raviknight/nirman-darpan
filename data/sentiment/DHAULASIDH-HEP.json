@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11T10:02:30.636Z",
+  "updated_at": "2026-12-15T14:33:01.326Z",
   "project_id": "DHAULASIDH-HEP",
   "press": {
-    "n": 0,
-    "positive": 0,
+    "n": 3,
+    "positive": 3,
     "neutral": 0,
     "concern": 0,
-    "avg_score": 0,
-    "avg_magnitude": 0
+    "avg_score": 0.4,
+    "avg_magnitude": 0.467
   },
   "youtube": {
     "n": 2,
@@ -18,17 +18,24 @@
     "avg_magnitude": 0.4
   },
   "overall": {
-    "n": 2,
-    "positive": 2,
+    "n": 5,
+    "positive": 5,
     "neutral": 0,
     "concern": 0,
     "avg_score": 0.4,
-    "avg_magnitude": 0.4
+    "avg_magnitude": 0.44
   },
   "top_positive": [
     {
-      "source": "youtube",
-      "title": "👍🏻👍🏻👍🏻",
+      "source": "press",
+      "title": "धौलासिद्ध जलविद्युत परियोजना में निवेश का प्रस्ताव मंजूर, 1000 को मिलेगा रोजगार - Amar Ujala",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYUtoWmJISUlyZ0FRZ1ZRSXVKekthd0oxdFpoZEZmZ3VCcUxnSUZJWkVMZnZMNG5MdGV4am10UjdrQ0hLdEUtOVdMY296NmdsWFhzSXlRUWtDNWJjSWRVVjNKUmxrclZWUkU5d1kwVWFoX1dDRlhubjNJR0g3TnQ1LUFsbFFQRkpXdEkyd29yQWJyaWdXcEZSOVp5dWpaYjdPQUNCUTdoQ1laSmpodXZucVhlZlFlNzJhdVE3bFlSWW_SAcYBQVVfeXFMUFQ2QjF5NFZqWGJNOWRHY0dvSWliX2NiVmlGT0tYRmM1Q0pZcEtNX1YzUFpEdzhGam5sVl9WQUd0cTJFTVZySVh5eXQ2NWxhTTFXYk9pVlR1bUsxNWdOTkpGOUZYSmRjeS1ZMEJHZW1MMTN5bHpnbEg1ZDdUUkJ6eFVCNUdWckRwRTNncTBjY0diNkN6SHljNzVRTnVjTmlPLU9mR0xhS0k0bFNkQUlfblFPS3gtd1B1NFdBSVlMM1lhRlptNXd3?oc=5",
+      "score": 0.6
+    },
+    {
+      "source": "press",
+      "title": "Dhaulasiddha project: धौलासिद्ध प्रोजेक्ट के निर्माण से हिमाचल सरकार को 125 करोड़ का होगा नुकसान - Amar Ujala",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaWhqcXplVGxuSmVJalBQMVVJVVRGazE0QXhnOVlGMVdrVzlBQ2gzLUVCZ2FDT3oyN1ZmVm9rT1dMYUNrOEkzT3k5UXY4S3hjNW5Rb2MyZE5ReFUxeVFIMkhxNjgxVTlKaGQ5VkRCSUd3Y2N4dXpIMjI1UTN1UXg1S294bkEzZjZ6S3FFTWs5SE1na0hvalhybDczUmFjZmpOX2hFM0hUbUlRMkNTYjJrVEcyYy1pMjA3Yl9JdUExNnJQTS1fWUHSAcsBQVVfeXFMTjRrcUxhRXhnM3NtTmY5QVBRM1lLeWl4aE4wWVVtdV9UZVpvZ29IQ1hYbUhVMk9ha1ZDTkN4aTFBck9rbkxLVW5PTm1YR0pvRXdjZ3ZEaVlaUjkwcVpVc1BQM0MyMzRkb0t6dlZ1Z0dib0NCbWZReG1xeS00Z2pzVkdYSkphTk1VRm0zd01KUUZHaktXcHpjMjBUb0dzZ0RWS285bDZteHNRR3cxV2VZX2hyMnNDZnlIWnN5bjI4SFQ2aXE4MjB1RmJVeWs?oc=5",
       "score": 0.4
     },
     {
@@ -39,13 +46,19 @@
   ],
   "top_concern": [
     {
-      "source": "youtube",
-      "title": "👍🏻👍🏻👌🏻👌🏻",
-      "score": 0.4
+      "source": "press",
+      "title": "केंद्र के अधीन स्थापित होने वाले चार पावर प्रोजेक्ट्स अब होंगे हिमाचल सरकार के, जानिए क्या है नई अपडेट? - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYTY3Wng4STVlRjdUNEhNSW9LYjVac082SE5nY01yRVUtT295ckplMlJydUZzTzBCTEVaNDZkOUZaSW5naEJ5VmJwQXB4WFBYdEJkVk1PQnA2TG5EVFJJYjZLdGFHM1JJaGJkLVE3QlpiNTdqNTR5MmpBZVViX0J1UnZwOGtJZXlxUlRqVzMzYzlsVGlMMlBXUkpseUlTZkxZZGlpNDBfeGVLNFhTR01HVFFLalN6ZktrNWdHUGY3NU1TVUhUOXotZlpLaE01R0haMEVMeTVYeDVmZU4wdmfSAeMBQVVfeXFMTmNSTG5KckJmcVk3R0lQdnh1YTdDMWRVT3JqVG91dVNYQTFObjY5UEgwU1Z1azZSbWdKZGtPWnZVUzY5ZXhwTnREWDF5d1ZrcU44RFNmZFNJaUttX2ttNkt6ZXpFT1EwWnNmd3YyQnJncVBfdVNXZVhhYnBSN2t4aXFORjZURV91U3J1Zm1iNVJ4eGhKQ280WTVvbjFxVENZLVE3TGoxYURxNmJkdkxMT21NNXg1bkhPU01RbjVOQnlBUDdEa0Q0emJzMXYwS0NYYXBBbGhXTktESHlJaTJDb1pJN00?oc=5",
+      "score": 0.2
     },
     {
       "source": "youtube",
       "title": "👍🏻👍🏻👍🏻",
+      "score": 0.4
+    },
+    {
+      "source": "youtube",
+      "title": "👍🏻👍🏻👌🏻👌🏻",
       "score": 0.4
     }
   ],

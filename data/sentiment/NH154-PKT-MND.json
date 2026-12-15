@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-11T10:02:30.928Z",
+  "updated_at": "2026-12-15T14:33:05.180Z",
   "project_id": "NH154-PKT-MND",
   "press": {
-    "n": 0,
-    "positive": 0,
-    "neutral": 0,
+    "n": 4,
+    "positive": 3,
+    "neutral": 1,
     "concern": 0,
-    "avg_score": 0,
-    "avg_magnitude": 0
+    "avg_score": 0.35,
+    "avg_magnitude": 0.35
   },
   "youtube": {
-    "n": 22,
+    "n": 23,
     "positive": 11,
-    "neutral": 10,
+    "neutral": 11,
     "concern": 1,
-    "avg_score": 0.236,
-    "avg_magnitude": 0.3
+    "avg_score": 0.23,
+    "avg_magnitude": 0.291
   },
   "overall": {
-    "n": 22,
-    "positive": 11,
-    "neutral": 10,
+    "n": 27,
+    "positive": 14,
+    "neutral": 12,
     "concern": 1,
-    "avg_score": 0.236,
+    "avg_score": 0.248,
     "avg_magnitude": 0.3
   },
   "top_positive": [

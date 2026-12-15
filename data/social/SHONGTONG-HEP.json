@@ -1,13 +1,214 @@
 {
-  "updated_at": "2026-12-11T09:55:33.923Z",
+  "updated_at": "2026-12-15T14:31:33.816Z",
   "project_id": "SHONGTONG-HEP",
   "counts": {
-    "press": 0,
+    "press": 20,
     "gov": 0,
-    "en": 0,
+    "en": 20,
     "hi": 0,
-    "total": 0
+    "total": 20
   },
-  "mentions": [],
+  "mentions": [
+    {
+      "title": "IndiGrid signs pact to acquire Shongtong Power for up to ₹5,315.8 crore - scanx.trade",
+      "source": "scanx.trade",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmhxa0IwTVdrOEJyRk1CSmw0WVZTdWpXRFRSNXl2SHI2Umd6ODZmS3h0WEVnZUNPeEQ5N0lpQ0tBQVpiNndPWWpyM003WU1kYmJhdldZbGYzZURTSmhZMi03ZmZuLW8tUzRlWm9LTEhVbFFlZlFoSEltbVk1WjNzUFBBUW9ibXZWckNQY3lkTGFGalM4WHZBaWN6S1RfaVJOUUdQR3Y3QmYxOVE3eE81VkdyRXR1NnhR?oc=5",
+      "date": "2026-09-05T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shongtong Karcham"
+    },
+    {
+      "title": "RECPDCL transfers Bhadla Ramgarh, Shongtong transmission SPVs - Power Peak Digest",
+      "source": "Power Peak Digest",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfM3JUdy0wclJtTlgwdXNLYVJSckpwMFIzQnpNSlI0OEcyTGlMS18wdjJJdnpMX3Q2eHVidzRsQ2hmWDBKWTZPX1ZJdklyOUt0QnZjdlFvZm43Y1JXc2dScjY3b28xZXlGTzlQMnI2djRCTzZLcDR3?oc=5",
+      "date": "2026-07-29T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shongtong Karcham"
+    },
+    {
+      "title": "Ensure completion of Shongtong–Karcham hydro project by end of this fiscal: Himachal CM | Hindustan Times - Hindustan Times",
+      "source": "Hindustan Times",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOb0Q2VkFkenRkU3NESzJlWFg0dG5fUDRSZVcwZXJ5U0R2bjBtT2lWNEVBVVl3SERDVVJBam50NkloclBRNlFFbElCYUdHekJoVXIwRm1GOUQ2bzFyTDhLMmJXMl92S0plX2Rodk5sUTZWX01pQXBncmJMQnJVbjFnOWlqa0lnT0tpUWstckUxTkdsVWVQQ1VUZzZYcVcyckdVbFJFbEI4UXFDQnlOU19pNmpmZklocHdvR3ZPV01UNVV0ZXo4WjlUYUx1OURGekJFbU9tNE1SbEZCN0otMGlKbTYxSExmY2c0d0VJTWtIVE5OdUXSAfgBQVVfeXFMTko4QlVpb2RpS3VCdGQ5T1RDeHB4QV83WkVMY0laTGMzQkl1MFVlaGdDVEpxeUtfUVFDU0Z5NGxNd0d0N2QweUtEVmkxVmdFQVFEbERqazZBUkY3UF93VnN0ZUJvVk1hczRUdWhkS2hTVkp6MVdkbjA2ajFUc2RjU3M0XzU4azRNdEVwOFFmNUJDOUM3Q0xndkxNa3hEZ1M0VGlXS2VUTXBrM3h0c2QzeTVPVUFYNWlQUjVlMXlCQU5HSUpEMDZlc1hTYWJ2b0poNkVfaEZpUTF0UEM3aXZXTjFvQ181ZFRRV29NanZ1bHVRR0VEWGpqZWw?oc=5",
+      "date": "2026-04-15T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shongtong Karcham"
+    },
+    {
+      "title": "Himachal CM reviews progress of Shongtong-Karcham hydroelectric project, directs early completion - ANI News",
+      "source": "ANI News",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQU2t1YU1aampZckxuWG55c2ZGNkh6RXFZLWU5MFpSaU1VTENBbzZ4OXVHMDRqM21mSkRVQ2RXdS0wTW1HSFZDT1hDWnhQVjBPbk5NSHBDMVlScVJtbnJDNDlCZmV3bENrYndueVIyWEQ0STZ1WDRvX2tNRkgyTEhkcnlDODZmRFh0VjVacFBUUGVGY2d1YnVJWHY3SUhOUm9OVTZ4YUo4ejdaTEtsSDY2eE9BellMT1NxcWJLSUNIcjNDczkwNWtsSVZuUEN0X1ZPX2ZZNGYwX0hndzlGY010RzJ0TmNXb0RORkRsZEdxS2xsSVE?oc=5",
+      "date": "2026-04-14T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shongtong Karcham"
+    },
+    {
+      "title": "Five in fray for Shongtong interstate-TBCB transmission scheme, in second bidding round - T&D India",
+      "source": "T&D India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbkJhNDR3Rkg0TC1ZcFVEbVN4UDJ5RWZjR1l6NjhHUzJZeUxfeV9JUUU3eTkxZVpCeDhsQTVsVHYwYTdHa29MTVVrcUl6U28tZXlMWHd3M19QSVZvNTNoRFpxMmktR2dYWl9JZkxCa2thb2JDV1Q0Ri00N2g3eDJpYmVVWS1ybFF4RFVNRjRZdWl4Ukpjc25XUjByRXp6ZWlQYUthM09zcXBLM3ZzQUxUdF930gG3AUFVX3lxTFBqVjBiUkZMNHJPcGE3OF9JYU5lMU94WmViZ1ZpbDlfSzBUVVFTMVdFclhWc2lWNnZ4WHA4LW45b2wyMU9XTE1CUlZzSlg2Qml6Skt3RTl1ZDJNRXJwdXBaVXFabk1OeGlUVTdaa3BLcE0ydWVJWXFRY2daQm1neGdNbWgwaGNsc3FzTkNlLVdxaFlWS2Q3ZEQtZjBJbGZCaVdhMjNSWTRQNnhvRXY3ZDNWdGtrVFVncw?oc=5",
+      "date": "2026-04-08T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shongtong Karcham"
+    },
+    {
+      "title": "Shongtong Power Transmission scheme comes up for fresh bidding - T&D India",
+      "source": "T&D India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM21Jb21lbnVLV1VnYzdMSDFoWHExZ1Q4dUJSbnZtajFvU0NkYmJLMUxLMlpnR0lFcXVVYmI1ajZSNUstbDFpUVpJdUNuT3ZxTFhDdVF3bHZRWFBhMFozYk94NTNEWi1XMGtwSGJ5WkEtZjJpTV9hRnBtXzZhUWVud1pTVFBweUY3eFFFYVRLSGEyd9IBlwFBVV95cUxNdW1yMkEzRTlrRVVzVmJXTG9oMXFjSkd3blhEMWJwdDdNd0VYZjRQc2ZEdTQ5SHBzM0oxUnZtTGFKY2JrRl9RbWFVSldOUFdkelNHSjdzWFpnQUdjeklhZ2wxc0JYRWtRZjlBNDcwTDJNeVh0bTJkWjJuZUFDTEVfV2tjYlBIME5FOEstRmdaMEN0dER1Mndr?oc=5",
+      "date": "2025-09-10T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shongtong Karcham"
+    },
+    {
+      "title": "Shongtong-Karcham gets 2026 deadline, HP bets big on hydro - The Times of India",
+      "source": "The Times of India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPalAxaVAwY3FhR0wwcklfWHZhSkx6OG9tOXNNeUhYSUFGSVo3d2NxYUlENF9ObURUc3pPbUpRdHFzcHM2a0c3RVZ2S1VUNV9hSUU3akxDSDNiVTNIeG04MldBNW83Nm1ERFVFaGxmc245bnBqS29UaGdOZ1lKMmlDc25nWEo1aTdwczd6RXlNOU9HVTdYM2dRMnU3SGJVTWV5cTZoZl9jalE2MTc1eGR3dzFfN2JGTXNkLXA1Z2EwVzhNbTdkY0hhT0J0cXAzaXVI0gHWAUFVX3lxTE9leE5QR3lWX3FDQWtScjJyVjJ0bUFKTTI0RjBqZ2Q4ZWtNd0RHR0xNNzUwMVpCbHJ5bHViUk9tNGJsVW9uZ0lhZVF1dl9OcVNDYlpoWHo2emNfV1ZwNTdqNW0wWTFnckliNEhzcVBCQ3JEeGpDMHFidHFQVlhwRmF6S2g1al96dGhrVlF3eXh6dFZGUXpIbTN5a1Bka1h5ZFpjcXdweml2MlNvUTR0YTFRZ3JXNGxlLXFFc1BVMURxYWxHejQzZ3B6LWh2WE1QYkZGbnpVZ2c?oc=5",
+      "date": "2025-06-10T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shongtong Karcham"
+    },
+    {
+      "title": "Hydropower evacuation scheme in Himachal may come up for rebidding with revised terms - T&D India",
+      "source": "T&D India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2E2cWcySU01R3JjOVFjTk8wT0o4c3FmQ216QW9lbkowczBybWplc2xoRDMyV3pRY2FCdkpjWGloSjhXM29QUnVUWTlGRXFaUF83ZW1qdU9kWG5ibldsemFOekYtSjBMcWZ1NW5tZEw5b18wS2VOY0phTVZVR29vUjMxdC1Pa1FjVy1HRW1oNWdKandOUFF5Mm9yQ1VYVE1LZTFjYm92VVZNRnk2eHVDM9IBtgFBVV95cUxPYU1ZcnBJNUlYSFdfQTRoTnE1R1pNWDRldWdydEtna2wyOGZ4eUhCSjJDc0t1eG1Fb1J5R3kzM0dWOG03QTd0eGJMWkowT0I3eTdjMUpkSnBWM1JxOW94YWZ2SXhSTUkxekx2X0JicnNtMGVXTmxtQkl1NjZhOU0tWkJPZ2owbm8zM2VUSEduLU1EejJVd2otUlQtNWZvb3ZmQk5MRmNsRDdYcUpIdGJqdmg4blZaQQ?oc=5",
+      "date": "2025-03-27T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shongtong Karcham"
+    },
+    {
+      "title": "Bidding annulled for hydropower evacuation scheme in Himachal Pradesh - T&D India",
+      "source": "T&D India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQazIxWUllOExUcGhxeTE1R1NENVJJMVpRdzZlcUZvZnJIWU15dU5fY2dQV3hfQWJuTEcxLUgxTUlLOW1GUG05blNON2wza2Qxd3BQTnJNWlBQUlpPbUhUZmlPZTJ6a0J5ZWZDcHkzbHlwUXN5TFdpR2FaX2tXcFZTTXVyenRWTm1OYWNISHJVbVIyRTlzcVJJVU1HSdIBoAFBVV95cUxPU3ZpeTlycG5rNF9PWVZVZEROXzNteVBZcjVNWHNnX25hX1lubmZCVDEyMXhzVFd4SFNDUzliVDhTOUpEeTZta1Z3MnRsODRtZjV3Zm9RZk5FOEVBcGZwakRGQllISGNaZlZoUGxodXFaS3J1Q0V4R1MwN0NfeTJPUlgzU2dQRUlUR0lJRHlfOE1IYmYzcmlZSV9zQTVZa3lU?oc=5",
+      "date": "2025-03-10T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shongtong Karcham"
+    },
+    {
+      "title": "Leakage from hydro plant damages portion of NH - The Times of India",
+      "source": "The Times of India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZDdBYkF3dlF3c0ZlbGFlTHNTM0l1WEVSdEE4dXhaZHlyWENuZmQ1OXpDYUFaNDFjekhYR1lNM3ZPbGgwd1dmWUU3TXZQWFE4WEFBVXB6WWoya2ZWTWhFQ3pLck9LX051ZS1pNmZwNklJb0M1V0tzd3Uwd1E2Z05MSTFnTlRFSzk5YzNFcE4tSTBJTXdKeVBxZHIwb2JDbWYyQWtTWFZJQ01Fc0ZZRWFXU0JjNThHRjB3VXZHRll4RTJ2bFF5WXQ2b1R2YjEyY2FvYXdXaHBuZWlpX20xUDE4WmRRNm5kT2VjckRjRm9ldEl3b1V3eGU3aEwyYXRKWVNHWXVEVHc1SzVpTDU50gGSAkFVX3lxTFBmdElveXdpSmlNaW5qUjdMY2lhNDNLNm9zYl9laklhemNIXzNVZWYyaWpoNUtoMHZGMXdVLTh6dDhPWm43ckR3SldDblJIWkV4S2ZiNVQwSWUxaGFpNTRzTEplV3k2cERGaUIwaWRWSzVWTDI5c1JjU2t0ekxaclJyTDRISy1iNUJOQzM1bGM0YVdObTcyZXU0ZkpJd2xUT2MtUmdiYkEwOXBNTjNIV182Z0hCMWVUb0tFcmE3M1BPUTY3R0duWFMzZ2lFYnN3aU55VUNSXy1DLWNCNlF5RDhfYzJ2MWlHR0JfNVpZa0x6NW0xb1l1d1JwTDlOcmhHRkRMeHd4czhPV3RNeF8tRjVieEE?oc=5",
+      "date": "2024-11-18T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shongtong Karcham"
+    },
+    {
+      "title": "Nov 2024: Shongtong Karchham HEP Tunnel Leakage in Kinnaur-Himachal Pradesh - South Asia Network on Dams, Rivers and People",
+      "source": "South Asia Network on Dams, Rivers and People",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3V2THQxUWl3cHROUm01bHhuYVgzelJrTk5keTM1Tm02MjVDdWp5RDhYX3dzT2J4OTJfTVFITUNDMjM0TFlmLWdLV1JONHBzanBrSmxrS1RaZFppWUI0VkdnZU91c3U5amh0a2JGdDdsZ05xT1Q3V3YtYmhzSjRhYnVHUjNidlVMYl83MFY5ZS1vMzVEQ2lkYnNsV0piWHJMRGp1Y2ZZTQ?oc=5",
+      "date": "2024-11-17T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shongtong Karcham"
+    },
+    {
+      "title": "Kinnaur hydro power project to be handed over to Himachal power corporation | Hindustan Times - Hindustan Times",
+      "source": "Hindustan Times",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVEMxYWF0Y2JwVXNWcGs5aDY3QnBUXzhrRkdxV1JuWFlmXzhoT2JLLW1lWHpRV0R3T09LbGNrVzZCZ1R4WEU4b2N2WGVVUEhraEo5RnpfUGs5dEp3cGxWbnBITzAzTkJ6aDc0R08wclRDaXcyaEJNRlBpdkk3MUVSUHUwQXU1Zm1KY1h2UERESWtSSVR1cFYyb0NEbkxDM0VselBMZk1rVzlFZTE3RzNSbzJRVVhrRVlFUWlqVGVRQlUwQVVocllIbmNDM0N2UEIyclRTQklHaVlSaFdWVzNJa2xRcmHSAeoBQVVfeXFMTVpNd0FJOXQ1dGZ6d2tBc2xTeURra3R4bS1ZcVItVVpoeWpiekNESk1KMXlDSFQ2eV9IVjVtaHQtSDdPNkwxa3VDLWxFRHY2enpxTTBrTkZNeDlvakVJSXNmVFdIRXdGcUJDRWxpLXNNRkVxWjZDaUlybXB6ZXNtRGJtM0U5TkFpTGtDclhvWUtMd0hZdjFYeW14ZzBsTExQSkplM0F6MmVEeDlkM2prb1RKLXVwZjk1U0g1TlhLZUhaQWd1Q1Z3OThsMHl4Q3lQdFd3d29vWUhuTUp2cUkzYWRFZG5IQTkwUXln?oc=5",
+      "date": "2024-09-21T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Kinnaur hydro"
+    },
+    {
+      "title": "ANDRITZ installs draft tube for Shongtong Karcham HEP - T&D India",
+      "source": "T&D India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWUlKNG5VRi1OOVdZdVYwY3p1U2hfUjh4Q09SNTZmM2oxc3B1Z1RsZVJ4SGNYVTVJQWl5YkkxUUk2bGpPNG1SR3VjSVB1SmU3Wm5VMEhaakhlVWZfZ2J5Z2tRem9TT0V6ZEdhSlkzZUk0dmJfZ1VnTmF2blFhRUVyREUwRWtmQdIBiwFBVV95cUxNQUYxd3F1bTBMYW1kRV9pN1g5V3A4R29WV2JpRzlqbkFXSU9TTG9tVlZTUzBrUm1paDVOb3VZRFl1azMzNHRvUVNPS2xyUlV6Nk5wV2xBMzlVdUpmdUZ3dlVnVGtLOU5NRnNkcld1WVowclVuS0JsaE9ZcjFzakt5MXNfR0NabnVpY3FZ?oc=5",
+      "date": "2023-08-30T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shongtong Karcham"
+    },
+    {
+      "title": "Kinnaur: Shongtong-Karcham hydro-power project controversy, explained - Ground Report",
+      "source": "Ground Report",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSlFhRF9DVWZ2UFpPaXNTbnlaSHdQTFZtLS1Gb19YUVVjVDVHWkRFNERhUlhRbXFxa01CNUdHZlB6MkVQS1M3dGJabmFzSXlERVFrWXhWSElkUjRScE9rdEdZeE5DVVhKN2xMMDI4OUpma0otN3YzcVlJQXVVME5zWXpua2VibU1QWm1sekViQ3F1QVVJalhlTFZBU2RZZUx0WG9vVmJ4SDRHRVhj?oc=5",
+      "date": "2023-05-19T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shongtong Karcham"
+    },
+    {
+      "title": "Fatal Disaster at Shongtong Hydro in Himachal Pradesh in June 2022 - South Asia Network on Dams, Rivers and People",
+      "source": "South Asia Network on Dams, Rivers and People",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaV9lY2hCa1JnVzB3OWhBUmx0dlVCUXVGUjNBSXozZV94T1B4QjFMQ29ndWVKUVBMcVZDY2htVkJ2VmYtOC00cDUwZnd4cUdnWVdwaTQwclVrTHJEVXNFak1LdFJlek80RVAtM0ZESGREeDA2VkN3VUt3aVlCblhuYUhnVGFOX0xJRUhFSkpDbm1rWUE2R1RObDlXVEM?oc=5",
+      "date": "2022-06-22T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Kinnaur hydro"
+    },
+    {
+      "title": "Kinnaur Hydropower Project: Tribal Lives, Environment on the Line, say Residents - NewsClick",
+      "source": "NewsClick",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOXh1enByVHhuY2pWcGF0WklhVUZJOGdibHZxSTRMclF5ak9JRGpQMEFOSmVnQXI1LU00VFotbVdMR0lEVTluMXJUS2FUM3hZcHVoV2JKTWRvakVLbnVnazlYVW5oc050TnBocjZjTjhSZm9vQnpNWlNwMVpLWXV0emg0SkJpa0M4UEJuV3JhUEhrSzVGVkHSAZsBQVVfeXFMUDFUUGliSElOQ3dmUG15QkVYNEVncTlsWUlUVlNHWl9JUUV5SlFQQ0RubDJiYnhLSHNTa3Y1SVN5LV9DQnNCNnRHNjVOR3JGOW5raDI3dzdZSzJHeHhQWUFERzN2NzB3SEJpeGhtRWJJclBjOU1udzNyNkJjQWdSVmRnU0l4a0dYeXJGNEgwNFhlNUJpb1kyajhIQkU?oc=5",
+      "date": "2021-08-28T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Kinnaur hydro"
+    },
+    {
+      "title": "Locals Oppose Jispa Dam Project in Lahaul and Spiti Valley - Land Conflict Watch",
+      "source": "Land Conflict Watch",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15cHBQTFRqVk9BV09Qd3AtM0ZvV0I1MU5MX2VxM0dKYmtNa3NLdDR0eTNGRWpXYzhCTHlEcFBMVUg0QWJZRkhiN0ZmMGNhUV84LUtVVm04UEw4Qi1yTzVSOWktdFJIM3p2V0swcGZR?oc=5",
+      "date": "2019-10-30T18:09:28.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Kinnaur hydro"
+    },
+    {
+      "title": "Himachal Pradesh Cabinet decides to allot 780-Mw Kinnaur hydro project to SJVN - ET EnergyWorld",
+      "source": "ET EnergyWorld",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYUR1b3B4cl8xb1F6MDBnLXh4WFdtcE5JTkdCY0dLU0R2NmtIb3lFemhQVElBemtGajM4dzNqc0hMRm0xUl9xS0ctMVRRTU9Icnk0Qm9IbExpTEJhd3BPcVIzZjRDT01EQktFWU5mNFNENWh4aG9sQlR4UzY1RlZBdzNsdGp5ekp0cklCUEM2NUdpRFY1Q3ZFLWRONDlabHF5eGVwemJZdGRCUWZuXzRxd0x6S3JYMEpmVlkwWFF0X2VmMnQ1NTVlNkI1NlV6QUpRaHB5MzIxbGFzajhNLWVz0gHkAUFVX3lxTFBoekhlQXlGNWxUejhrTmF1Y0FRYXQyMTYxdFhsb190STlZM1dIbXJWQUJEMnZkNGRfZjlNaWRocmpRNzBybkNPdjBFMjVFRUxob3BMRzVHZExQb2sxSXJRX0U0bDN0clplNmFaV2VISGh0SzloOHRaUlZ4NWhqSkFramVaZHRwYTFLdHBOUHVFYmpHUngyMWtIenFEVmVvZ0tpaVVTMXI5UjMwTUFRTmFtejdJeTBlOElCWDM3dUFWbXlBTnJRNnd1WTZ6YV9FLVVyemhJSHYwYzZBckhndHBITXZBRQ?oc=5",
+      "date": "2018-10-24T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Kinnaur hydro"
+    },
+    {
+      "title": "CPM demands vigilance inquiry into Shongtong Karcham project - The News Himachal",
+      "source": "The News Himachal",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZmxrVEhhSWQzd3hNekhndXJXSFE1ekRoQmlCMGlSa2hwV0g1NmdVOEc4WDBEWjFEaGN1QnJENi1LczU5eWFMd3l3YlZUNFo1UkNadUlyVHU3Y1lKWmptdVpvLVVjSUlmSWpqRVcyZXFDM3pxSTAyZ1h6Z2hpYmd6dmpubFNPdE1BU1ZUSHRDcy1zNUhWNWlKNHNfN3JYUQ?oc=5",
+      "date": "2016-06-25T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Shongtong Karcham"
+    },
+    {
+      "title": "Kinnaur in crisis; Sheer Negligence in hydro projects claiming lives. Who is accountable? - South Asia Network on Dams, Rivers and People",
+      "source": "South Asia Network on Dams, Rivers and People",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTmF3RnV1U2NVQ2VacTFrTE9tVGY5ektoYkZwdEFxUmNvZkl5dWVxN21tSUJ0M0lvLVRzTHFBbE5LdHhNZzlrVG1fVy1IRVZUeVF1NDBGRVBZOG9BVzlJMlB2b3RGeExpcU1ndWg2RGRDUWFNMXBleEo0aVBtWHZXS1NyNzNvRDA5U28xakh1cFFhRG51cnU2cFE1NEtiVEx3eWVMS0xLU1RWdGhabWlRNmZLcHdfMm8?oc=5",
+      "date": "2015-12-03T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Kinnaur hydro"
+    }
+  ],
   "methodology": "Google News (India) en-IN + hi-IN + a small static publisher backup. Phrase match, geo-blocklist (off-region stories dropped unless Himachal named), per-project exclude terms, URL + cross-portal title dedup. No automated sentiment — open a headline to read the source."
 }
