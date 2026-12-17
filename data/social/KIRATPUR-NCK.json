@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-15T14:30:38.849Z",
+  "updated_at": "2026-12-17T22:37:30.098Z",
   "project_id": "KIRATPUR-NCK",
   "counts": {
-    "press": 232,
+    "press": 231,
     "gov": 0,
-    "en": 134,
+    "en": 133,
     "hi": 98,
-    "total": 232
+    "total": 231
   },
   "mentions": [
     {
@@ -24,7 +24,7 @@
       "source": "PropNewsTime",
       "source_id": "google-news-en",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX0M4WF9XOWYwMzJpSkJ3WkRVcm9YUTdScW5JWUZ6cjE2dHQtZkM5YnVBaWdGbzZkX0FrNTdINEhVSExXZ2pMbEFPb05XVUd3T0o5RTZiUC1rdVVQRHg3YWozTkJNUzk0YWE2ZUpLMkljSk9OVWJTRXJCbnItay1ucmFRbmsxV1BobWdDQmptRHdPZm1zVmRkRnVCOTJZVGctQUN4Y0JlUG1VdWRsQmt3NHNPcWU1VXptUWVtWmxhWWNFT0ZpV252VGllLVhidV9leEM0eFN6ZDRQY0hqeDNn?oc=5",
-      "date": "2026-12-06T20:21:17.000Z",
+      "date": "2026-12-07T08:00:00.000Z",
       "kind": "press",
       "lang": "en",
       "match": "Kiratpur Nerchowk"
@@ -54,20 +54,10 @@
       "source": "Amar Ujala",
       "source_id": "google-news-hi",
       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQQnIxUDZpZFMzWjQ3eUU1bE5IQmdldm5nMVVMcVZnSVNQcl9Rc0MwVm1rZkRaUUlKV0Y5T0F4cGFKVzhLMGt0RkEyUm5jNkt3cWlUT29qeVR6S18wQ0JzNjIzSWQtcXMxVzR4QXdWeDZrZ01CU0FmVVBKUi1ZMmgxSVBOV3o5YXA3VnVmTVBtcTVSeXJUekRFa2ZicnMxeEpLQlBnTXpHckRFdElLZkcyc2piZ1pEUWV5UDZ2bUhtYWVwMVdWMGZYTXVsbW9Na0ZWcDVacEtsNURqN2FlUDQ4MHhCVmg3Z3BtZmVKc2d5cFJIamdLU2k3TWhJdTg4Wk1UOUpPN3BKdTRpeWNnaHFab2REaUQ0TkxGRUlUN2FnWUpVMFRT0gGqAkFVX3lxTE5KZ0lwVHFBWEh1S3M3VzZ5TV9wd0p3Q2MyWHFIX2VYRVlyZE1kWHBGV1B4YUFjVmh5aVkwbklqYVVzQjZjMnFSUnd3REY1Z0lhVDNUYUNMdXhkNHQ5Z1N6cFVyRkl1eXI0YzdOekVYOGYtNFpMUVZad1A5cnVxOUtibzh0Y0tmZ1NyeWN6M29qbUt0VWxFVi1mV19EMGVFYkxCZDZSZHlNbjlVNE1aanEwWnFOa3haVDBHUThSRVRYMXhWQkFxdGdLNUtDUmZtcllnbVdsTFNCV2hrZXpEMFlmQWtlLTBYa0JOalAxLUVZVFpIQXVyYkxKN1lCU2VMbHloQVktOTVJSVRpbjZGdU9aNmFIY2E0OTFOVTZ3bTJZOVc1QjBvWFY1YUE?oc=5",
-      "date": "2026-11-26T18:55:40.000Z",
+      "date": "2026-11-27T08:00:00.000Z",
       "kind": "press",
       "lang": "hi",
       "match": "Kiratpur Nerchowk"
-    },
-    {
-      "title": "J&K, Himachal Receive Fresh Snowfall; Traffic Jams on Chandigarh-Manali Highway, Rain Alert in UP, Rajasthan - Dainik Jagran MP CG",
-      "source": "Dainik Jagran MP CG",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOHNHVERWQnlWX2pCVkJuMnNFMW9fakxUR0hlNzlqaU1BTEFFd0tKWmxBUDFyck1Lam5ZUFRnQ25xdVdpVHY3RTdLWjNhcDVLRnBaTjBNM1h1YlZpWU90bnc2Znhva2FOeXFkdGR4SUZCSUhmeGNSLVUwd0FSUjExWWZwSE55LUtaTThiRC1ZSUszaVIzLWljQnZoSUZmVWlSd3NyRy1tSmdHb0p5LVN0MUdEQkpFdw?oc=5",
-      "date": "2026-11-14T08:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Chandigarh Manali highway"
     },
     {
       "title": "हिमाचल में बर्फबारी की खबर सुनकर पहाड़ों पर पहुंचे टूरिस्ट: चंडीगढ़-मनाली हाईवे पर ट्रैफिक जाम; शिमला-मनाली ... - Dainik Bhaskar",
@@ -130,6 +120,16 @@
       "match": "Chandigarh Manali highway"
     },
     {
+      "title": "Hanogi Tunnel Accident: 3 Dead, 8 Injured - jeevanutsahnews.in",
+      "source": "jeevanutsahnews.in",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sdE9lYTRrV3hfVnJkRHNRaUVGU0FCZkF2RmpEcmQzXzFYeHl1XzNrM1ZxbDFuSnYwNFpWWlB0ZzYydE1hUkJ4NFA5bzVBS2NXNFE5Umg3a0plUjFjU1FZenA4RWozeVdjRVE?oc=5",
+      "date": "2026-09-29T00:17:13.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Chandigarh Manali highway"
+    },
+    {
       "title": "Thousands Stranded as the Landslide Blocks Chandigarh- Mandi-Manali National Highway near Thalot - HimbuMail",
       "source": "HimbuMail",
       "source_id": "google-news-en",
@@ -180,8 +180,8 @@
       "match": "Chandigarh Manali highway"
     },
     {
-      "title": "Kullu : चंडीगढ़-मनाली हाईवे पर मौत का कहर! डोहलूनाला में स्कूटी और निजी बस की भीषण टक्कर, युवक-युवती की गई जान - HIMACHAL DASTAK",
-      "source": "HIMACHAL DASTAK",
+      "title": "Kullu : चंडीगढ़-मनाली हाईवे पर मौत का कहर! डोहलूनाला में स्कूटी और निजी बस की भीषण टक्कर, युवक-युवती की गई जान - himachaldastak.com",
+      "source": "himachaldastak.com",
       "source_id": "google-news-hi",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWGk2S2lOeWYyNU9ZVTl5cXY4RlJ1LTlucklMT2RWenJRWXdFMFdZaWhkWi16ank2OFN4cmxsUEZ6VEcyRmtJWDNPUVVkWUJESGhQTWRJOUYtVVpLVzRtNFhwc1JoVWdLejVVbjMza21sZF9lMUJvMnVndHF1bHl0NmdiOWltUklP?oc=5",
       "date": "2026-08-26T07:00:00.000Z",

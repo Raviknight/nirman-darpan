@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-15T14:33:15.742Z",
+  "updated_at": "2026-12-17T22:39:23.782Z",
   "project_id": "SML-WATER",
   "press": {
-    "n": 11,
+    "n": 9,
     "positive": 1,
-    "neutral": 6,
-    "concern": 4,
-    "avg_score": -0.145,
-    "avg_magnitude": 0.2
+    "neutral": 5,
+    "concern": 3,
+    "avg_score": -0.111,
+    "avg_magnitude": 0.178
   },
   "youtube": {
     "n": 12,
@@ -18,12 +18,12 @@
     "avg_magnitude": 0.65
   },
   "overall": {
-    "n": 23,
+    "n": 21,
     "positive": 6,
-    "neutral": 9,
-    "concern": 8,
-    "avg_score": -0.017,
-    "avg_magnitude": 0.435
+    "neutral": 8,
+    "concern": 7,
+    "avg_score": 0.01,
+    "avg_magnitude": 0.448
   },
   "top_positive": [
     {
@@ -49,14 +49,14 @@
       "score": -0.8
     },
     {
-      "source": "press",
-      "title": "Technical error behind inflated Water Bills: Shimla Jal Prabandhan Nigam accepts - The News Himachal",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMF9sTnB5eW02WXFxcHVxYVRiWEpsSW1NY2ViZ2I0MUw2eEYzRjZpRTNWZUxiNlRsT1VpdkVEdU1MamtyekdCMnNFaTR4LW01YlVTaHRkS0plRnJ0WE45bFN2OWRaX2tqOGRQUTl4VEtZeEdPbngxTGx1cTNGOXdid2JFRFdzeHZyYzQzRnlsMGZkVUxlNUNNMDJmQlQ0RnREN3l5OE5vc2hMZ0drWC1NMFJrVGhSSVU?oc=5",
-      "score": -0.6
-    },
-    {
       "source": "youtube",
       "title": "Sri Yamunaji is not happy. too much pollution and also sand mafia. Sri Yamuna is worshippable and should be respected",
+      "score": -0.5
+    },
+    {
+      "source": "press",
+      "title": "Shimla to face drinking water shortage as Sutlej Project suffers transformer failure - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ0FRaURkdlVEdDh1djBiZlFnN1RCd0p0RUltTmp6N2ZscEZVd3ZyQkx2RXlaZ2Z2WW5ic1RqSGVxT1dZWl85OGZXb3Juakx0ODdzVEZkRU9uVWR5R3RTbVBXN1ZKa2k1UFpibk9pR19XVDNRV05fR25vVzI1WnRtZlFnZDFvclhGMmZ1bVlNQ3JQRzhzenlTVzQtbEZrQlJ0OUl3a1ZwOVVvVWVobFA5dVY2cEtLRk8yZGFYOXVzWW1ERVJ4d1Nr0gHLAUFVX3lxTE84LVlBdi1KcWx1LU9zY0w1Ql9HZDg5WHQ0aVBlZnZHQUgyRzhBZTBmbjF1dW5aN1VzRTdNV0Q2SlE2cHpfMDRfNzNXNnJlVzRQQlNBVzc4X1FDNG5sQUY5RjZ3VUFBaHMwdndWdkJyVE92b25LQWxvM3dMckdFN1ByTkgwbTdGMUU4akRqVzBuYUt6Tmx1U1hHczhjQWJVTFFVeWNjM3lVME8zOFJOR21vcmtZRXVYTkZyQTgzSlEteUtXNnByQ0tKV2lR?oc=5",
       "score": -0.5
     }
   ],

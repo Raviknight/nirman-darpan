@@ -1,33 +1,23 @@
 {
-  "updated_at": "2026-12-15T14:31:19.101Z",
+  "updated_at": "2026-12-17T22:38:07.776Z",
   "project_id": "JALORI-TUNL",
   "counts": {
-    "press": 26,
+    "press": 15,
     "gov": 0,
-    "en": 14,
-    "hi": 12,
-    "total": 26
+    "en": 9,
+    "hi": 6,
+    "total": 15
   },
   "mentions": [
     {
-      "title": "वीडियो: नारकंडा, छितकुल और जलोड़ी जोत में हल्की बर्फबारी - Amar Ujala",
+      "title": "Rampur Bushahar News: आनी में स्वास्थ्य और परिवहन सेवाओं की बदहाली पर आंदोलन का एलान - Amar Ujala",
       "source": "Amar Ujala",
       "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdjFDaUdZellTUHlQTzh3QVBDcklEekFOZ2R6TVRrb3VzUWcyRkJsZVdYbFVUQ3JDbmRYUHRDZ3pwRGxGanRFMmdrQVoxYlEyOF9GdVdyVENLYnRxN1E4dC1hVmIyVjM3Z19sdWt3ZndvazJwcmhDR2xWVThHZ0NYeDlMY1czR05jUFJNNE8yYXl4dENRcVJwdUN6S3ZDT1BocVNrYWNkcjdJeGVPekJSY01OQ2xxMmkwNmRXdUtxcFViNkdxMmdjV1NackNqUzRjZ3htdDR3RGVuY0E?oc=5",
-      "date": "2026-12-12T06:15:24.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNTFpfU210bVdleUtUdlFJdFc5LU5ZZnpiLTVsMU9QSjdxeFdJWXcyYzR3N0NNMzNnQlFtbTZxUHVZbS1GTHVLZG51aG1ieE92Ulowem92Ykw5WHFkdUxOVXFCYlNVZXVfSGhZWVBpdjVfTDhKeXhYOHM3aFpyaVBwWmtVcjAyWndxd3cwRFhPUENwUHhfVDdGRHpRSFkwbTQ0ZENJekJ2WjY4NnVrWlpZMWFmRGtNQXFvZVgtb0FQXzVteTJUS2hXWlV5OTh5cjNYU21aT1IyVzBMUk1KanFMVllvOThCRm96aXp0UUJlNlIxbFFqVVh4MkQxUWs3ZUhKYk05R3hMaHVBVk1UblpXLXFiSdIBmAJBVV95cUxPYUZocmVCYk5PX3MxaElIckMybzktUjlKdEFlRk03a1FUSnBoNWt3NFVUNm5CeTJadVNnclBxcjNJXzVBOUVNSklHRDlZWFdmUVJOZ25SZ3hVcjVwQ2x3X3hPREhrWnpDaTBtMTBWWEZ5VmxqLWVEYmhuN3VIaGhraXZGZHZlY3FfeVZIeEE0M25iSGFqY2Zyc0lkYmhXWjdTS3JxMHlmdC1HNHV2TGxWRi1KSnN4anVVc29VcDk5UWFYeW9rNVpTaWlSV2xOVC1VUTZYbXRKQWlMZFZfTFV0YkdMRk9pUnVuYlZhQzZ5enJaRHdQVXNLN0h0WDRBSThwbDl5Q2gxSV9QOXNGTDFfcVByY016UnN1?oc=5",
+      "date": "2026-11-18T08:00:00.000Z",
       "kind": "press",
       "lang": "hi",
-      "match": "Jalori Jot"
-    },
-    {
-      "title": "रामपुर बुशहर: जलोड़ी जोत में आधा फीट ताजा हिमपात, एनएच-305 बंद; आनी-निरमंड का कुल्लू से संपर्क कटा - Amar Ujala",
-      "source": "Amar Ujala",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR185S0taY00wVDd0QmRGVXJHa2x4eEZIT3hVUVJZeXhWMWNJbGVEQnVUWE1JM3RaaGhYSWxtSkdRbnozMDhPM3BkeXFtcXBteE9RUHg1ZnBESkZ2N0I2T3pSSkgteWdxYVZUWG9YNDZ3b3VMRXZoNnNrN0pQQkpJc1BpOW15OGozcE5ldFNtU0NrSGdHX01PTl8tX1R5b2VwUU91NDl2dlphbzZBb0JadnhpVTdXQlcxajhOb25jQURnVkszc1BxaFRMckpwaFgtejk4eEV0emFTRTRBTHNz0gHkAUFVX3lxTE1aeXRTVFFTamhCY3B0SXhsWnJvbFBtcmhKaXZqYy03eEhWNkxHcXhHX2NwY1J3X19lWGh6ck5QeFJOZ2VuLVRNR01Ga1VkSGdjS1YzU1R2akhUaTlsd1ZpOVd6d1VpeDliUmJzcGNobzlVcUhKNGhEMFVEeGZNRE4tclNnVUNsWFNIOWJ2LXd5VWZZNnVFTWxid096akNlVndFd1hsLTA1NHkwemtPMDdDRlpaSHd5aDlpTXA3YlNpbFFwT2VfWlhDNVpyX1pJOXFoM1hyeWNndU42M1FCd3RMb0lXSA?oc=5",
-      "date": "2026-12-10T06:16:54.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Jalori Jot"
+      "match": "NH-305 tunnel"
     },
     {
       "title": "Snowfall leaves tourists, vehicles stranded at Jalori Jot in Kullu - The Tribune",
@@ -60,64 +50,14 @@
       "match": "Jalori Jot"
     },
     {
-      "title": "हिमाचल में बदला मौसम, कुल्लू के जलोड़ी जोत में बर्फबारी में फंसे पर्यटक; पुलिस ने चलाया रेस्क्यू ऑपरेशन - Jagran",
-      "source": "Jagran",
+      "title": "दिल्ली से हिमाचल के लिए खुला 'खजाना', नितिन गडकरी से विक्रमादित्य ने रखीं अरबों की सड़क परियोजनाओं की मांग, कई को मिली सैद्धांतिक मंजूरी - ETV Bharat",
+      "source": "ETV Bharat",
       "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUElmeVo5UnlyNlRFUEY1VXZlY0lpQmRWZjJYdTltT1VOX0loUXBYeFVLMG1qc0x0NS1sdzNQMVNmbk5ybk9JQUNEdjFkdTdXdnFJeTVhbGxlcVhXV2J2YXFNbmZ6SWJxdlR4RDVrYlc5QXh1bzZ1REJJT3VfYl90cG9qaW9xYTU5ZWFXaXJaWHpkSEhpQko0akNzVUxqM1NSWFctQ3JVc2ZoeDAtcDB4WHFhOGRhbFc4eC1F?oc=5",
-      "date": "2026-11-10T08:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Jalori Jot"
-    },
-    {
-      "title": "4.160 KM लंबी जलोड़ी जोत टनल की बनेगी नई DPR, औट-बंजार-लुहरी हाईवे होगा डबललेन; NHAI के अधीन करने की तैयारी - Jagran",
-      "source": "Jagran",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX1FfQ0dkQUJwQ2J6dUJSQnlYU21kWjRoRmh2WW9QM2F1WXpwSkdJMGNQQnA5TEZ0VWZINWlYWXB1bjhqd1Mzb3RlNTJRd1hmaHp1WjlXcXUycEVnTGI1ZmFjVUJpRWVCZ1FDSXd6eG1UYl9KdEFwRm1TNnFIQ1lJcnQ0LS1sZ0x5MENQREIxQy1SdWJVN2REUE5HRnBRNkVia0hNdG5BbUM3bFFpUDFEOWZn?oc=5",
-      "date": "2026-10-12T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Jalori Jot"
-    },
-    {
-      "title": "मंडी-पठानकोट फोरलेन: नारला से बिजणी सड़क निर्माण में कमियां, पुल की अप्रोच में दरारों से हादसे की आशंका - Jagran",
-      "source": "Jagran",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSFB5SzJ4R2R3ajZsS3VycFhCaHV4a1FrdHdjb0U3XzZwTTloUDlMQmhaM0V4X2dpQTQ5Wk1yRFBCRkZ0N19KN29JTzE1dE1qYkdBWmJZV29mZS1aY3k0Wkx0U0hpRFY1WTBZQ1R5LWI0OVRnRDNkMi02ZEVWMnhZVHBDUWJQam90dUJtWGhrTkppMjJKbkdlOHNTY3RITEZScThTbHhIX2NSR3ZMeENBc2lwaw?oc=5",
-      "date": "2026-10-11T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Jalori Jot"
-    },
-    {
-      "title": "Centre approves ₹25.11 crore to improve NH 305 stretch in Himachal Pradesh: PWD Minister - ET Infra",
-      "source": "ET Infra",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPcno5ZEN3c1ZaZ1BUTF93M0N5UmVfOTdmeTU4b1Q3c21zaGVWMzFfZUxZeW1JY1pPV2Z0Nks1UWRVLWJuUk15OE05UFRUMUR5VUQ1REtZQ0RSZ3F6SUdMbW5hMjl2Wm5UdUFWSmlNa2xwOW1TREZlM2E4elI4dzlJZzIxWnBPM1hpOTM3eWNRUDlKOFg2VnhZN0hyUDBLRmRjZGVueXEtcjRQdkVhelZFQm50ZEN5ZGRFMW1PLWNXQklaN1R1TXZOQ21pZXQyWHROdjFBaERobFY4VVFhRTVyUFVWU2JYR2IyQWh2anNiWVDSAfYBQVVfeXFMTXRUVHA4MGhEUG9FS1REVkFrYS16eDBIcGwtOXJvOWVOMEs0M2dEa3NtUnFyem1QNFlTdzM5VVFaVmhqNVg5bGZKblFNSWJSLUk2azktLVFhaEtXVUNsM0NIcUtPMUdRcU5SdGxDcEJNa1kyVVBuRlRKejBpMkN3Tnh2S194anRzTzRWYXRyQXNnbk8wbjYxdjhTbFFLLU5VNDA1UmlfMlR3a2tObzlNUkh6Y0dNSUhiSjd1dEF2WG1aR01XYkZjMHVUdWs0YThKMFRFRzNsRFVlT00tcUhwTjhTY3ljeE1UT3owRXZpWkxZWGF5ei1B?oc=5",
-      "date": "2026-08-07T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Jalori tunnel"
-    },
-    {
-      "title": "Gadkari Gives In-Principle Nod to ₹25.11 Crore for NH-305 Upgrade, Jalori Tunnel Proposal to Be Fast-Tracked - The News Himachal",
-      "source": "The News Himachal",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWEdRQXJWTnRCS1paTGh1Z0pJT0NZTDdHSGxkRjF5SzRPNTZ3aTZVMVo3T2UxNVE4SnMtTjVzenV3OG12MFUwNF9BYkk3WFlsT2RaZUxzdEVNNFFyUkpldXpuNF9wdVp3VzgwRXlzdF80V1BFTmFDaWs5RnlGYU9VaExTcUlxanlPTHFHOHVhTjNjM3ROUGZqTEYxZThoM1NZVFpkRDY0TFNHbDAyYnhDM0Q0WE1fNnVKcVphRlpLcV9Pc0pLZkN4NHZZanNVVk40bkNyT2xaaS1razZxUXMtMkd6NVd2eEk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObEYyWXplM1BSYXd4aENUME9PdUxvVDVaYjZUSXhPSmsyZlB2RjZFVDBnUjQwa0lfQ3NocmJYNC1UakQ2cHFZRXZRU19CUjg3dGluVU02b2RGVG1pNFk0bUtvWXg0WUtQbTQ4enJuSFg4VTZHRjNRSVFKcEhkQU9KSlo0NThOalkyOWFFTzhyajZSQnV0WEpNNi03YXgzcmtzTlhiQV9UQWVfZkpBcmpabS1CQlczb2dCWXUwYjhLVGtreHdKM1YwVdIBzgFBVV95cUxOTTJva1BfRWtMZVBOa2k3eUYtcU1wUXhleGZxQjJ2MUdTWHVZTnA0QVA0N1JycVp2WkN4aW9hY3VndWRCcWNrX1BxTGFvUEdPc0VVX2RGRFBETS0talU4dVFYd1RGZk93UEwzNlVGY0Q4NElJZ3A2UURJeUt3cW53WWpxWVNSNWx0anA5T1Rudk9vUkR4cVN2d0xhNE11VHRabnpYeVZjZzBCRUxpc2hvX01IdjctdTVqNktqVF96bG1zc3UtQi1nV2NldVZ2QQ?oc=5",
       "date": "2026-08-06T07:00:00.000Z",
       "kind": "press",
-      "lang": "en",
-      "match": "Jalori tunnel"
-    },
-    {
-      "title": "कुल्लू के जलोड़ी जोत में सुरंग निर्माण की बंधी उम्मीद, कालाअंब-पांवटा साहिब फोरलेन कार्य का भी भेजा प्रस्ताव - jalori jot tunnel proposal himachal pradeshs new connectivity hope - Jagran",
-      "source": "Jagran",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnE5Zkc2S1BLd29VVll6cjFtSk42cHl0R25FWFpEX2ZWcTJSYkU2WkpzQjJfbTkwUDZmbU5keE5zdktVM19iYVpLZ1V3MnVRQTE3QVYyeVF1c2p6Y041eUR2OTNROTc2d25kVmxNQWF2NXNxOUFXVnNCYnZkMmpRTVNRamJaeWFEZmJNOHNxSXRZOHZTM1ZFLTVKUGN4eWRtYTBqeTZHMFFXNHM5X2ZhTGdpcklMZThTMnpLVnc3eDBvd2pSN3c?oc=5",
-      "date": "2026-04-22T07:00:00.000Z",
-      "kind": "press",
       "lang": "hi",
-      "match": "Jalori Jot"
+      "match": "Jalori tunnel"
     },
     {
       "title": "3 dead, several injured as tourist vehicle plunges into gorge in Himachal’s Kullu - The Indian Express",
@@ -130,6 +70,16 @@
       "match": "Jalori Jot"
     },
     {
+      "title": "जलोड़ी टनल निर्माण से पहले ग्रामीणों ने रखी ये मांग, जानें किस बात का लोगों को सता रहा डर - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOME1QREVxdnVzZExNUlVBcDBaMzQzS1lrVkgtSUhFckFSelc0czNRaUVjTDJIaGtaYzYzR0ZTdzl6TnR5cGlvMnM0RDI3VEdpZEdhRzJkeThrNVZJN3hWZWI0WFNCZmo4M1czSDlVYlZWUUNxbXNxVnEwTVBMeVQ3eU9DeUVrQmMwY1I0aC05U0U3WExvc2VPUmE4M1UtUE8yTHZQSW9oelhJdWRfM3dLMXJ6NEhLemFHN3FOaC13dEtoa2p0RUxWLVlpb2RzY1Uwb19jMzJUWEduU0xPVDZHZ0k4T3Z4b3BR0gHuAUFVX3lxTE9Gbjk0WktiUkszM0lIVGlEdEN2d0xGNXEzY05kVWNKZUJuUVc3TlRHMlhLOHlGWVZBb3o0c0gwWjFka3NDWVE1NTdkZ1NqWFVpQk95UjZEUl94dnhENUttVGdRaXNsNFhfZ2RrTTVhbWlXbnZvSEhNRjZZLVZ1eVV4NjdzdVp2cnlleE4zcm1KWGFRdHN1dkpHUFExZFF3YTJRZHR2LUF5OGpTd2dTNUVlbnJWS1QzbGgtc3lBeS1GUDBrVW9SVUZnVXVyb1RTU0w0d0RRT0RvbVlvTUpLNC01UXlFS3E2OVpMbjl0Qnc?oc=5",
+      "date": "2025-11-10T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Jalori tunnel"
+    },
+    {
       "title": "फिर लम्बा हुआ जलोड़ी जोत टनल का इंतजार, केंद्र सरकार ने इस बात पर जताई आपत्ति - ETV Bharat",
       "source": "ETV Bharat",
       "source_id": "google-news-hi",
@@ -137,7 +87,17 @@
       "date": "2025-10-29T07:00:00.000Z",
       "kind": "press",
       "lang": "hi",
-      "match": "Jalori Jot"
+      "match": "Jalori tunnel"
+    },
+    {
+      "title": "अटल टनल के बाद यहां बनेगी एक और सुरंग, केंद्र से 1452 करोड़ मंजूर, 4.2 किलोमीटर होगी लंबाई - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYkp1ZzZQQTNrNGs5TXB6TWpUU201bjl2bWQ2eVo0T1ZSbmdoSmZvbVFsaTBWOEFPaVdpdmVCdW43dWpyVUc3N1lfSUFzS0twaE9HSzVwT2Q0X3VGX0hKSHplY1c3dEZBcDE5OWlDb21UU1VETjMtdTM5di1tcG1kakNwS05Dbms1RmJKdHpmZUZ3TEJFbWpBZVZvc3ZCbVJ3S0hsazRycDlSLXVBcFphOFBRdWpidVItb1hucmNQWFJoMlhyZ2RGWNIBzgFBVV95cUxNMnAwWlBYSnZCYThWOWdwTVJoR2Y4NkRqYjBNMXJjbWdfNnc5eXdtaUo4cHE2SGJzTnVaOEdhclpQSU1oQnJHa1hfc1o4N0NDX1d5Nnd4ZWV1dDNkMFRzVnFidjZsMmtxM1NVSEhROUx1d0E4RHZka0pHQkFBR2dEdGVvR3psQ1lOSnVMV3lSTDhxaGNKbDlWSXZlMUczQS05VmpJU1RPNF9laExUXzA1YWZESlgyU1UzOFhxdkE0bXBWWktyLUxyRzU3QXRVdw?oc=5",
+      "date": "2025-07-31T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Jalori tunnel"
     },
     {
       "title": "Centre Clears Rs 3,667 Crore Plan To Upgrade Himachal’s Road Connectivity, Tunnel To Come Up Beneath Kullu's Jalori Jot Pass - Swarajya",
@@ -157,6 +117,16 @@
       "date": "2025-03-07T20:47:42.000Z",
       "kind": "press",
       "lang": "en",
+      "match": "Jalori Jot"
+    },
+    {
+      "title": "ऐसे मिलेगा गुम या चोरी हुआ मोबाइल, बस कर लें ये काम चोर के हाथ में डब्बा बन जाएगा आपका फोन - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNcVFncmppSjZyVXlsYWl2dGFtMVZrRWZpbWQ1dUtEYkV2czNwRU03dWdRTUpJXy1QTUV1S003SS1Ybm1LNW8yV1N0OWRncUZyTlVMdzFPRUxHOTQwMURtV0FtMXhCX0lWdV9CdmRMdHM3VzE0Nno0YXd2cHQxQzdwMDJFTEtyN240cmJ4WDBFQU82bjFjNHBhQklnbV90YXdmY0ZwamxtcFY3V0NSN2RySzRWUlRWZVJKUm5yY0NlXzJkNmk5Vjh3dnVfeDdiZkZCaXlGUXZiWGMwRkp2VTVmekR0YUYzYll4UFE2U1RUaXpDem5RM203NFY4OU5sQmFBTkpJQzk5RVbSAY4CQVVfeXFMUHdwYTV4WFFUdlRVRHBaajJ6aHpCNzhwZFljc2tSczQxaTM0c3NkQ0cwZ3VyTEZJR3lkcHhOSVVVdHdPLWpQa3RjandDMml5ZHNpbV82Z2tMSTZwOW5Rc1VLZkZwYVZJQUtWVnVwNm9EemFteW5PTVhHdWU0V2ZoOFU3WjNrOW1XTHA2SUY5eWFEelJRNWk1Ty1wQTI3QUlwZi1TYW96UFJralROcXh5Z2ZmVnFhYmw4Q0s0MkZJOVpZOTBLMFhvVFVRdmJ6el9NVG9Yd0l5ZEwwcHFoUFNYSDctQzBiRHNGMWd1RG9KMXFJb1Bob3hsbGJxdHl5ZC00eGVxNndWNHhhWlgwekRn?oc=5",
+      "date": "2024-12-29T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
       "match": "Jalori tunnel"
     },
     {
@@ -167,36 +137,6 @@
       "date": "2024-12-29T08:00:00.000Z",
       "kind": "press",
       "lang": "en",
-      "match": "Jalori tunnel"
-    },
-    {
-      "title": "Centre Clears Final Alignment Of Jalori Tunnel In Himachal, Set To Transform Connectivity And Tourism In Kullu District - Swarajya",
-      "source": "Swarajya",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVFA3V1ZLZUt0c3VSSzFxdkFlU3MtMDJhcEJGcnVPMGdmQ21iMmdsSlNYNjFLUXpUdEFHdDVVQUs5YXFlemRCMHhKMXJPR0dMZWRxU1Ywb2lra3NCZlVncU1ick05NWpuTk9FSURQOWRTTHlhM0cwOUNBRVFaeDlTTTZYX0YzYVVCLVV1QXZTRHpGOGRMUzFlR1pVeHIzYUp2MHFUZ1J4Ym5MeGhnOF9qXzByeHhfQld1bk1zNVd6ZGFlejZvcUwtVkxJZC0xS0tlX0dNY3N2QktvQ1RTNGRTNlhqYVotck9P0gH4AUFVX3lxTE9raVFFSWEzVWNxRjVvcklNdEI2R0VPWk1WS2J0Wjc5T2lxTnZLQlZ6ZVl5S09PQXUxTTNOX3V1c3VoTHo0Z3gwRVl5WmpsMkdTSDRSaTlCMTNBakMyc2FTcXJSMzE4SXBEZFVEY3BNc28tZFR1c09zRzNfZXdzaEpWSHZLTExldTAwUWpveURQZk1iRnE5eW9NVmxwcnBqeW13UXJ0T1ZoX20zTDZiOFNKZHA2U0t0b1VCRFppdEc4YUpJX1NJRUNIaFJURnFTQ3VqbFRoY2ZyTlNMMm5nZlNnSHE2VVZybGhlQVdzX3VoN0lBMWMxOHRT?oc=5",
-      "date": "2024-12-28T08:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Jalori tunnel"
-    },
-    {
-      "title": "हिमाचल को मिला एक और तोहफा, जलोड़ी जोत सुरंग के अलाइनमेंट को मिली मंजूरी; इतने KM की राह होगी आसान - Jagran",
-      "source": "Jagran",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQUlTeC1EekFWLUlGMkZ4eWdIUkhzRlJqck00Q1JSYnNBaXJySTN5bEc1TnB0OHRQR3JzNksteUpMRGJTbFZTM0F6bW5HQUVNYThLX0NvREFFQ0Y2UGdiQWRKNnF5eXBYYmdJcDBGU2VIeGc1WlNSOUdvQTMxQXVpZ1RNSy05Vkp0R3RGeGU4YzBtenloOEJZT2Q1TTkxWjNoTWpTWGllVDJFSHd3VFNRaHR1U3hhanRiQV9GX252eVlIZzlWR1VzMEJScElwak1naEV2bWY1MnVZcnJpNHFmcg?oc=5",
-      "date": "2024-12-28T08:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Jalori Jot"
-    },
-    {
-      "title": "हिमाचल में जलोड़ी-जोत टनल बनाने के लिए केंद्र की मंजूरी: 4KM लंबाई; 12 महीने रहेगी आवाजाही, 3-4 महीने को कट ... - Dainik Bhaskar",
-      "source": "Dainik Bhaskar",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZnI2MDJDNjVKNG81cmw5TlRFTmJpNGd1UjJMMG9GMUNHd2t3M2VYbEVSdjNfeGVKeXZmQWptUkMtbDhfSnVUTlppTzJ0dlc0b2w5TmI3MUJ1LWZCRFNkajBOQTl2OGhyZmw4UzN6TTZWV2Q2RlVjR0FKMlpad1RVel9ZRmtkbmlxalREaFRJNldidFNFbDQtQlY0MkUzOVdtajk5NHJMTDdhLWNuMnRMSTBBbGllY0JjUFB0a21ZbkV0MTVseDBzM2lJY1hzd3kwV3VKZFVBUkNIVFpGQ0VmSnFCeGdUaDRPeW9FUdIB8gFBVV95cUxOUVd1eU1xOXhySjFySTVKU3BTaUdLNktoQ2J4Q3czeDdreDJVOUYzb2N2ZDA3U2tMdGxqUHdwLXFsUGVqdzdkY0lhcUM1aVNJSzd4N2Q5S2U3WV9hczB4QW5yYS15S05Rb0lyMVVVaE5lOU1WMG91dHV0My1qRzl5RkFWdmE3ZTNCTkt6RFBWVk5qZFZ1eGg5MGpBQ0lyWGt5UXZnMkF1YW9ubFNyVFRlMS0xQmYxSGRhMFV3bllneW5sU2s4S1FESFJPQW5GWmx6U0Vnd2FUMkZMYnZCOFpGVXFDLXFzWmxadUE3MmdWc181Zw?oc=5",
-      "date": "2024-12-27T14:14:14.000Z",
-      "kind": "press",
-      "lang": "hi",
       "match": "Jalori Jot"
     },
     {
@@ -207,7 +147,17 @@
       "date": "2024-11-20T08:00:00.000Z",
       "kind": "press",
       "lang": "en",
-      "match": "Jalori tunnel"
+      "match": "Jalori Jot"
+    },
+    {
+      "title": "Jalori tunnel hearing: Locals reject alignment, say it threatens Shoja - The Times of India",
+      "source": "The Times of India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU0NvaS1qWlVYRWxYYnJCaG9mZFphSFJtNFdhaS0xSmZVdVppS1NralBLX3M5S3pKcEkzQ2lhNzJGUDJZbnhnSGVCeFhpb3oxUVFBVGVpaUZxaXRwT05FeE5lY0R0T1BpTjlzS1BITTI3QUV6VURpa1ZZMzhWZThtNWtsSmNXZDRxY2JDODRrdjNIS1NUYXk2MldoVXRyOTY0Qkw1V0V1YUM3d1F5cjUtTHg5d19sc19QSkc3dUZyN3hnWGJORXNsek1pZnN5THE3dEE00gHYAUFVX3lxTE9zMUZGcURBdTZNMGlNMGhjX0VKSVk1b2wxTUNFcWM5MDdlZFJKSW9xNjhfTGI0RmhBRGhCZ2VwckxrYWVWVzY3S1NTX0k3eE1pSTdaUFVZSFVvWUIxTk1hVy1mSk9BbTZialh6SGRQbTNaYTViQ0ZBVC1lbHd3c0NpQXpkTklSejRIakpCd3VvNjZJdVBTdE14bVpTSjJ3TnIzRU1UdFZWeG1DNjNDY1hyRmU4WjVfeDk4cXhGRmFlM21wTmRFVDlPTlBpU3FpenZoSWZESHJMYw?oc=5",
+      "date": "2024-07-12T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Jalori Jot"
     }
   ],
   "methodology": "Google News (India) en-IN + hi-IN + a small static publisher backup. Phrase match, geo-blocklist (off-region stories dropped unless Himachal named), per-project exclude terms, URL + cross-portal title dedup. No automated sentiment — open a headline to read the source."

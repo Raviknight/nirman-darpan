@@ -1,14 +1,24 @@
 {
-  "updated_at": "2026-12-15T14:31:40.626Z",
+  "updated_at": "2026-12-17T22:38:28.048Z",
   "project_id": "GMC-HAMIRPUR",
   "counts": {
-    "press": 102,
+    "press": 64,
     "gov": 0,
-    "en": 60,
-    "hi": 42,
-    "total": 102
+    "en": 64,
+    "hi": 0,
+    "total": 64
   },
   "mentions": [
+    {
+      "title": "Doctors Save Man's Life, Remove Glass Shard Lodged In Throat After He Drinks Cold Drink In Himachal Pradesh - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOb2hNYzgyTEd6RmZxUDJMVkk3bmNZWHhpNWdXVGZGa0d5eWREc0JaOGZzb0JneVhNTlhianB5QmNnY2RRWnA4THZGbi1lQ3dhV1lJcTJheWIxSmtfN3JVck9WUDM0SHVCVGxOUkJpTjFGWHNaTXAtZHRYLVlsUlFNempSa3MyYUxMQVRaWUdrdkRKb1drTWRQR0k2dWhiLWx2eFpYUmFVTFVudEZYaHpXWlFrN1dSOHZhMHoyWkpSRHpabk5vdkg4UFZNY3dhUy1aaXU4WllUSkFxVnRK0gHiAUFVX3lxTFAwUGVqTlEyMTZBM1VDXzNjODFoQk0tUWZiLWlkeDdhdWdGVG1CTElralh3cHpaUlZMUkFMR05ta29fRThHTUpNTEdhVDZRQnkxbndMZnlCdmt0WWlvWE9aT3JoWlI1eXAtMWhSOWxFRDBOXzVJQ05Zdl9DSkxpSDJjaDRiZ1Z4amVVdGNadjB3eWMxMUdCUm82bVIwMUkwRzdsS21KeGptM3E1dk95MWtRUVE5Ung1eGtGTWlqZlJwTjdPdTZwaTJyMU8ybHh6b1JraXpFNU1fVjUxZ1VKTHFvYUE?oc=5",
+      "date": "2026-11-20T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Hamirpur medical college"
+    },
     {
       "title": "Rs 4,000 crore added to states coffers through political will: Himachal CM - Daily Excelsior",
       "source": "Daily Excelsior",
@@ -40,16 +50,6 @@
       "match": "Hamirpur medical college"
     },
     {
-      "title": "गले में फंसा कोल्ड ड्रिंक की बोतल का कांच, मेडिकल कॉलेज हमीरपुर के डॉक्टरों ने ऐसे बचाई मरीज की जान - ETV Bharat",
-      "source": "ETV Bharat",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZmlzS01HRjlyV3ZOU3hYZ1N2Vi1FUVBHRGhYZVRNbUFGeWFkTWlmUk51b3RWaXpmOEgwdUJSOGpBNHR2SUI2YlpaQVFNeVlndTRwWTFiM1FQTW82RXlyYXI1V3c2amwyS2hYbVQtSFB5d1F2MzA2QjRpOElNdFFfOTNES3Jjb0JoNVNDeS0ycHJZT0Rka3RBSzNMV2gzRl8wQlNHWU5pLVluSGZSTTFya0YxbS1JeVJVTThyQWgwRWFXbGozZHVDT2FaUGRZZlJnMWJDVk1TbnB2V3JKbWcwbtIB5gFBVV95cUxOdUtXcndROXZtTmZTMXBtMkdwVVlaMXdMR043aXpaODdnWUdZVnVQUzE3N0E0eXZqOTZRM1VQNURrM1FTd240WFNQTmxMNHNHaHZJSzg2MVk3U3V6di01R3lmRkpaNkdtR2hiSTM1WjdvTW84aUhBeU5Tai12azJOR2Z6MVEyQmg2aGlEbWF6cDk1X1BndUc3RUEyZGVhQ3RtQUMyeU5RRnAxTTVQVXVFX2ZtemVvMjBLRS03VFd3ek9mNFZ1QThWamxta2EwT05pU1dhd0pXY045MFp3YmJpVldrZlZiQQ?oc=5",
-      "date": "2026-11-20T08:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Hamirpur medical college"
-    },
-    {
       "title": "Himachal Pradesh Government - himachalpr.gov.in",
       "source": "himachalpr.gov.in",
       "source_id": "google-news-en",
@@ -60,13 +60,13 @@
       "match": "Hamirpur medical college"
     },
     {
-      "title": "हिमाचल के तीन मेडिकल कॉलेजों में खुलेंगे वृद्धावस्था चिकित्सा विभाग, हमीरपुर और अन्य अस्पतालों में भी बढ़ेंगी स्वास्थ्य सुविधाएं - Himachal Now News",
-      "source": "Himachal Now News",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNW1yLTdiSTdpS3RxMm1veElhcm5XVGRsRjVMeGU0aGdGZl9DUXhzbHJKdDQ0Vk0wVERhR0NUdlFRZ0kwYkZ4b3FjYjNCLS1MZVNCcEJ5NXJjWm16amhrZ3NfLTRPRUNHTkx1OU85VHVuN20yWGp3MVRFZ2xXN2VhN1RjNHQtX194V21CSEp0eHE3WTZmOG9PcVhKVlpkTE1M?oc=5",
-      "date": "2026-11-14T08:00:00.000Z",
+      "title": "Himachal Student's Fall From Hostel Building Under Cyber Fraud Probe Over Rs 3.5 Crore Drone Grant Claim - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbnpKOGtrYWNQUC1ZYjhGU1JLTm1pdXBJMkZyVVdBY1hWTEExVDljcmNNR1ZCQUgzRllySW10N2hEbXVDaVFrVVVRZEFfWVFGSUw5c1lad0lLUzVXNVhfbEhVY0U1Y1l1VFc1WG1odjNVVGY1LWFZNVVWTEJPN29OZ2haUHhIYVZTZ1pZTHN1YnFUaXdoN0liZXA2dHBXT2FhRXFjUldhVmNRbFVmdUdxOHNZQUx1WnZPUjZrNGd3RDhMWWdzVVdLbEhKVDlDZ1VUaUJPM1k4YWVvYVBjazV1ZWJHVTlubXRER0QxZlJB0gHzAUFVX3lxTE1ENVVpazd5SkVZLTh5UU9GSVQxbkJMbl92WGx0eGloUjVnS0RxSzRwa25NNEY1NGU3SmgybFRQaHpsejg0b3JWTjV5N0FaM2M5TENtOXl5T0JjTWR6MEhjWDFKUm13OWttc283TmdwZXVKaUNTWG1uTmtmNVdPRDNHNm54OENHYk5hc3VfcUd2UnhydzlCNEtNbGFmS1NEREZyaHRCQ3k0dGpkTFFEdU9GTVVCaHlkTGNGS3pxdkMwNm9haWdoLS1qdXZaam5kNTBBVDBVV3N4MzdzbmhvR1N6OXpFNTl5QS1RVVNNYk5nT2ppRQ?oc=5",
+      "date": "2026-10-29T07:00:00.000Z",
       "kind": "press",
-      "lang": "hi",
+      "lang": "en",
       "match": "Hamirpur medical college"
     },
     {
@@ -74,16 +74,6 @@
       "source": "The Times of India",
       "source_id": "google-news-en",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWEpObHdXQi1IU0FTQzJHZk9pbTJtS1FWRFlBcGlFdW92ck9MUU9raHdsVDhTQkh2aTlhVzdjVGdVWFJYbFNsc3dTbTc2b1ZOOXFXR1hMa0ZTWGN0MDh3TzI1bmZEWEJ5bThyNWliS2lpam5CeFNoS0FheGtwei1vZERrQnhaeWZhZGc0WXpQS2hmaTB1R0ROSVQyNHUtX1V4cHEzU0JUSFotWVo3dXhCalhYRlBCYVBHM085VGYzbEF3T2ItZ20tM0JacnJmTmhYZXZzbEtoOFJ5ako3S240S0owbWVaZ9IB6wFBVV95cUxQUWJ1QThHcGpockx6c2o2UUZjeFNQVEhjYkI5MmdtTW9zVW50SEltMk9FQlR3TjdXeUxadTMtZDZndFRXTEgyeUhOUDlrVjhOdDN4YUtnejd0RjBaOXFDM1BJR3RFa3V1d2JoRFExY1JuZXBqaElQY2xhS19fejdKY0psS1Z5bTNzNlVfQVMxNXNoM18xWlF0ME9uWDJWUzh6UW14c0pXS0gxYUQ4a3dDYXVPaXlCY2xZY21qajlhZkZ2RkhGWC12NEFFNEI3LVZqQ0E0Znlid1pBdzQzZW5QekdPV1p2TnJNNWlR?oc=5",
-      "date": "2026-10-28T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Hamirpur medical college"
-    },
-    {
-      "title": "Himachal Pradesh plans MBBS internship stipend hike, AI push in medical education - India Today",
-      "source": "India Today",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbHkyMTE1SldTaUNJLXRHWUJicHd0b192TkYxOFNRdGp4d1dVUXJ6aHFqekZtenhVZm5NVDJtMWQ0WVk1MjMxSDdYbGdRNXN4Q0xNbWpUeXVjVUlXYXhtWXpKYldJenE4c0dtOHdZZkwwcFlnVDdkaFl2RzZZWENQZjRkaGhYcjhUdHc4LXlObkIzN0x3U1plRGFidHR0bHNCUVF2RjRPM3dad2hGNDFBVU0xT3VLNE1iY1hwci1nd3A0Q042SFlwcVhPRU9iclE5SlhmUmtjdDBSQVp5UklzajNQNTBWajRsZG9aMVlDcDVVektqTkgw0gH8AUFVX3lxTE1TTnVZSGtGNklLR0t1bTQ3czVjQnpjaXVWOUJqZFRaMzFObUFVVzV1Tl9mMkJmVUstMjF6RkN0SmdlZjhscFQ3RlpUY1JxZldpVEhrYi02T2hxXzhZNWcwVEpsV3dOUzl3Qm1SQVltajh6M0dkZnVzcnBIZ0puc2p3OGVkUWR2U1UzRlNxbEVCel94UEczSm5yWTFGT1RsQS02NmNlaGYzUTM2Z2JITWhRdWtKNFROUTFXS0RrTm8tZ1ZDaFU3RGZMd3pSRkJXS3lNT0tRM0dxdEpMeEo4dmp5bFUyS0pDTmw5RFh3SF9BaDlVcEs5R3hMLS1TXw?oc=5",
       "date": "2026-10-28T07:00:00.000Z",
       "kind": "press",
       "lang": "en",
@@ -100,16 +90,6 @@
       "match": "Hamirpur medical college"
     },
     {
-      "title": "Himachal Pradesh MBBS Internship Stipend Hike & AI Medical Education Plans - medadmit.in",
-      "source": "medadmit.in",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY1BQOXAzbWl6YzlQNVlXWE1nRFR1U1lzRlRWcFVZSjVab24xN1Uyak90MUk1azBPSUpsUk5qZFZzUzV2NVBsRnlqU2Y3LTNpcV91OHdPVFpXSG51TEVzSTkwMEN4OHZTb194a1Uwd2ItOUxydmtabmo3OGxtOE15ZUEteW1UdTVjNFpnSXJjV2l6THM3REJERm5n?oc=5",
-      "date": "2026-10-28T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Hamirpur medical college"
-    },
-    {
       "title": "Himachal Pradesh Plans MBBS Internship Stipend Hike, AI-Based Medical Education - Jagran Josh",
       "source": "Jagran Josh",
       "source_id": "google-news-en",
@@ -120,43 +100,33 @@
       "match": "Hamirpur medical college"
     },
     {
-      "title": "'हमीरपुर मेडिकल कॉलेज पर अनुराग लेते हैं झूठा श्रेय', CM ने नड्डा का धन्यवाद किया; कैंपस में स्वीकृति पत्र लगाया - cm sukhu refutes anurag thakur on hamirpur medical college credit - Jagran",
-      "source": "Jagran",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVnBDaDYycnZpbjhKaFk1VWZDQmVpVEFrMnM4dmNORFFtZURUcXl6cXgxWjliLWFpTzBvYTc0VUExNXFDbTVhdURfOVd2b1B2emNlS0lGNE9zWHRMUXNWaXpCdVZYS2N1S1Z6Q2x1eXVqYVl0bWlvOF85QmFsSEtlQmxkYUxOUk1pbjNKUThaT3VHLTk3cjZ2WkU2cU01Tm1KZGRDZUw5d1drWllkNnpuU05sQXpqbTRwdEwxc1VCREFCWHJhTV9WNzdQQQ?oc=5",
-      "date": "2026-10-27T07:00:00.000Z",
+      "title": "Himachal Pradesh plans MBBS internship stipend hike, AI push in medical education - India Today",
+      "source": "India Today",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbHkyMTE1SldTaUNJLXRHWUJicHd0b192TkYxOFNRdGp4d1dVUXJ6aHFqekZtenhVZm5NVDJtMWQ0WVk1MjMxSDdYbGdRNXN4Q0xNbWpUeXVjVUlXYXhtWXpKYldJenE4c0dtOHdZZkwwcFlnVDdkaFl2RzZZWENQZjRkaGhYcjhUdHc4LXlObkIzN0x3U1plRGFidHR0bHNCUVF2RjRPM3dad2hGNDFBVU0xT3VLNE1iY1hwci1nd3A0Q042SFlwcVhPRU9iclE5SlhmUmtjdDBSQVp5UklzajNQNTBWajRsZG9aMVlDcDVVektqTkgw0gH8AUFVX3lxTE1TTnVZSGtGNklLR0t1bTQ3czVjQnpjaXVWOUJqZFRaMzFObUFVVzV1Tl9mMkJmVUstMjF6RkN0SmdlZjhscFQ3RlpUY1JxZldpVEhrYi02T2hxXzhZNWcwVEpsV3dOUzl3Qm1SQVltajh6M0dkZnVzcnBIZ0puc2p3OGVkUWR2U1UzRlNxbEVCel94UEczSm5yWTFGT1RsQS02NmNlaGYzUTM2Z2JITWhRdWtKNFROUTFXS0RrTm8tZ1ZDaFU3RGZMd3pSRkJXS3lNT0tRM0dxdEpMeEo4dmp5bFUyS0pDTmw5RFh3SF9BaDlVcEs5R3hMLS1TXw?oc=5",
+      "date": "2026-10-28T07:00:00.000Z",
       "kind": "press",
-      "lang": "hi",
+      "lang": "en",
       "match": "Hamirpur medical college"
     },
     {
-      "title": "हमीरपुर में एलाइड हेल्थकेयर कॉलेज शुरू, CM सुक्खू ने किया उद्घाटन, छात्रों से भी किया संवाद - ETV Bharat",
-      "source": "ETV Bharat",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT3BkUWxsRFFKbi1GSjNUYW93T3JtMDUxRlY4R2dkb01vTHY4Q3hldTJjdjdwZ2FhVjBHZkF5XzgyaUpEQW5CWE1sczBwWnlRVV9aYTJKWFRVVVU0YmpmS21oZjBmQ0NkLXJteXVuTlJuSmVrU2FpN09OZjNSSm0xUG9fTmk3UXY4SUZhNU5VeG92dWktcWdhc3ZuOEtrYm1PWkQwRGhIak5tcW1RQ0xKaDZ5Um50OGNOUWF4RlpXdXVnb1gwNk9YU3oyRjjSAdIBQVVfeXFMUE1wSjU0VnQwTDY1WXNXRWVhUWJpdlJINnVzblQyLXBpa2pueXp6cDhyQzE3MExwMHJ2cDVlZkJEMk5jTHZpTUh1UVJmWGlYZVBNdlEzT2c2ZkV0ODk3LTc2VkZpYTdVc1djaW5zOTlzYk10dXFjeGJIXy1FWF91YzlCVzFOU0NRQnp1VUdacHdNNS10QnhVcTBsVEs5S3RNS3lzM2pWWXBWNThLNlFWT3ZRam12VGNZUVdqbmowTVA1Z0VXaDE5TlVNczlWdno1Z3ZR?oc=5",
-      "date": "2026-10-27T07:00:00.000Z",
+      "title": "Himachal Pradesh MBBS Internship Stipend Hike & AI Medical Education Plans - medadmit.in",
+      "source": "medadmit.in",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY1BQOXAzbWl6YzlQNVlXWE1nRFR1U1lzRlRWcFVZSjVab24xN1Uyak90MUk1azBPSUpsUk5qZFZzUzV2NVBsRnlqU2Y3LTNpcV91OHdPVFpXSG51TEVzSTkwMEN4OHZTb194a1Uwd2ItOUxydmtabmo3OGxtOE15ZUEteW1UdTVjNFpnSXJjV2l6THM3REJERm5n?oc=5",
+      "date": "2026-10-28T07:00:00.000Z",
       "kind": "press",
-      "lang": "hi",
+      "lang": "en",
       "match": "Hamirpur medical college"
     },
     {
-      "title": "6 महीने से सिरिंज नहीं, पैरासिटामोल और कैल्शियम की दवाएं भी खत्म; हमीरपुर मेडिकल कॉलेज में मरीज परेशान - Jagran",
-      "source": "Jagran",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMWdPeU1ZVFVaTDdtRDNzWjNDRkZuZWVjTURnSGllc3NrTU1YaldaVWlXY0ZQcTAtTkNUMjk5MVFJcUxiOW9RQjhyLTJ1N1RQUkVyRGFiTlpIeW5yYlptLUxGSWZIX0F2a0hDcnpRdzdiS29tU0JXaHVjTGpwbk13R1NXTkJlQVNJSUJhRFZBZ3hLWld0WGltS0pqWmJ6dmdZd0NhMWlfV1hFdDVBTGw3SndCb1RLVWRUakwxYXcwN0lzYzJk?oc=5",
-      "date": "2026-10-25T07:00:00.000Z",
+      "title": "Sukhu Inaugurates ₹200-Crore Academic Block at Hamirpur Medical College - HIMACHAL HEADLINES",
+      "source": "HIMACHAL HEADLINES",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUEpqRHFtNENUVTBOUW1qT2U4MFM1djAwSEZwTjRvNFVVUjgxaUVwSjZtYWl5WHBhTEZuWGZYX01TRU1nQVVjNGtVeEVMRVVkZEM0Z2xyVFpIeE4xR3dJVTBCVkY4TGxpVFZHVEVEYnNhY0FUbWxRdTIwUm95MW9kYzB2eWQzRjZhQ29xa0RSMVJ1NzZuQmFXd3dDYldYVDR3d3pBLVFfb0pEZWFlTU5VZXFGaDZ5Zw?oc=5",
+      "date": "2026-10-28T07:00:00.000Z",
       "kind": "press",
-      "lang": "hi",
-      "match": "Hamirpur medical college"
-    },
-    {
-      "title": "मेडिकल कॉलेज में दवाओं का टोटा, छह महीने से सिरिंज तक नहीं, मरीजों की जेब पर मार! - ETV Bharat",
-      "source": "ETV Bharat",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRDhWUmRkM1c1OFhyR3dRS3FQREtxY1pWX3ExeEJueVg5RG1Db256bjNoQTJ3ZVJOQXVVdi1NR0RfMWo5UGxJUEZHZFJMemdyclRxUXd2SkRaOUlvM0U4N3dNeHNWdGM3MGw4Qkd5TnZCbXR0bjVGNXRvX1lVQTVqWGd5blY3bnhqS1FDM0FBWWNJTFRtcEVhWlgzUXllMjJIN2JEVmRidkR2OFJtY204NG5pbnBsZFByRjFKQ3BRRnFobkJobl9kc0p3dDRnU0J2bVHSAdcBQVVfeXFMTWx3TmZrMUlPYjZfdUFGTGtLR2NKV1JXck1QZFE5TjE5RjhNVURsZ1pkdEVxa0ZSaFp4V3BLR2xtT01nOGJJU2hqZUNlcV9oX01zaFVHLVhsQy1uZE1hT0puRmtiM3Y5Sk82a1VEU0ZOMXhxT04tUVFfRG5IenVXWlRwLW5YLU1zQVV3aXNhSTNwd2lYcUQ1eEtpTjExWnpTM2pGS0RkWHYteXVNVmF3ZE1qRHlicjlqSEVRRm5YNG83R3Z0SHpGaDdEVTNUU3drZHJEcE80U1E?oc=5",
-      "date": "2026-10-25T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
+      "lang": "en",
       "match": "Hamirpur medical college"
     },
     {
@@ -170,23 +140,23 @@
       "match": "Hamirpur medical college"
     },
     {
-      "title": "हिमाचल के छह मेडिकल कॉलेजों में पीजी की 320 सीटें बढ़ीं, 597 सीटों पर होगा दाखिला: CM सुक्खू - himachaldastak.com",
-      "source": "himachaldastak.com",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc0U1b1VhZUI5SXpzSXVSbnUweUxqME03R1pYV0lUdnViUnZXOUctbkE5YnJ4TE5TRUJoTHhqTXh3S0dBQjVOYmJGb3h3LWJpZWs3UDIyeGpyZllWOWdaUmN4NkpyV29RLTNSRlRaWVRLMjFCRFBWRURmYjVoUGE0MEZoUGdlZ1Ux?oc=5",
-      "date": "2026-10-18T07:00:00.000Z",
+      "title": "Hamirpur medical college suspends 9 MBBS students, fines Rs 25-50K each for ragging - ThePrint",
+      "source": "ThePrint",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYWRta1dST0gxVWN1X2dCd3FHcmE2YXBCWEtuX3phZ3VCSDlFWTMtZGpEZkUxd3F1eUpPVzNPSUxaZTBubGVhaVpJU1NuZzMxc1ZCSXlQT1lGQ3pmYVN4S0lmQ1VOV2lkTFdySUlpTjNVa3FIOU9ERWdnbDR4NXdYUUZCUGxNUnM0cHg3VS1teXRRLTVKbjQ0Tkw4WnhKMHJhRWRDWk0zQVFYQ0dmSEpsU3N5U2NKcnhs0gG-AUFVX3lxTE9PMEI4bE42VzFUQ2ZVOVh1cVItMTBkaVcxUnJKYThHTUpNd2ZKenJWOHowNk1lVWk3RWQzNVFwNnVyOS15TzRpZ0RpM0RMSXFHV1FNbkcyaUNJQkFzb1JrOV82bVZkX1VSanBQM3Ftd251MzZxdmZCSmJncDgxdmJfMFdVS0dFOUYxWEtOZUNXVkRRdWtRSktMS2w2QVEydkFCOXpWSlNWM2NUcTJTM0tRa3c3Tl90Y251c2ZzOEE?oc=5",
+      "date": "2026-10-15T07:00:00.000Z",
       "kind": "press",
-      "lang": "hi",
+      "lang": "en",
       "match": "Hamirpur medical college"
     },
     {
-      "title": "हमीरपुर मेडिकल कॉलेज में रैगिंग पर MBBS के 9 छात्र सस्पेंड, तीन पर 50-50 हजार, छह अन्य पर 25-25 हजार रुपये ... - News18 Hindi",
-      "source": "News18 Hindi",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZGFkTWJUOEFfSFh5M19qR3V5U2ROWTI3MEtpRTlYTDZXdDlCR0llMXhNX0JpZHFtZkZmTE1KTjQxOXMwckJDQWcwU05LLTBoVlN4My1WMmpKNWx4QnhJM0FsaVF0N0lBbW1rR3BmXzFOZHFROEVzNmtIbVdDNmNxU3lEUmdEeTRfQ05LZFV4SFpqQmxrOUg2bmFLbldNbUJVUk5SLTBKd1BIQzVlVHBqWm53WnY1Y25EOEcxMmtlLXA3RmFmc2JXX3ZhcUFYS1HSAdQBQVVfeXFMUDZXWHhLNW1rck05Zng1dXBiZHdRbm9vcUZ1Q2JCdFBBMzNITlNHZ3BxMUk1dDV0Qk9CTVJCVGJsbGhwYjNCSEVfVUhCczNEVVg3NkZXd3BPNmo0dFNWTGcxSTU1cVMyQkxEaXhDV1M1d1NNMlZSVGhpVHlzSEZSdm9IQndpWkEweEpqWUpCNFQzclh6UFFqc3FpSUpCQWhILXdZUFlHVDZJeC1Fd3VxQXNOSWMxeWR0OUFJOVNFVHA1TG53Y1h4eG5YdlotVmk2RGVwSGE?oc=5",
-      "date": "2026-10-16T07:00:00.000Z",
+      "title": "Hamirpur medical college 9 MBBS students suspended, fined Rs 25-50k each for ragging - Medical Dialogues",
+      "source": "Medical Dialogues",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVHJ0YnExRmlsUzVWOURYVDlrS3dNa0sxWWlkUzNiZHd2SjBUVXhUdUxfVWdFT1RfTV9QNDdtYjJUUjRGMUtDaFcyR0IwR083bUN3TndrSk9abGxOeUNFUTJfUjFibHVfczg5U3RJSENkaFlsT0pvV0xjTzdtWTMtcURXaVczSFRKYVhSN1QzNjBPSm1hak1uVG5OdndpaHBCRWJIS2g3b1pjSFVpdnhFS3ZrckJ0Q0p6Z19aVy1aTUpsMms1SmdRT1ZZODZoaTFUYXZXS2QyTFhHNVV5RE1nQUpIeEPSAeoBQVVfeXFMTzlKX0UtQWY3d2xRZ2Jiamg1RjdiZm91ZmFFbzlqeGNBdTRPRGQyR0dKV3JKMVk3aU5SUkZMZDBvd3BFbi11eUx5WjhidWI3WTdGTlhzaXBvRTUyWjAzVjgwZmh4cnRqcUJKYzZILTNGdktJZHE5Y0xJbVVMTkpRbG43bDJJc3ljdXVpUE1zMG5mWnJLZkctUExJNjZPUlZFWWo5ejQ0MUJZLUJGb2FUbnRkLXJiRXZzd3I1bmgxM1d0cWhIMkFrQVRuMEo2QUc2X3VBbVdlNVQzT1lfUmoyemIycDdSRmhuVE1B?oc=5",
+      "date": "2026-10-15T07:00:00.000Z",
       "kind": "press",
-      "lang": "hi",
+      "lang": "en",
       "match": "Hamirpur medical college"
     },
     {
@@ -200,11 +170,41 @@
       "match": "Hamirpur medical college"
     },
     {
-      "title": "Hamirpur medical college 9 MBBS students suspended, fined Rs 25-50k each for ragging - Medical Dialogues",
-      "source": "Medical Dialogues",
+      "title": "HP: Under-construction truss bridge on Shimla-Mataur corridor collapses in Hamirpur; rescue op underway - ANI News",
+      "source": "ANI News",
       "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVHJ0YnExRmlsUzVWOURYVDlrS3dNa0sxWWlkUzNiZHd2SjBUVXhUdUxfVWdFT1RfTV9QNDdtYjJUUjRGMUtDaFcyR0IwR083bUN3TndrSk9abGxOeUNFUTJfUjFibHVfczg5U3RJSENkaFlsT0pvV0xjTzdtWTMtcURXaVczSFRKYVhSN1QzNjBPSm1hak1uVG5OdndpaHBCRWJIS2g3b1pjSFVpdnhFS3ZrckJ0Q0p6Z19aVy1aTUpsMms1SmdRT1ZZODZoaTFUYXZXS2QyTFhHNVV5RE1nQUpIeEPSAeoBQVVfeXFMTzlKX0UtQWY3d2xRZ2Jiamg1RjdiZm91ZmFFbzlqeGNBdTRPRGQyR0dKV3JKMVk3aU5SUkZMZDBvd3BFbi11eUx5WjhidWI3WTdGTlhzaXBvRTUyWjAzVjgwZmh4cnRqcUJKYzZILTNGdktJZHE5Y0xJbVVMTkpRbG43bDJJc3ljdXVpUE1zMG5mWnJLZkctUExJNjZPUlZFWWo5ejQ0MUJZLUJGb2FUbnRkLXJiRXZzd3I1bmgxM1d0cWhIMkFrQVRuMEo2QUc2X3VBbVdlNVQzT1lfUmoyemIycDdSRmhuVE1B?oc=5",
-      "date": "2026-10-15T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNeEhQLUZIdUh2cXM4Y1RBOU40TnlJUWtHWi1VY2ZqbGFuV2NPSlplZHl4VFlDLXNSZlpkd1VWalpvSmJjNTVzYnpUWnhaOWp1bFpCMWhiN3laUVJ4bFNGYW9tYzA5aC14QVFfUHZyTlhicXZPcU1GU2ZneGRkcFJISDNwNkdHY0gzLUJYQ0hoQWZMb2ZvVWVYTWtVVks1T0RDdm5jQ29HQ2VFZ2FvRDNuS0ZKYXpEY3M2eFNLN3dTM25EaFYzNm1RbDF1UDVVN3pBazBiR1JqeVh2b1pxeC1WM25jOTFJTXJiUVk0ZFVOeGwwVVJhUTRRU0l3?oc=5",
+      "date": "2026-10-02T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Hamirpur medical college"
+    },
+    {
+      "title": "One Killed, Six Injured As Under-Construction NHAI Bridge Collapses In Himachal Pradesh's Hamirpur District - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTnRQUTN0aWFCZjhDdmNvZHFidjBFM3hHOVMtN0poeEpwZGwtcV9nT2dyUDdId3pCZzVDRENFcVpUQWU5OVFMNlRqeE15YmZNTFJCektaY2t3c3lrZmdxZjNFZVBPcWNBdlE3LVRsNTRFYVdhOUxZZTctNTQtaGV2VHNOUE5GMFo4amF0b3BMSzNPSkZXenpjdTg3YWJQc0kyY3FBU25fS21reWF3MXB3UC1mLV95TzAxUlI3YjBXaExNaXlnUmloUkUyZ29nWV85Q1A3Sm84aHVfQWpzc0930gHkAUFVX3lxTE54YmVFQThUWlN2R3huWFgzUGNSNk9CdUdVWUExM0MxcUN4dUVGZVFQZFpNYlY2dElyV2syRjEzdTFfQnBQbS1OSG9hX3ZrX0FGemxXWTVtbm91c2oyQnFKdThIcFB6dzNSSG9xMk52Q2Z5d3ZkMlVnS0FudWhUV2ZCYnBQSVdvMURaeGFlMHI3Qm1oSWxZZEVPdE9YYzdCSkJfZmJSNEVOSGRFZUJUbVI5OTBtSFNZbVFhOTUyMGdFQ21aaFpZMEUtWjFac3dFLUp5YlFnOEUwRkxhUmJ4QzJkWm94Mg?oc=5",
+      "date": "2026-10-02T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Hamirpur medical college"
+    },
+    {
+      "title": "Under-Construction Truss Bridge on Shimla-Mataur Corridor Collapses in Hamirpur; Rescue Op Underway - Republic World",
+      "source": "Republic World",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZFVjcktLdUlUNkFLM185cjlPMWdjZXR4YXRYQllWOFVKcnZrSmh2RGR1RVlxVVRkM3h1TnpmX3AzQTBlbm9WZTM5OGVRV2g2clRPZHUwT0c1ejhEQVVLY1B4RnlfcTQ4OEtVOUNLRHNGeHhUc0J4VHJDVkVwNHZxSmZVMHZhMkM2NVd3dXNHRGc0enhQRWFyclYzWXN3MDFCX2Zja3NQYXFBZTg4TlJodU1nS2I5b1pyNnZXUWVVeUF1UmFjUXV4YVVINTN1YVY4TXpucjVyejcyb2w2QzdDQ0Nmb002RTDSAewBQVVfeXFMT3hBUFd2dHcwbzZ4OXlqTVRZdVRGWDVVdlVoeFVxRl93dGNrWU1PczJVSnBlVFRXenRrVmhtMEc3WTZxZGFRTWpPZTBaeFBSc3VDSXNtcHc0YUU2enBOcjhHUW9WN0JNeVpsOWtTb1FBbHowendzOGxvZk82ZVNXSXVmQWh3SHhWOTdSS2tnQmVvSkpNRHhITmRveks3ZHdwVG1rNGgtMTBwemIzV01lZ3B5UDlDbV9sWHFUMjFoVXczYmtwT050WlVCdjBtRzFTSUhLNUYyS2RKV29LVlowamJrRXBpYzhWYTJOOWU?oc=5",
+      "date": "2026-10-02T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Hamirpur medical college"
+    },
+    {
+      "title": "BJP Questions Hamirpur Spice Park, Seeks CM Sukhu's Reply - jeevanutsahnews.in",
+      "source": "jeevanutsahnews.in",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd0xhT2h5dlJXbWxQWjY4ZHdLTmJTekRlV19BUU9OT2Fsb1Q3U09mSkRhTUFhM1ZxM21FU2tpeEgwc2FyZFpjMGtaTGVYZzg0TzdjWXU1VW5tV1I3dlllbHViWGJHcHRHVTdrU3JzRjhIbFRwNmpOUlE2YTRfSXNvYnNkSExqX2hlUmQ2Sy1VdWZRQzlKemEtRzBMT3pONHJ0VWR5QnppMDc?oc=5",
+      "date": "2026-09-23T12:29:00.000Z",
       "kind": "press",
       "lang": "en",
       "match": "Hamirpur medical college"

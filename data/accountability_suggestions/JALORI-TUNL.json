@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T14:31:50.206Z",
+  "updated_at": "2026-12-17T22:38:37.343Z",
   "project_id": "JALORI-TUNL",
-  "count": 2,
+  "count": 3,
   "suggestions": [
     {
       "category": "incident",
@@ -29,6 +29,20 @@
       "source_name": "The Times of India",
       "lang": "en",
       "date": "2024-12-29T08:00:00.000Z",
+      "matched_term": "sho"
+    },
+    {
+      "category": "litigation",
+      "severity": "medium",
+      "kind": "issue",
+      "duplicate_of": null,
+      "first_seen": "2026-12-17T22:38:37.343Z",
+      "title": "Jalori tunnel hearing: Locals reject alignment, say it threatens Shoja - The Times of India",
+      "summary": "Auto-detected from press: \"Jalori tunnel hearing: Locals reject alignment, say it threatens Shoja - The Times of India\" — review the linked article and edit before promoting.",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU0NvaS1qWlVYRWxYYnJCaG9mZFphSFJtNFdhaS0xSmZVdVppS1NralBLX3M5S3pKcEkzQ2lhNzJGUDJZbnhnSGVCeFhpb3oxUVFBVGVpaUZxaXRwT05FeE5lY0R0T1BpTjlzS1BITTI3QUV6VURpa1ZZMzhWZThtNWtsSmNXZDRxY2JDODRrdjNIS1NUYXk2MldoVXRyOTY0Qkw1V0V1YUM3d1F5cjUtTHg5d19sc19QSkc3dUZyN3hnWGJORXNsek1pZnN5THE3dEE00gHYAUFVX3lxTE9zMUZGcURBdTZNMGlNMGhjX0VKSVk1b2wxTUNFcWM5MDdlZFJKSW9xNjhfTGI0RmhBRGhCZ2VwckxrYWVWVzY3S1NTX0k3eE1pSTdaUFVZSFVvWUIxTk1hVy1mSk9BbTZialh6SGRQbTNaYTViQ0ZBVC1lbHd3c0NpQXpkTklSejRIakpCd3VvNjZJdVBTdE14bVpTSjJ3TnIzRU1UdFZWeG1DNjNDY1hyRmU4WjVfeDk4cXhGRmFlM21wTmRFVDlPTlBpU3FpenZoSWZESHJMYw?oc=5",
+      "source_name": "The Times of India",
+      "lang": "en",
+      "date": "2024-07-12T07:00:00.000Z",
       "matched_term": "sho"
     }
   ],

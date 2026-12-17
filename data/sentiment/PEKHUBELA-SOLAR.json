@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-15T14:33:18.501Z",
+  "updated_at": "2026-12-17T22:39:26.973Z",
   "project_id": "PEKHUBELA-SOLAR",
   "press": {
-    "n": 7,
-    "positive": 1,
-    "neutral": 5,
+    "n": 10,
+    "positive": 3,
+    "neutral": 6,
     "concern": 1,
-    "avg_score": 0,
-    "avg_magnitude": 0.171
+    "avg_score": 0.09,
+    "avg_magnitude": 0.21
   },
   "youtube": {
     "n": 4,
@@ -18,12 +18,12 @@
     "avg_magnitude": 0.4
   },
   "overall": {
-    "n": 11,
-    "positive": 5,
-    "neutral": 5,
+    "n": 14,
+    "positive": 7,
+    "neutral": 6,
     "concern": 1,
-    "avg_score": 0.145,
-    "avg_magnitude": 0.255
+    "avg_score": 0.179,
+    "avg_magnitude": 0.264
   },
   "top_positive": [
     {
@@ -38,9 +38,10 @@
       "score": 0.6
     },
     {
-      "source": "youtube",
-      "title": "🎉🎉🎉🎉",
-      "score": 0.3
+      "source": "press",
+      "title": "HPPCL चीफ इंजीनियर विमल नेगी सुसाइड केस में CBI का बड़ा खुलासा, सीनियर्स कर रहे थे परेशान, इसलिए की आत्महत्या - Navbharat Times",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQMDRYSU5yUUprbE90Z0J5ajNrZV9LRWpSVmkxa0trdURpbUlJNDlnMTBzajlVU1lRTkpCSG9POUJDZ2xXZEpFWjlWVVkzNjFycVItdkluem1DZFRWcnh5NThLcTg2TUU5dlFtMWRIS2RIdkNuUENKSkthNGhVQXpha3kteXFQZ2tlbG9BeU1ONWVIWTlHdFZvSzNRX01CLWdIbllqQ1lPSExVTHhlRl9iY2Vnc0J1aFFEMDlzYTRGRncwOG1INTFSUk5WMDdxZEJrNldlWElLOUVTUzZvWjV6V3pxR3A2ZE5hWEptVE5Wb3ZWRWdiRXAzanVOQnR6R3d6S3lOaDZZNTVHZVg3VUluZUYyN0xoN3Q0dGRTWDBtRUpkRUpLUzVwanRUWWdqYkJLcVhHOWFnWWQ1VTB60gHCAkFVX3lxTE1oWUYwRDNyVUlCOVBhNm5UX1FLTzQzelEwMXZnVjNoVjQxQTgwUXMxREdwM0s4bXJHbEtTVVRvWlcwN1EtY2xZNVVoRTE1LWlyWDRBcTczeDFNSUs2NV9SZEVEeVRDZDBTQXJ5cUVDYjBGcnlBZ0dOLWh3alMxVmRPdzUwN2NXOVQxdV81TU5PNklRYTRvN3NpZVRSRWZKOTFYYnk2U3hueWFabUt6Uk5kRVpKb2FsVUhfS0g2c2ZpOWx4a1JMTy16WnR5V1N6OTFKQnF3VHZJT1IwcEljZzdkVmFRejJmX2RCSHlXUHhJQmRLN21jOGdFQk01RVFMNlFBY285VXVoYXVQU1Z0QVhmVTI2RUd5UU9qRUlaSW1ydlFlYm1GTzU0THNuVHd0dFBmWTVkQUlOU2dKN1k0VHNENHc?oc=5",
+      "score": 0.4
     }
   ],
   "top_concern": [

@@ -1,14 +1,74 @@
 {
-  "updated_at": "2026-12-15T14:31:23.757Z",
+  "updated_at": "2026-12-17T22:38:12.616Z",
   "project_id": "SMART-DHARAMSHALA",
   "counts": {
-    "press": 30,
+    "press": 62,
     "gov": 0,
-    "en": 30,
-    "hi": 0,
-    "total": 30
+    "en": 41,
+    "hi": 21,
+    "total": 62
   },
   "mentions": [
+    {
+      "title": "धर्मशाला में 25 करोड़ की स्मार्ट रोड धंसी: 25.17 करोड़ तक पहुंची लागत; कई जगह पड़े गड्ढे; DC बोले-विभाग जल्द... - Dainik Bhaskar",
+      "source": "Dainik Bhaskar",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc1NEZjAtc1luaWpWQmR3V3ZPNzhJV1V5eWtZSUxDckhnNWhqWVg3dTRONzBGWm1ySkRhbmtoT3hYc2RDbVJVdDVSNUMwc0JrZWVGSjQzTWQzQktnbVMzcy1qeks5ZkY2XzBqeGdDQVFremV1eWhzTEdqR2Q5T1diTVRKYnRYYkdIcG5IejgyOGhMR3VXZVBFTVZsMmZTZXllTXQ2M1g5MGNPenpVb2hONW9zM1hDTFM3LVlmZ05Ha0ktSlloVW9FTzVqYUhfT03SAdQBQVVfeXFMTzhMdW1XdW1aY2dNX05HcTZFZTdzd1BEMGsySFF3ZnFGV193VG1GWXhHSU9aZmJmQU9tMW0xNUpwZy1DelNHNFZvVU9rbHNOM0k5RXY1RmxSZ1FmSnBieU1NVHZnVFFOTkhtaEFhaWZUWm9VNFRjUkNvNm02LW9uTjF0LXJLTEdiU25ZRnhibFQ1c0VEanFHcU5rb3B6VFh5YnlMdjhHNkxEYUxyUGUzVzh6LUQyX2lrZ01DNjFNX09pVFd0bkdUWjdDLUtORVJSSWxzNlk?oc=5",
+      "date": "2026-09-09T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Dharamshala Smart City"
+    },
+    {
+      "title": "DM pulls up Smart City officials over street light failure - Garhwal Post",
+      "source": "Garhwal Post",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdzZkRXB5dmhvUDN1b1kwTzVvUHMtcGZjdEotZ2RDdzM3SVJiWnhLX3RNU3p5UDJWTlk1cWNjRG8ydzRscHVGSTNHUDA2bEw1TkFyVWM5STl3NkJOMXFxWFNZSzZadUpSU2pmdWZrRXRoYnk0WTdrbGo0YVVROU1fSlNCUG1sR1lfa1E?oc=5",
+      "date": "2026-08-12T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "धर्मशाला के इको पार्क में 542 करोड़ खर्च बर्बाद: उगी पड़ीं बड़ी बड़ी झाडि़यां, जंग खा रहे झूले, मेयर बोले-ब... - Dainik Bhaskar",
+      "source": "Dainik Bhaskar",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSHE4SS0xN2JpVFRBRVAxRlpkTjJCUHZnbmotWGw1eFpUNndnRVcwN0ExcF9yN0dMZmU5bmJXengya0VueFhJaFBTMms2MUEwWkRSMnNqU2taRzBMeEZsS0FMenFvYlEtZElnQ0pjZjNzWGl2MUtVcldlcXN0eGk5bkFwZkxyR0w2QUpRbkt4V2l1cUthck5Jd0ZOVmRaaHlEUFhnV2RuemhrakhMV2xRX3ZCSFhaWWQ5OUVSMXhWRzJpcldwbUhfYUo1bm9LS1HSAdQBQVVfeXFMUGVLR2Q0UElxY0phaUxwSlMtYWZNT0RUSThtN1czYklzcXVFUVVta3kycVc1VVgzWTh0MGV1ZzJXclVsak9rYWRwNWE0WmVMbzJ1NEgwUE9HYkI0d0NoNHhUbFg5cVNtajJDQ0IxQ24zem5UYi1HVndlLXo4alhxTm5zbmh1WUQ4eTNVcjVWQmRSbFRZOWJ1WkRxSTRpU2dHZ3RabTZ0NWtaR1JSVEZGdk1Rc0EtTF9fWXZKa0tEckhkNnE0RHYxUkFNSnVoRzRfaUZDNmQ?oc=5",
+      "date": "2026-08-10T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Dharamshala Smart City"
+    },
+    {
+      "title": "Himachal Pradesh Government - himachalpr.gov.in",
+      "source": "himachalpr.gov.in",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NOHd6QTVQNW5PMm92bE1mR2tadlBpMG5ib0tva2h2RGp3eTZGQ0U5d29hYi00T3BQMjF3cVRoOVhYZWx5eUl4S3BiU19oSEtneE1LNHh3QVJxdWVFMWh0TGpHRkF0T0VwcE94UDhiT3diSGs?oc=5",
+      "date": "2026-06-17T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Dharamshala Smart City"
+    },
+    {
+      "title": "CM inaugurates redeveloped Fountain Chowk in Dharamshala - The Times of India",
+      "source": "The Times of India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORS1seVN5ZzBhV2N2YjdnV3ZqWHJaZjZhZ241T1JVNkZKeTBFeGVLaHMwWk9EbFQ0ZVI2OFJLcHBoYnhYUGhLRHFrczBSNnV1ZlJmWHg1MWdad25KSEJ0TUs3NEtBZUhHY05HTWoxS0ZIeEJmT0NrcDVCQjI4WnVwZFIybnVKWW9VRl80ZXVQOW9ray0xUjlWYWkycktIYU5GN2lUcFZuX0luTGN1aThWdTVPd1ZTSm04b0VseEd3T0ZTbjVIc2g3UlV5YXdzWEnSAdQBQVVfeXFMUFRpYXRKbUdqb05mOWpTQnlQUHRDS1ZzTnU4MXhRYmR3TVVJM29fVUtPaTNpS2RpMkQtamdFRV9JXzZkNGhReFZycmVZVG82bVlRNWcwcmhQdlRCYzlpSm9HLXpKSTZuSWVqQ1VSS05Od21oYVMxNXpnejdENTg1Zk1FSmVXRnZVSEo2V1dYVTNiUzRudWhuTFFOQVVhdUJmd2FJZ1c5SFZhNi1mN3NFM3gxekFlTEUyMm91ekdTZDY4N2FyQ1dMc05UOWtZelRmREp2dTg?oc=5",
+      "date": "2026-06-17T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Dharamshala Smart City"
+    },
+    {
+      "title": "हिमाचल के इस शहर में दीवारों पर पोस्टर चिपकाए तो खैर नहीं, होगी FIR - ETV Bharat",
+      "source": "ETV Bharat",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzVTZTVxZF81bzBNX1V6cjBpak9XTWxVS3lxZnhrdGVmUDlKRzdDZ0NkNWtoSmtUUEpJeGpObkxhYmdScW44REJYdm5ETDEwNVdFMHh4RmMzcGZZdFh6ZzVuM1F1OUJFbExRQXBOWmJaS3lWNUdMQ1ZpV0Qzb0J5V2Y1U0J3bzU2bjdfU0xHUUFvMkZOcHZDSFZNSGlPWFczRG5mclp0VzYtbzZxeWtQU09RZGpCejJwZjlV0gHAAUFVX3lxTE5ELTg0VGpmc2F5Qm1OTW4zX3Q0OTNMSExkSzcwNXozaXVSSUdyRFhNS1RWTXMtYWlISDI2LVRlOFhCUGI2VEpjOUw0Nm1OOEp1Z29SNnp1VVlhcG15eVE5aTRNbEU1a3pnVWozcS1fa2JPLXdBMXd1ZmZ0NGlJMnZ6QnZSZGZSc0RlNzdadkQzbTJhUmpXX2NyNUx3ZTgtUkRxRmdhZHRLeDgwTWs2bEZLZExlLUJuN0htMUZlWVdITA?oc=5",
+      "date": "2026-06-17T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Dharamshala Smart City"
+    },
     {
       "title": "Dripping Springs library celebrates four decades of community - Community Impact Newspaper",
       "source": "Community Impact Newspaper",
@@ -40,8 +100,48 @@
       "match": "DSCL"
     },
     {
-      "title": "Dripping Springs Community Library raises funds for new mobile library - Community Impact",
-      "source": "Community Impact",
+      "title": "धर्मशाला स्मार्ट सिटी योजना अधर में: 2109 करोड़ का था प्रोजेक्ट, 542 करोड़ की मंजूरी, 80 में 20 काम ही 9 सा... - Dainik Bhaskar",
+      "source": "Dainik Bhaskar",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1hGSHRDVDRNaVZmUmZQYklydndtQktJLUVBeGgwNkZzMldfQTliZUF5eTlIMmRuR0FhSTd3MzQtSkhrQ19tWGJsZmN4Y0lHLWg3VDltNnEyNlUzUlVmYi1IUUpaUU5GY3h3dXhnZVpzbjJMNDFFQjZmNVRZSElsLTBrUW9lUktKUEh5T3VtUlNsdmNjVmU1UnRPWjRYTi1ybDFOYXZoVFd6bjJydUdwd1FuQW_SAboBQVVfeXFMTVpWTV9hMGl3c0dFcnRMek5qbjZhQXpPZUR1OEh4NlhNakFWNF91VDNRbUtYdUtrV3NfOWRBcmdMbFNueEhsWXBuUVpNbmIwSmFtMEtzM2xLeW10SVhyMEp4d1AzSkkxRnp4WmVBaTlEdmI5X1BSNzEtNVJxaEJnSHF1ZGtfWDB4bjNIUURPdTBnNmg0cEJGTXNhNVphNC1BUmZKU0J6b0VKdWpIMzNieV9UbjJHU083Z1BB?oc=5",
+      "date": "2025-12-20T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Dharamshala Smart City"
+    },
+    {
+      "title": "Arihant Capital buys over 2 cr shares in Davangere Sugar, stock Zooms up nearly 10% - Press Trust of India",
+      "source": "Press Trust of India",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPXzd6djFHaHBOeUxuYTZyWC1TLTlaOWZEVXdSU1FlOGx0OVBKc2staTFpYWY3bUNkWk9ZOV9DNjlzbkJJTlJVZ1B1R0h3WUsweGo2WDFTMVotcHNlcndNR2czRmdRQ2ZYaVRxcUZjd1hvUDFma2VGaGJrVS1fR3lrb0VMSjNXVGJVY0JaellGanV5dTU3U25DSTJxMi1YT19qVjl0S0pGTmdtZnAzTE5lYXJncTBRMHRWUU9hSDYwdHhJS2JRd0E?oc=5",
+      "date": "2025-12-20T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "DSCL"
+    },
+    {
+      "title": "धर्मशाला शहर को मिला 25 करोड़ का समृद्धि भवन, तीन कार्यालयों का होगा संचालन, अब नगर निगम का पुराना ऑफिस भूल जाएं - dharamshala gets samridhi bhawan a 25 crore smart city project - Jagran",
+      "source": "Jagran",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeXRwQWs2RFJBVE82MHUwSm1PMnU2eFBwa09kdHI0eXZmeFVrRjUxUzFodnh6THhhNEFUc1ZiUGgtVGFnRHBCUHFGX1lfOXI1Rk5TQnYydnlSeHZ0dkdyazVvNWZMS1ExUGxHdzZYR1Iwa3Byd2JRSGY3aTRVTmZTbHpPZU93b3B6TnUtT3ZhZUxHNFlTQkJpb3p4bU1FRm5rc3M1N1p2WDc1U1czQkVRaFBwdDloRkZXb1dRMTFxRUt0NE82QVE?oc=5",
+      "date": "2025-12-02T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Dharamshala Smart City"
+    },
+    {
+      "title": "धर्मशाला स्मार्ट सिटी-भूमिगत केबलिंग में शॉर्ट सर्किट का खतरा: 100 करोड़ रु के प्रोजेक्ट में फंड का विवाद, ... - Dainik Bhaskar",
+      "source": "Dainik Bhaskar",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPejNSVHRYN1Zvd0lvREtlOFRSZWtYa1BhWFFRTjJIRFFVazZER2Q3UGlPdFRReklsTTEwWTEtakhZcnRpRG9Sb01pMEtnZmFGd2x3TVFtZHBaQnYzR28zRllhYU1PM0lYNjRTb0pJV2tQN0Z6NVlDbF8xbzB6anVWWjVFSkNnaDJSM0VqaVFEb0xpLXlzOVBfWWhYOEhJNXVwSi1iVUFsUVJDN1pBY093NjdsRXg3WHRfOTZEdFB6VXRvZ1ZUOHhQZGdFVmR0ME9YcF93emsxLVd2Qktra0xYUlZUUmpJTmN6Vy14MHhKWnB0QdIB9wFBVV95cUxQbGdzTkNlSmFFal9FR1V0MlFZcTRmRWF2VnYwOUxHWWtqSUN0MlZqdzd6WUk1eXU4a3ZjNlRxQm5LdjhXUHhBVVN5VDd0WWNDYngyckRKZWY1N3lzeWl3dHpDNzZvTDlzaUMyV0JMQk9kS0dUN2FyQlNxTWlDeWcza1ZUeUp6TVdQV2tpLWtFV2xfY09Ubnp2NXNwbU00bjVzQUhNY09QcklWNHNzeFFUWjVieWFQZmk1aFZnRzBtcGpXVkJyMk1WQk5pU1l3VWZjVnlsNWhtWGE5aU9yN0wwa3UtWmFTZjJ4VnpXaER2MkpVNTF1Tk9Z?oc=5",
+      "date": "2025-11-29T12:30:16.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Dharamshala Smart City"
+    },
+    {
+      "title": "Dripping Springs Community Library raises funds for new mobile library - Community Impact Newspaper",
+      "source": "Community Impact Newspaper",
       "source_id": "google-news-en",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUGN5U0YyaXJ4QW4wMUFJWTA0Ylg3T3hfWUM1Qlk4T0tyZTdKbWdhSlhRWDhiOVhncmNGbDliLXAyUVpwUVV2dXNyZXRVNjRwak44OHBTeHdWelZ6X0FxNXV0M2FzeGFNajh5c0pfUVpWXzV3R19KSm9zYVZBM0xrelF1d0tpNlZsMWk4ZVJEMEpGWWhlTmp2dURHX3VSVEx4SjNMdU1iN0pMclJUNWlOUUROUXhFWjdhcEpFWG9VaVBJWElRZ3dveWZmT3diNkplUm5OdnlObXlMR1B4MVE?oc=5",
       "date": "2025-11-25T08:00:00.000Z",
@@ -60,13 +160,13 @@
       "match": "DSCL"
     },
     {
-      "title": "Davangere Sugar Charts Ambitious Expansion Amid India's Biofuel Push - ANI News",
-      "source": "ANI News",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMV94b3drS1JtVEd5algyNTZMTDdkVlpfMjRiaVF1SV9ySGpuOFVOZVlNOEFkRUNpNGVKSWhnS3E1V1VSLUxuR3RyQ1BNakVRWi0xaklrdlA0Z0llODFnWTNwbE9UUUpyb2hqQTRvWVlhTHVKY0l2OEVQQUxfNHZDMnpya3Y4RXgzTk9JekhaU1ltSEYzYmhjd3NpdUQ3dnVuSWN0eE9MbE5LMEVieXIwRFVOVGNsZTAyYXRF?oc=5",
-      "date": "2025-09-01T07:00:00.000Z",
+      "title": "₹5 से कम के इस पेनी स्टॉक ने जुटाए ₹149 करोड़, एथनॉल बिजनेस बढ़ाने की तैयारी; शेयर भर रहे उड़ान - Money9live",
+      "source": "Money9live",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZkNueGVqREI2c04xZm9jTk1CUTZMVWtCUEdhSDJvR3p5TEtxcC1UYlF0YnZaeEtQVWJnTFNzSTg1b0hOUHZrRWNBeEV1dFF5cEI2Tmk2VE5SRnV5QUZvMlBLM2xFSjdSYXpSb1FlemhSNnJRZF9ockxGOTFEOEpERzZJOUNaU0x5T2htal9nNG5CSUpUdW1VX195bnVYZkNGOGs0VG0tR1ZZTlFySy1IMG4xNVJYTklfcVo2U0gxeFh5UdIBxwFBVV95cUxOSVZ6R3YxazBjVFhkdmpPQjQ3ZXBlTmh2c1NUWlJ6bXkxOXJjaDdXRVBrMTJQQ2c1SFRxTHhPT2I1cXAtRmZVNURsRGlsNTEtZHhQb3VpSFVFdGhYdWVTWDFLU2RTbVEzTEVNRXJCU1VzWnBqRzM0NFFQYVZGZ3RMcjFLdGRZNUJCSlREWkZNMjhySmpyZDlmLS1CMUFOejhxNTJOdWI2T1ZnLVRqUmZja0JMWGNtMjdxcENnYzZEWW5NMWVXX3hR?oc=5",
+      "date": "2025-08-31T07:00:00.000Z",
       "kind": "press",
-      "lang": "en",
+      "lang": "hi",
       "match": "DSCL"
     },
     {
@@ -105,106 +205,6 @@
       "source_id": "google-news-en",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYjF4OWlZMElBa3NBc1dIZ3dfamo2QTFqcjJyNGk3cWtoWjBtMnNJSzRfdVNFVHBWa1Nva1NzcUQ0UTcwUUE2MGw2ODc3OC1YbVpMZEFENTl5VVpUSXh6WVZGMnZ5MHEtMDJSWnp4VVNobTRwOWJYTDg2dldxd2JnZC03ZzlrYjJneGlGWHAzY3ZMNnVidjdqOWRtRmNaVmhpbmVna3BpT09ad0s2ejBxTEFrU191U2s3RTdOOUR2R2dTdXRxekxjOUkySmpudUYydExiZ1Z1d1BOdmthMmJQUm4wSG1EUQ?oc=5",
       "date": "2024-10-24T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "DSCL"
-    },
-    {
-      "title": "Smart City projects nearing end: Has Doon become better? - The Times of India",
-      "source": "The Times of India",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVWZONTU2d3dUdmswYUY3MmxHQTJZX3I2Sk1GN2NhZTBENnoxNDMtaklqYjg0ajd6RURtd0JTcVhxR1FkNzFRQkRXMEh2M2NVOHVBaWRKY21BM2hFQW8wQnRZeHoxTXFQNTl4cUtpTS1TOWpPQlFjZm1XeXhTSG5FN2J3eDVHRFI1c1VKN3dWODQta1FzX0pFTUdOOHlsRjUxUkwwUEE2UkJKdmNfS1loNnNCNDAzVVowWmVjcTVZVFZuU0ZUdUtqOVN30gHPAUFVX3lxTE1SZkZJczc3amVhWUZ5Uk9xYUtTNDUxTzNTTTJpd18wYnE2R0ZWTURCNVBfRmw4VVp4LU9KNVdybXJrOV9TZThPUjFzd2pSZEtKaERKQ1VsNW9Wc3N6aFBDNHpESndUS0xSdUw3eGpWVXJ4bS01eTlpS0hqOW0wNjI0VHlxQm9URHpLY25lRjcyNkh6aHBNLVR6RmFRV003RWVhQjNhbjdtZ3JUU0JBLThZTzVRMzdVMmdDcVQxMnRabjc3bzFmRjI0c0J3YmRycw?oc=5",
-      "date": "2024-08-11T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "DSCL"
-    },
-    {
-      "title": "Find out why Dripping Springs is getting a new library - Community Impact",
-      "source": "Community Impact",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcmdxbFlTUHVzanltdVp5S1JxOC13TVI0Q09GRzVTWFR5Q0dpYlhvRVFweFhURlJ4NG1aWGJ6Z0VwNm1JY0ZDWGp4Q0Y0eVhwV1UzUXl1bGZHWC04S0p2bnI2bTFBLWxfcXVxdFFfOF9FQmFLT0h1aHlQbVdWb19HdEN0WEdVenhBSHMwT2tQeVZFWFNkZ2dpLXgwLXNqUmFRZFhQSHpKMGoxTkU4OVRYY0NReHJtLWJiQUw4enI4OS1qaDVWTXRV?oc=5",
-      "date": "2024-05-13T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "DSCL"
-    },
-    {
-      "title": "Dripping Springs Community Library raises over $335,000 on Library Giving Day - Community Impact",
-      "source": "Community Impact",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeXQ0bzRNLXRSVFZYbllsUXJNOERmU3h5SWd3cmJZa1NsRTlwSk5zb2t0MWkwTmxpU0ZhOTNORmNCdHNEU3RFejVDUnBIUFVlMVFGWTZvcGpUUFlzLUV6T253Z3VaRFRKWDJqTGdzRjUzd0JwQ0Fia25YcmFsczdHb1ViaDI1RjZ3TFpwblZtdUptOWYyOHJPRi02R0lFN1E2bFk2SmdOX3VSanVXVjFWZ0RrZ3lNN2Ezam5QZUN6dUcwRVg2dTdLbjc2UnZrZFBFc1ZKWHhiRE4tQWdZRmxEdUVjWQ?oc=5",
-      "date": "2024-04-10T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "DSCL"
-    },
-    {
-      "title": "Colombia: 17-Year Jehovah’s Witness Authorized to Refuse Blood Transfusions - Bitter Winter",
-      "source": "Bitter Winter",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMkNTNnVSVGZFb1JYY2QwcGpUN1ExZDVtcHpuRk1kbjB4eFh0ODl0RUtYX2gwRFJ2N2RXN2dDOUFTeWo4OHY2NzlPRW5lc1RsU0R3enk2anRPZmg1NnFCQWZza3ZRWGxSd2ZZYjVXVVlWUXNSdXFyUm5PMnM3VnA4dnN4UXVXWWVHM09EcEdTZ1BGT29IR3dhTWZiRFdfemlB?oc=5",
-      "date": "2021-06-10T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "DSCL"
-    },
-    {
-      "title": "How to Create an Admin Account in the Mac Terminal - Alphr",
-      "source": "Alphr",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82eUM0RWVfQURwaEVSMW9mbWFVTkZIdFRET2NsRlFha2g4ZHV1bUkydDZxZVVhb0RPbU13Y0lVTzMycWZxX1diTlpXcE9TYVFpd1ZsWXdvVTUtTVZV?oc=5",
-      "date": "2021-05-23T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "DSCL"
-    },
-    {
-      "title": "Dehradun Smart City takes measures including Integrated Command and Control Centre, CCTVs and Lockdown passes to combat COVID-19 - pib.gov.in",
-      "source": "pib.gov.in",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RWlFUR2JlN3U1N29xNWdIUG9yZjdPOVMwdEJISHBiTThTbGNrZ19JODB5dUxjVWRvVFExZTZiaG82dDlkYU9fclBHdndxV3h5UXRielFkSDZGUDRiTzJyUnhsRHlyWFhN?oc=5",
-      "date": "2020-05-11T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "DSCL"
-    },
-    {
-      "title": "Iba-1-/CD68+ microglia are a prominent feature of age-associated deep subcortical white matter lesions - PLOS",
-      "source": "PLOS",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZV9OMWlNZFJlejBoYTNPSkdXeDNWcXdVZVRDRTYtZWF6bVdXdEVuVFl6aktsQS1QcEJHUW1CQ1hoNUhDMzJXTm1FUDROMXJLOEpabGQ2VVZoeUlHa3JVX251bnZGOElFV2l6VDFDNWROcFFkTzAzdWpWQVlFSTBoU2YxRGhvNlY5?oc=5",
-      "date": "2020-03-15T12:35:22.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "DSCL"
-    },
-    {
-      "title": "IIT Roorkee, Dehradun Smart City Ltd sign MoU for city's makeover - India TV News",
-      "source": "India TV News",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSVo2Mk5FNF96d3VxUWdJa3ozWkJwVU55bUFldkxHNEs5aDZSeWxLbjlWMnd5d3dLSFphZk4xNmFwWml5SmNsaUJheXVVc2tPaElMeEhad1VfYXdIYnlZTE1XdWMyTXRGV0tPTGxyTUc4OTBSclh2cHB3dVpxRjBoVFYwN0ZqaFVDSFd4d2pIMGtucnNMTGIwU1lTUmd6RFowY01DM0RzcWwyUm12LWfSAbMBQVVfeXFMTU0xaWR4TU90Z2V3d0lYT1ZTMVRqZzlxV2JXQ0xqa0V1aHhSNTlqNmtHdGhWc2lsME1jenhkZTgxa0hWSzhiQXZ0WWNLLXhrX0VCOVNhMm1nc2NUTEtkZHY1Zk9TZE00eDU5ekxLcmJoN0I2dE9oQXFiVDRrdDNxYlNvN3FTaHExcjNscVFueG56QUlNRG9MZUVMelQ5QXh4WDVteFJvS2NQVGNObHh0Mkl6MDg?oc=5",
-      "date": "2020-02-29T08:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "DSCL"
-    },
-    {
-      "title": "How 5000 school kids in Dehradun helped put 550 kilos of plastic waste where it belongs - Citizen Matters",
-      "source": "Citizen Matters",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTmdsdjNUWlNXX1RBcDE2QlNPYnEtZ0s3SUpVYTUzNWJENFkxNTNUelJ0b0RUV1h6NVBmZkNzX3NxdjJUQ3NOS0QtamJ3NFZRUG15azc0a3F0MC11Z2FwYU10T2xxWjFYRHdjQlcyWVFhXy1nd3R4ekNWdmhWaUJRVERvQ2VoQzJJbHh6NkhFVGltb0ZLREQwVU1R?oc=5",
-      "date": "2019-10-25T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "DSCL"
-    },
-    {
-      "title": "List User Accounts on Mac from Command Line - OS X Daily",
-      "source": "OS X Daily",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56QnNHSFYtTnF6aVB0cEZNXzAyeVFIc1FpYS1QVUNpV2U4cXc4OWtldzVRYWtVZlNLZUkyX2YwUTRobklIUE90bWI1WXZFcnF0TmZGejFLZHJKZWRVOWs0bzZoUHBtTDRIaVNyUnhEMzFkWUNHZllr?oc=5",
-      "date": "2016-07-05T07:00:00.000Z",
       "kind": "press",
       "lang": "en",
       "match": "DSCL"

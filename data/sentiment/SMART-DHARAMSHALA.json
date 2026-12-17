@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-15T14:33:13.274Z",
+  "updated_at": "2026-12-17T22:39:22.469Z",
   "project_id": "SMART-DHARAMSHALA",
   "press": {
-    "n": 8,
-    "positive": 4,
-    "neutral": 4,
-    "concern": 0,
-    "avg_score": 0.175,
-    "avg_magnitude": 0.175
+    "n": 18,
+    "positive": 10,
+    "neutral": 7,
+    "concern": 1,
+    "avg_score": 0.156,
+    "avg_magnitude": 0.272
   },
   "youtube": {
     "n": 0,
@@ -18,14 +18,20 @@
     "avg_magnitude": 0
   },
   "overall": {
-    "n": 8,
-    "positive": 4,
-    "neutral": 4,
-    "concern": 0,
-    "avg_score": 0.175,
-    "avg_magnitude": 0.175
+    "n": 18,
+    "positive": 10,
+    "neutral": 7,
+    "concern": 1,
+    "avg_score": 0.156,
+    "avg_magnitude": 0.272
   },
   "top_positive": [
+    {
+      "source": "press",
+      "title": "हिमाचल के इस शहर में दीवारों पर पोस्टर चिपकाए तो खैर नहीं, होगी FIR - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzVTZTVxZF81bzBNX1V6cjBpak9XTWxVS3lxZnhrdGVmUDlKRzdDZ0NkNWtoSmtUUEpJeGpObkxhYmdScW44REJYdm5ETDEwNVdFMHh4RmMzcGZZdFh6ZzVuM1F1OUJFbExRQXBOWmJaS3lWNUdMQ1ZpV0Qzb0J5V2Y1U0J3bzU2bjdfU0xHUUFvMkZOcHZDSFZNSGlPWFczRG5mclp0VzYtbzZxeWtQU09RZGpCejJwZjlV0gHAAUFVX3lxTE5ELTg0VGpmc2F5Qm1OTW4zX3Q0OTNMSExkSzcwNXozaXVSSUdyRFhNS1RWTXMtYWlISDI2LVRlOFhCUGI2VEpjOUw0Nm1OOEp1Z29SNnp1VVlhcG15eVE5aTRNbEU1a3pnVWozcS1fa2JPLXdBMXd1ZmZ0NGlJMnZ6QnZSZGZSc0RlNzdadkQzbTJhUmpXX2NyNUx3ZTgtUkRxRmdhZHRLeDgwTWs2bEZLZExlLUJuN0htMUZlWVdITA?oc=5",
+      "score": 0.4
+    },
     {
       "source": "press",
       "title": "Dripping Springs Community Library looks to future - haysfreepress.com",
@@ -37,15 +43,15 @@
       "title": "Dripping Springs library celebrates four decades of community - Community Impact Newspaper",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQclpKclpQWmdQRm1ObTB1ZXdRR3FOenZSTVVrelpaZEVSUlEyX1FHUmxKVlNVdVVFTDkzb0wycWJoMUF1VEdzUmtzeGJubFlqMVl4QU41a2kxX2N4M2RVenppdFFGV2RjbTJ1ZEpzTlBoWWk4cDhERzI1TzQxbEhVdmtMVWxVQUlJbmgtM0pFR25zTWtGblU1OTdESng4WlMxSlRfaF9qSHk2RExrby14QUVrUFo5ajRqcUdjRm1JVEN4MGFIZ1djLTl1MHNHQQ?oc=5",
       "score": 0.3
-    },
-    {
-      "source": "press",
-      "title": "Ethanol boost: Davangere Sugar charts ambitious expansion amid India’s biofuel push - ChiniMandi",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdkxHS0hNMS1wZVJva2VLUHhKVDh6VXpyU1NvbUx3cl9HTmxaX3NvZE9Eb0xtWTRVc2xfRlZzT3Q0NnJ6SlBoT3BydVpySnJaZ2tXRUwxWmtib0ZxcGVaSXBuMG1BamVWNWc1NENkX3BINDlmQzgxMmdSQXB4eGlzZGFMSlRGcUppelhCdk9uUURyd3pzZDdTa1VYSjJRclgxNzh4VmdUdjV4ZVJfc2c?oc=5",
-      "score": 0.3
     }
   ],
   "top_concern": [
+    {
+      "source": "press",
+      "title": "DM pulls up Smart City officials over street light failure - Garhwal Post",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdzZkRXB5dmhvUDN1b1kwTzVvUHMtcGZjdEotZ2RDdzM3SVJiWnhLX3RNU3p5UDJWTlk1cWNjRG8ydzRscHVGSTNHUDA2bEw1TkFyVWM5STl3NkJOMXFxWFNZSzZadUpSU2pmdWZrRXRoYnk0WTdrbGo0YVVROU1fSlNCUG1sR1lfa1E?oc=5",
+      "score": -0.5
+    },
     {
       "source": "press",
       "title": "Davangere’s Pre-Paid Auto Service Stuck in Limbo - newskarnataka.com",
@@ -57,12 +63,6 @@
       "title": "Dripping Springs Community Library hits the road - Community Impact Newspaper",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT1BxMVFOMlJQRzlYOGJ0dk5CaDk5NGEzQ3pSQ3V6enpmdnJ2eGJrdXBwNG9sV3VhdFA4WVFsQW9KbkdORUowcU1oaDZqcmZhT3VUZ1pNX0V4dW0yN1dXeENtTDFGZjg3QnVSQ05MSmFaS1I2Zlp5clBhREhrbTdpSzIyNGhYMXU0SzE3SWtxREkweUNNVjNVbEhRb3F4MXFQcGFTYjg1MFV4SlNMa05OUTNuMC04T2VHYkdSVDNB?oc=5",
       "score": 0
-    },
-    {
-      "source": "press",
-      "title": "Davangere Sugar Company Announces ₹149 Crore Rights Issue, Hosts Virtual Investor Meeting - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPODRqVHNUTHA3T1gwbEd2Rm1kRV9xT1VIMUZMUF84MmxVcVVIemt2MzRhdk5WVE9oSTA3ZGI3NTJtM1FMR2tCTHphYzJha29Ka3J6MG52cm5YUE8ySGh3Z3FSblZPclVUUjFvN1hMRGVranlkd255STJiLVU1QzJlckhRNEhWOWxGdFNDMDdLVWFLeFBNTzlXU2I3NUNnRk9PVWh6VGI3RGpqS3FFdG1wZGVHVFFISXZHM1dIYnc1STJFZnJFM3RnQU1KdmlMZW5UY1RkYktVM05NWDE2TXFkRU5jdVdaeE0?oc=5",
-      "score": 0.1
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

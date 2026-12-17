@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-15T14:32:30.098Z",
+  "updated_at": "2026-12-17T22:39:08.942Z",
   "project_id": "KGR-AIRPORT",
   "press": {
-    "n": 5,
+    "n": 4,
     "positive": 3,
-    "neutral": 2,
+    "neutral": 1,
     "concern": 0,
-    "avg_score": 0.2,
-    "avg_magnitude": 0.28
+    "avg_score": 0.25,
+    "avg_magnitude": 0.35
   },
   "youtube": {
     "n": 10,
@@ -18,12 +18,12 @@
     "avg_magnitude": 0.44
   },
   "overall": {
-    "n": 15,
+    "n": 14,
     "positive": 9,
-    "neutral": 4,
+    "neutral": 3,
     "concern": 2,
-    "avg_score": 0.16,
-    "avg_magnitude": 0.387
+    "avg_score": 0.171,
+    "avg_magnitude": 0.414
   },
   "top_positive": [
     {

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T14:31:50.189Z",
+  "updated_at": "2026-12-17T22:38:37.325Z",
   "project_id": "KIRATPUR-NCK",
-  "count": 3,
+  "count": 4,
   "suggestions": [
     {
       "category": "incident",
@@ -15,6 +15,20 @@
       "source_name": "ETV Bharat",
       "lang": "en",
       "date": "2026-10-28T07:00:00.000Z",
+      "matched_term": "accident"
+    },
+    {
+      "category": "incident",
+      "severity": "high",
+      "kind": "issue",
+      "duplicate_of": null,
+      "first_seen": "2026-10-26T22:57:49.917Z",
+      "title": "Hanogi Tunnel Accident: 3 Dead, 8 Injured - jeevanutsahnews.in",
+      "summary": "Auto-detected from press: \"Hanogi Tunnel Accident: 3 Dead, 8 Injured - jeevanutsahnews.in\" — review the linked article and edit before promoting.",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sdE9lYTRrV3hfVnJkRHNRaUVGU0FCZkF2RmpEcmQzXzFYeHl1XzNrM1ZxbDFuSnYwNFpWWlB0ZzYydE1hUkJ4NFA5bzVBS2NXNFE5Umg3a0plUjFjU1FZenA4RWozeVdjRVE?oc=5",
+      "source_name": "jeevanutsahnews.in",
+      "lang": "en",
+      "date": "2026-09-29T00:17:13.000Z",
       "matched_term": "accident"
     },
     {

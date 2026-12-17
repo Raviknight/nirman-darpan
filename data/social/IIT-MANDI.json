@@ -1,22 +1,82 @@
 {
-  "updated_at": "2026-12-15T14:30:56.038Z",
+  "updated_at": "2026-12-17T22:37:47.805Z",
   "project_id": "IIT-MANDI",
   "counts": {
-    "press": 162,
+    "press": 257,
     "gov": 0,
-    "en": 145,
-    "hi": 17,
-    "total": 162
+    "en": 147,
+    "hi": 110,
+    "total": 257
   },
   "mentions": [
     {
-      "title": "IIT Mandi Faculty Conferred SMC Bronze Medal 2026 For Notable Contributions to Materials Chemistry. - TRIPURA STAR NEWS",
+      "title": "IIT Mandi Witnesses Grand Gita Jayanti Celebrations, Over 5,000 Students Participate In Gitanushalanam 2026. - TRIPURA STAR NEWS",
       "source": "TRIPURA STAR NEWS",
       "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa25MY3VSN2FuY1J3LXBSQW5yT0xva2dWUGVQdTV3RlZoLVdUcnZtdlZfQ0tFN3NIV0RNclFNZkJnTG5TcklCR09Ba0oyUENWMzVtay1yVlJ1SnJtcndOelZxVUk5VU9kRXp3dVh4TktoVnpVM185QU9LZnp4NVB0RkRZbFRteDl5OGtxTUtPYUlBS05QZFFsdXQ2bk1YSTZtb2FYX3FSRHNoNGpodkxTcF95aEZ6NWpQaEtESWxpcklrREd0Y2N2Sm1iRQ?oc=5",
-      "date": "2026-12-14T16:43:18.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQckNaZFluUDBMek5CYzR3OERWaVljQ052blZsNTRaZFJ3YjViSUMybEpLeENBLXI4bzY0ZERWSE5WRkNObGI5RTU4VlJPeGhsWmlZVUhEZW9uVnlJRFlGQk9vNE9JZXFGMDNXdGNQcXc2OEhzR2ZUWHpsai14M1FsbFdSUG1PdFhUZ0ItMFhGWFFrVnBCYlFYeHN2UWVZdm94UDk1cmtBVU5DQ3lLUEdBZjN4cFRtRjVmT2VuUWVUZF91TkRlMndpN2p2a1VSMlNpZjIxNQ?oc=5",
+      "date": "2026-12-17T20:12:21.000Z",
       "kind": "press",
       "lang": "en",
+      "match": "IIT Mandi"
+    },
+    {
+      "title": "Mandi News: श्लोक, नाटी और योग से सजा आईआईटी मंडी का गीता जयंती समारोह - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWHZsbjJJbFoxN3BDUVhOcW0tTmdtTjZ4eHlZSFZBeEJzckN5MDEzdGVDNWZyY3pLVW5QRFR3ZWdIUnd2dmFMN3ppODVOQlB3eFhtOWQ2WTFJWDhoTmlvS28zbktaSmN2WmZRV0MyRjJIRUxfd01UdVlYdjFYaVM5RC0td01EVmluS3NKWFF0R0RwV1hLck5fa25oUkx2UEFBTW1qdFVyeEJleVNaSmFyb2dLV0IzT1o1VnFkQXl0enRMcnJwdXRaT19mc2VFVFVxQ1d0TVdxRVV2TzB5T2FlaFNHTGE4RDJqSHFOWEpTZjJMX1RFeExsQnNpOUtlV0Mx0gGGAkFVX3lxTE1JWFJiY1lscHNkN0xtdlBjTXlHVDdkTVlVa3VWcW00ZlRINzRlcmtxLUROd2I0V0c5UkZmZnRTd21WVGFzcjZYZ2VXSjhhc0x0NUtOdnl4dzRzRHZ6RnlRY2NWSmNmMElRWGExRDJzb0h2VHh5dHBodGRtbWUzT0t1M29ZdXRkMVpHZnBFZ0RhajB4ZWw2Y19tMWlHeUFLOXRJUERmeGRFZUQ1ejZCVHlUZXpYbGtKX3FjSHRMd0NoR3B6cndhQ19VSHFDZVVwZ3VVTEt1THhHdlNNVlZja0N5V25Lb1kxWEtXQURsbHVGUEg4eGkzWThDWUJabzJRZW5obXU4T2c?oc=5",
+      "date": "2026-12-17T18:27:53.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "IIT Mandi"
+    },
+    {
+      "title": "हिमाचल में भूस्खलन व कटाव की चुनौती का समाधान: IIT मंडी ने बनाई रेशों व जैविक सीमेंटेशन से मिट्टी मजबूत करन... - Dainik Bhaskar",
+      "source": "Dainik Bhaskar",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTk1KdmxSbkJQbXBDSURsTS1aYVNWZTJRYkVBRnZoM2JVOENyZF9ITndXTU9wZThoazB5ZkVqRzZ2ajFid1JvRGZGSGJqQUlDQkEwRXhSSTladTFieWE0TENSM0YtT2lFYlo4MDBSbGZ2a3VUVVRkWU5lVGgyMGNDdFFQSmtKT0l3VHdwbzlkRTFqU2I5bzBHVlhoa19Vc0xELVdwX3Q2SUtUV2VDUkV1THFZSTExX1FjZ0xraWljNGtuYmRiNmVr0gHMAUFVX3lxTE5YM2FnREM4REwxWXNwTVRTc2RqSWZSWTdfanI3b1RVMXdtZHdXbFhkZERsOHdzM3JKZHVrQUhWMjFLaERSVVpjZUJCVWJPOXJGazBLem5wMVZYamxNSDNLdjlYS1htMDVXcmFQV1RpcXNDcjFlOXBfbG4xUkpCNHlKcno4RFFrdWZ5V1VwSk5CYjBic2FQV0pybmJhVnVCNndsbmJjZ2lWaFl4MF9fU29Sc0RrOTdJZmJydHh1RU0xQ0Q1YzVZZFV2c2N1Xw?oc=5",
+      "date": "2026-12-17T17:41:25.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "IIT Mandi"
+    },
+    {
+      "title": "iit-mandi-x-sel-ai-model-landslide-early-warning | Jeevan Utsah News - jeevanutsahnews.in",
+      "source": "jeevanutsahnews.in",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2paLUc5ZTMyaExYTExXUnJzOF9RUmNFVVQ0TEZ1SmU1M1hCS08xTld4UjY5aHh1aEhadEdVUk1EbUloaFUydDJfWU5CdkdPX2NtbVZDVExCMkRlU0RyM0xhSERhcEF4XzFDSFdxN3Eyd3N0TnZqS1VNMWlPdEhyQU1OWEJZUFRVSUlXZndJNThjU0FQM3dxQy1aN2R2R0pkemxUVWRRUjAydw?oc=5",
+      "date": "2026-12-16T23:41:11.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "IIT Mandi"
+    },
+    {
+      "title": "IIT मंडी की DR. गरिमा अग्रवाल को SMC पदक मिला: सामग्री रसायन विज्ञान में योगदान मे मिला पदक, दवाओं की नियंत... - Dainik Bhaskar",
+      "source": "Dainik Bhaskar",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTGhQcGNUdVlfclRDVUtRZFoxMmFSTkhDV3lndy1ZT1AyckJCRUlNSWdBaFQ3dFZWdU4wbVRzUnZyTy04bXZYNE1idHhhaUpaY25nNkxvMUMzRElDSUNPQkU3N1loYkhBTnZic1I1ZWtTSm9DdzlYQ292VHhUdVRqQmRybmx5WG83T1JaS2ozcjEtRHc0Y1pNLVhYS2Y0aV8tNndMMEhBdi1fSlVUMElGcW0xc3M2MHFaZ2tjV01WdWxENjB40gHKAUFVX3lxTE95ZjZRQkxNX0l4cTJyX29UQXV3Um82cFoyTDdDM0hOMjBQYlZBVHZMSnFzeXlJandtcXR5aG8teWt1N0NFZGY0MEcyamJ1akhTQXJWUG50ZmFZS3ptdDlIemVZdWMwUm9FNlZJOHdsa2xuNzJ1bGpGV0pmSVpGa1FWYV9kbVNuakpaRnBkaUpMRll3cHdkUW85YnVlWnJkUm5SVkVXUjA0MDc5UkFkYlVxZHdtNHhIcWxCVUNLUDV5Qk9YXzY0cjRnb1E?oc=5",
+      "date": "2026-12-16T23:27:02.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "IIT Mandi"
+    },
+    {
+      "title": "IIT मंडी और UEC ने 5 साल का समझौता किया: छात्र-संकाय आदान-प्रदान को बढ़ावा मिलेगा, जापान-भारत एक्सचेंज प्रो... - Dainik Bhaskar",
+      "source": "Dainik Bhaskar",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTktocmlyV05kU2pSWTFLOGx6NE9DaWZ2WEZpUjlGOF92U2pjb25qS2RjYldNcnhDcGVqNnkya0NidkdZbk1DRjFCZTZPOUlmdnF3V0dmRHBXclRNVGpvSllVLW5qZ3p3aWJNTnNBWXJ3WGdyRXFjd0NIMTlqTFhaVERIZUhGMFo3ZVp0X3pycWtTYXZUSnljdGhOSEk0dVhRUzNpb0VKMXhTTnQ4akUtaGtjcG1McGdZd002SFJjaU43SHJULUEyUWdySnJTZ9IB0wFBVV95cUxPek8xaE9LRXVTSHRsYjUwLXZJa1BpYVFSUE01TVRhSlJObWp5MWppd0JyZ3gyVExQT2g1TkwteDE4cmJUY0R6cjl4M3lqUmJWY281RGpLb294TDRpUi1hX1R3ZjI1VUlrTHR5RDNmSVZDOWtOc0RhdlNXUkcyTVl5azF0d0s1dVc2S01EQi1pOTVIemxMZ2QyNkREY3M4WGtLQzhGdnJjalU0YjN3SVJySWFhLUlIRmRvVlRNMVlFWmtKVTZXbU44MEo3Y0VmeWswdEtz?oc=5",
+      "date": "2026-12-16T21:48:52.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "IIT Mandi"
+    },
+    {
+      "title": "Mandi News: रॉयल इलेवन, आईआईटी सीनियर और एमआर इलेवन ने दर्ज की जीत - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQX1Y0Y0l1TDQ2VWRZajVqVmtUWUwxaE5wUDZ0VlVmVnUtWFV2aHlPUW9vM1lucXZyZk0wWnNBWGJOV1cxNVl1eVk5NzBLNXVsUW80RWVTV1d3anB1LXliY3N2ZTdjR0F5dXctbjRXOVRCWGdIQTgzMUZfZGtlYlRrSmFwYlJOeG1aSHl4ZWNpQi1NZlhLZDNaMGg3TUpsaTMzWHR4amlac2JUeXc4dWFLVWNrQThjdFpaSGlCaWVURHRkLTE1SE9uNXBKa1lpbnZwak1FRWlSUENwSjJUbGRQSdIB5gFBVV95cUxOSFdKekh6SkcwRUdZQ2RLUlJIVU40RkM4d3ZLbXBYZTI3a2F4VU9uaERTZFpBWTNsSlY0eFBLQmoyallhSkRyQk5mWGFLanB3bkxvREF3eXk4d01jRXBiZDdheUUzMG1pWjN3cC16RW1BX2dxeG9pUlkzX2Q5TkFvN3FZY3oySWdFUmVkZVhfRzhMbWlZOFpvdVJEQmVhQWItbGRsMFd5S0lSV0NEVHZ3UXN3dFIyZkRuaGFSREpIc0JnVjlFUDVyVkRHVmhXRUhkMjRGckxrSnhNYzMtS2pxU0x0U29XUQ?oc=5",
+      "date": "2026-12-13T13:25:46.000Z",
+      "kind": "press",
+      "lang": "hi",
       "match": "IIT Mandi"
     },
     {
@@ -30,6 +90,16 @@
       "match": "IIT Mandi"
     },
     {
+      "title": "हिमाचल: तस्वीर बताएगी घाव कितना गहरा...आसान होगा इलाज, आईआईटी मंडी के विद्यार्थियों ने बनाया डिवाइस - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTUFZTWRuTmZHclNoaXRYaE5Ea0lBT1lsWEp1TDBTR0Z4UzNGSUhrZFA3LVJHQzZFSllKYlh2djlNSVhHMG5hOGpYWEg5Z0I4RUY2YnFIWUxNeUdzT2JMdHA3ZGZvT3ZDVTF4TktLb1A0cGhPTEJGYjljN0JLM1U1MUlTLTFRTk1NcjlvTS1BckpUNU5jTVJoSTltSHdCMU56OGpzV3U3enE4R1ZDajROWkdIR0V3bkRtZ3V6RHNpUUV5Tm5qb2ZGRml1S0lsOGg3clHSAdcBQVVfeXFMT2QzTUQ5S0tFZ09XTmtkZ3dDMlktcUhuV2hySEdsVDExeDIyOEZkc05jMUtXM2ZnNzV5WTBDUVVXVmZMWUppdGZnOE11UkM2bVI4V0dvVGU1U2xiYzMzV0dXb25hUmZhUjl0VXlsWWxBa2FMMG91X3NKWjRxdk1LY2lRYjFySjNwQnpSclpxR1NPcC1SYWJ4UjVwdDlaenlwSDg1QzdSVnBQeTAxV05Kb2ZPWlBYNG9KcGtfNUxna3ZwWThRbUtCV2pNZ09KdVZvdC1zSFRUc00?oc=5",
+      "date": "2026-12-12T01:54:08.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "IIT Mandi"
+    },
+    {
       "title": "Japan-India Academic Ties: IIT Mandi Signs MoU with UEC Tokyo to Boost Research Collaboration - Telegraph India",
       "source": "Telegraph India",
       "source_id": "google-news-en",
@@ -38,6 +108,36 @@
       "kind": "press",
       "lang": "en",
       "match": "IIT Mandi"
+    },
+    {
+      "title": "वन्यजीवों की घटती-बढ़ती आबादी का पहले ही लगेगा पता, आईआईटी मंडी ने बनाया एआई मॉडल - Down to Earth- Hindi",
+      "source": "Down to Earth- Hindi",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWXdzbmE0cDkzM0J3eVRXOGtkbXd5aUtjX216a1NUSlE5Yk05TFgwdXpLNU5wSS04N04yT0I3T0o2VDZYLVV1cXdhdVgtLVEzUkE1d2FWR1BVSkZYTDVqaWVJdEc3TTBETHQ0RUdNMjBzSTd1bDRsVGdPWXlGV2ZGLXVGQi1xVjNsZVh1azdFY0lRMkdpUzF1OUZkSTN6NVh6TktkeDl6dHR2c1I3ckJnQktFWVM4QmEtbEtMaTRId1RCVmpLX0lSUm1kbkNsMHpFMjk5czRLR2p6a2RlSUh3eHYyZ2VfV2FGeGNDWkh30gHuAUFVX3lxTE9Zd3NuYTRwOTMzQnd5VFc4a2Rtd3lpS2NfbXprU1RKUTliTTlMWDB1eks1TnBJLTg3TjJPQjdPSjZUNlgtVXVxd2F1WC0tUTNSQTV3YVZHUFVKRlhMNWppZUl0RzdNMERMdDRFR00yMHNJN3VsNGxUZ09ZeUZXZkYtdUZCLXFWM2xlWHVrN0VjSVEyR2lTMXU5RmRJM3o1WHpOS2R4OXp0dHZzUjdyQmdCS0VZUzhCYS1sS0xpNEh3VEJWaktfSVJSbWRuQ2wwekUyOTlzNEtHanprZGVJSHd4djJnZV9XYUZ4Y0NaSHc?oc=5",
+      "date": "2026-12-11T04:13:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "IIT Mandi"
+    },
+    {
+      "title": "Himachal IIT Mandi signs 5-year MoU with Japan's UEC for academic research collaboration - The Week",
+      "source": "The Week",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVkVUX3VDazRkSHhIYjFfa3h6RmctcHhIaFdtUEJvOGJDaXVaNTlja2liNDUtek9jcWFPTzkyUjNXaHhBUThBWm1Zb1RIeFhTb2Q0WXg5R1Q0N3A5VDktR3VYQWYzdFQ0WDVGdENzSEJYeFZWeDlEVkpBc0hoVzl2TVMxbTVWdEZzQklhR1FfYlZtNjZuWm5panFULUxoRDl0aEFLd1VrbHZuaGpwZFc5QVpOYjJXYmlKTkMyNEJmMlMzUWVnTm5ESWRJMjZGZDN3WmVkZ3VIM3drMGlVS2J0Wk1GVdIB6AFBVV95cUxOYXVwLUJGaDNxODJZSnhfUDdMM1lUd3VnX2NrR29JQlZTRzJRV2U3SGlnQmxvS0FDcy03OUpYWFZwQ2lJLWpwaXQtX3JNa2dPc00xY0Rjel9LcHZ3ZmZndnZyWFBXQXFqUkw4RXhtQmppMXR3VW5GYkxTSGtlRlo1bUhfSXRpWWxNMVY3RTV0SDZLWW5kaUEtOVlmN19jTmQtOGV6ckxsNHBhNWk4V1dwRGNJOFBrTms4ZEQ3YjFMLUlFWi1MWVpJTHRodFV2dlZ2bkFzWFlXNFRmajdJN2xsTFE5SVFzeVVi?oc=5",
+      "date": "2026-12-10T16:45:08.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "IIT Mandi"
+    },
+    {
+      "title": "आईआईटी प्लेसमेंट प्रतिशत (IIT Placements Percentage)- आईआईटी टॉप रिक्रूटर्स, हाइएस्ट, एवरेज सैलरी पैकेज जानें - Careers360",
+      "source": "Careers360",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42UnZZaDVJbkRXV0owMk1YNWU4S0lJUGZUaW5GTnpxSmY2bWx3YnpSRFZ4ZXhIMUxwLW8yZ2pkOTBsQ2djNTdhOGJoVlJqaGtEa2swU2JyUk1FcE9sTWVQZ3VvaEt2Z3g0eW9HMk5R?oc=5",
+      "date": "2026-12-10T10:52:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "IIT Mandi placement"
     },
     {
       "title": "IIT Mandi and Japan’s University of Electro-Communications Sign Five-Year MoU to Strengthen Academic and Research Collaboration - Press Information Bureau",
@@ -80,51 +180,21 @@
       "match": "IIT Mandi"
     },
     {
-      "title": "IIT Mandi develop jute fibre-based technique to strengthen soil prevent cracking and erosion - The Week",
-      "source": "The Week",
+      "title": "IIT Mandi Comes Up With Intervention To Improve Soil Strength In Erosion Prone Areas - ETV Bharat",
+      "source": "ETV Bharat",
       "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMjA0dzktVHJCOTZjaEdqcnJYYkFST2d3dUhBUXg1SjNQSXJtdWNUajdydHljdE8tSC1Da0p0RWhsQnFQUUJZR0lEaDFzVDZVVWJwalVaR0F3bEdSMkEzRURmWXdCZkR1S19EN1plRnhhWVJoeDdtYWtUZFQ0QWxZRzZIcUYyLUhyY1NxVGUwSDVqaW1RWUZLeGYwdkhVOXFFT1BQVm14SUR6eDlZbG80Mjk3Y0VqYlBYQm9rUHRJS3NfNlF4c1JYNVFXSWpHeUhFMU5vNmxXSllZQk16V1dVaGNXVnRQR3BJ0gHuAUFVX3lxTE5qczM4Q1E2c0pGMFlCa2dZTHpzZ3EzOXo1cEp3X1lTU0dSV3JBZG5ueVNWaXBhOXl3RGtnU3ZfUHBWamNCRnI4WDl3eGNUTDBuZXdVb1BWQ3g3ZTU1V08zMWNxVExNSGZHajVFZzZraEdxQW54a0FybTVrWmIzMUdGQVBUS3pGdnNwb2hIdDFCR05RcEhybTNVbTJsb0ljVzd3RG9NRE9idk9iMEdleHhxOG1NdlB0dHpoV29KSngyQkxtZmFIOWQ5dFJ3bjBRd2E0ekpCS0xuVnpScEtWZjF6X3UyclNjMjFlUFlQSUE?oc=5",
-      "date": "2026-12-08T08:58:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbEt1WHQ3TmRhakZiRFpyYmdpUzRPZDBMcm5rMko5bjc2NVhpcmRhNDlrNGlyQ3FBNFpaVlpYaVlrZmNDajVNd0R5b0ZNX3dWNHdITTJfVnh2aFE0TzhBbVAya01yT2VaajNYMUREZzYtUXR3MnJXZ1RDTVJRMTJ4LXpadlFPLXlZMWYtZE5rRzUwRXdOVERYRmtjMkZtODExV2lzYnlwZGpTcXRrb0RPT1ZhUG9hX0RGOG4xRWpuaXpJSUdBcUxoeWFaOFnSAdIBQVVfeXFMTjdSTmVHcHl2bGZZaS1VU2wwc3htZzVrUG1LMHZheHJaYy1sWDg1VmxpVDlmSGt0SWg3aTFvMXZRd1Y5SUt6NlpGXzhQM0RwaURJSW9scTQwU1Bsb2xxSVlCQWQ4TXQybXdmZEJONkNkajV4Z1BOcnZtQmJ6bTM0bmtpT3B3TmJPdnhmQ3cwV0QtWGpRcERHLUdwYjJ3V2NvVHJmUHpmZ1J2VlhKYk1OTF96b3ZWa29NcjA2WW5FWnRzVFlHcjgxcXRqV0xKcV9yclln?oc=5",
+      "date": "2026-12-08T12:16:46.000Z",
       "kind": "press",
       "lang": "en",
       "match": "IIT Mandi"
-    },
-    {
-      "title": "IIT Mandi Researchers Develop Innovative Jute Fibre-Based Technology to Strengthen Soil and Reduce Landslide Risks - IBG News",
-      "source": "IBG News",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaFl0SW1jb1RyQUpnVkd4a3RDVFF0OGc1YVU2b1p1cXpUVjR2TmRmOTdfNEtoWkdhbC1qUXZZTmc1V0c1QWx0R2REMkh2Y2pkTVpLYkJqX1FvQWg1eXR4MEpOTkVDUjdkbXBGdFNQejFPbG13SmdUTDgtUmpTV3BDVzFYR1NDdF9abWZhSU81YVlScTM5ZWwwejVzSlBtcFBwdXFDNXNJTU52UVltU0ttUjVTUVJRZjhIWjRNOXVWZFh1Z2E2SFRURG9UdEFBQnZvLTRFN1dzdzcxZ2poM1Aw?oc=5",
-      "date": "2026-12-08T08:56:58.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "IIT Mandi research"
     },
     {
       "title": "IIT Mandi's Breakthrough Soil Technique Boosts Landslide Resistance - Rediff.com",
       "source": "Rediff.com",
       "source_id": "google-news-en",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNXFrVmhLVk9RSU9hLVc4UDd4UXJ6MnFzS19VMFRaOFlTTk1WbGhRTWotMjlkT1JJRGNENlNaYzFrenRydWY1UWI1MEl6Q0NacHdKTk9JWGxPbE1EN2wzc3V6SmwzSm1mU2ZIVFNGNkphdjNlVGxoamd2THhYYUZkdFptbDdqU2h3clBSQkpVWmxGQUJrZ0I1RlRvYzZucUFvUGRIWUpB0gGoAUFVX3lxTE9DR2Z0R1ZVTExPZEM3UzdqclFmYVExdGNqWWQxakN0Y1k0NTFzcTFtNEZROHR5UkJZMEhrX0dEZmFWTzIyZWFWcTlYeWh2MHJGb1VHV040cTRHOWtLQWI4QTVrQk9SWWh0ZWd3VTA1Q1FTWnpjQ3lrTXZTMzk4ekx1OWtMWEM4SVQzUXZpWWg3aWZCcml5V1dReU54U1EyZWZvZjl1SWxKeA?oc=5",
-      "date": "2026-12-08T08:53:03.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "IIT Mandi"
-    },
-    {
-      "title": "IIT Mandi Researchers Develop Bio-Based Approach To Strengthen Soil Using Jute Fibres. - TRIPURA STAR NEWS",
-      "source": "TRIPURA STAR NEWS",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaEY3Yzg4U3gzZVMtWHh4UzRNXzFiMDZhb1lKZmtGeU9kSlc0RGgwSHhRaWFwbTBmbE5rN21JeGRSbjZPV180aUFDYkpjbUNMZEZVZnZzNU9za2ZqZ1FXRTI0VlVocFMwLWw1TkpQY3dJeXdDbFc5TkpYQUM3MksyOWVqYlMzcFFYXzhBeWxHTlpua3lIQlNUYjJQbGtFb0tEaFUxWWZGSlR3N1RNU2NZdWs3c1dFbmdWMHc?oc=5",
-      "date": "2026-12-08T07:51:28.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "IIT Mandi"
-    },
-    {
-      "title": "IIT Mandi explores using jute fibres to combat soil cracks and prevent landslides - FlipItMoney",
-      "source": "FlipItMoney",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZVBhSm9nSGtjMEYycVdJT2RUVi1uM3Z4MmoxTlRYNWRRLUp2RkFJWUNvcFo1RzYxMENsN1NiOHpfbkFDS2NXUTF4V2U2NUM1VTU4SE1EVDhKNVZISmt4d0hVNTFzdXRBcGpJTld4OHJXV1FjcEo2dmFHTE9GOWRoczQzMmtNRGNlOGZkRjlXZUh1V1pEcHBJXzlPOXk5eWtUN3lNZzRDWGNEOC16?oc=5",
-      "date": "2026-12-08T07:48:47.000Z",
+      "date": "2026-12-08T08:00:00.000Z",
       "kind": "press",
       "lang": "en",
       "match": "IIT Mandi"
@@ -134,77 +204,7 @@
       "source": "India Today",
       "source_id": "google-news-en",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQalRYbDBMSWxNUVZWZHQzQXNmdGtDclZ4Y2IxaXFhRDBDR3dDYUpCdTFaalVWSTlDSlBHLVd5QVR0N2xSeTB2RjY3c0g2OXlndzJKRkJfYXZ5UFhfZUJFRHRLcl9uMlpWQjY3VXBfX2hMTkh4cG1OOWxBbGNTd1FWd3VmQ3d2bVdKanJCSkF0MlVDSjBpTnlJanZXRmZJWXd3cHk2QWw0TDM3dW5MZkZ2d3F3VEdUNEU5Z3FOaGwxbXYyeG9PaUhVYzAtMGZHc1dqS1lTTTk4QlNkY2ptMlRscnc0VdIB6AFBVV95cUxNMVBPWW4zZUtTVEhaY252a3NONWIyVTdwc09RWHFKMTd0YloxUUF3TkFnS2F6TVNjOEVJZWdJenZ1X2JBVFpEZGtnbFExbktyQVVYNWwtOWFiUXFXNWNleUk4WjhRTi1xQTFmeDJpeEU0clM5M3dlaGxMbm95cnpJWmt3ZndpS19IclBCU0RRWGxocENwNkRoTDVRdnpRNWYzY2I0TmVvSlJ5c2xycjJoWjExY3NsSVk0S3dZNFFwMTZjazVOQmFINERJd2VhQnZTWVctd2YydjlkRlBuaE81TFFDaTVTcUs1?oc=5",
-      "date": "2026-12-08T07:02:52.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "IIT Mandi"
-    },
-    {
-      "title": "IIT-BBSR joins hands with IIT Kanpur, IIT Mandi for AI-driven farming solutions - The Times of India",
-      "source": "The Times of India",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcjd0dS1YcGZHMVhhN1h1aEJNc3UzTF9MamFlUkdPU0M2NHRRVmFYbXlXRXJDS3E0alRYMmVsUXBESmJOMFNzcXJFbnVFMGZ1SHhPYzJhVm4yRmh6STdCTmhaSGJHLVc3SDU5V0VUelVkU0JhRTRKOVRlLVVfbFB5cWZNQTRiNUpzcWF6NUVrbUoyVm0xUlQ2cW16VHprclBpS0EyZ0JmdXZzU3dtaEp0NS1mZ2psYmdBMGxTZUZnelNqT0tKWVdKekthZkhhWTdHU2JXZUU4dGkzRURwRU9CSHFJaFhrN0lsY1Z2YUxn0gHzAUFVX3lxTE81SU5PdEtKZ3A1WGNSSXNIQTFTb051eEViY215bGdteUxWTkg5MkJfaHBUc0d2RFJuMk9nNDdLVDhSMzhYM0U5cno3Q0lWbFN1ampIMTF3a1JNeENtWmhwSl9DVDhabWhfZS1iVXlBbnVaeGtyNGtJUkg3UkVINkJkQ25Ca0ZOb0xfTlFMMzA2ZW96U3k5djBldVpLd1lxOHRoSTI5UlpkRl9ZenJoalhKcTNhd3lkSGVVcS12dzN1aGY2bExxbE9WNXJrMHJ2dUNmNkNVUjZJLUx6MV9ZVnpSdEtIQ1FTWjRwell5N3dJWUhCaw?oc=5",
-      "date": "2026-12-05T08:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "IIT Mandi"
-    },
-    {
-      "title": "IIT Bhubaneswar Signs MoUs with IIT Kanpur and IIT Mandi to Strengthen Collaborative Research and Innovation - orissadiary.com",
-      "source": "orissadiary.com",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ1F3TzduR0lyaW5OazVDdlNzVVBnUVVTMEcyV3JNNE1xdEJwZkJublU1WG5CVW4zcmo2VnNSc3ZrZUwtZGVZYnZDRllKSzd1ejV5SkRmbUxMdzNoTExOYkUtNDVpWDdSc0trNTJxNlpZdkhMMFYwQk12OE1VaUtWTjZSS2lFSVlXX2NLX3ZQdk82c3JtWFdTRW9kTTVyeXllMXNodW1hekhDUFM2enB0N0hLZEk5bkQ1Z1kxWVZieDFiUDVpbjJ6OHowQW15QQ?oc=5",
-      "date": "2026-12-05T06:19:57.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "IIT Mandi"
-    },
-    {
-      "title": "IIT Mandi Study flags landslide, avalanche risks along proposed Manali-Leh railway corridor - Babushahi.com",
-      "source": "Babushahi.com",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YQnpZSDRuQTVjbFN0Nzd6Wi1IMHhmOWVfczZwSG5ucWVOUUVHbTN0Rm8xbWFUTW1uMDJQajNhNGxlSTROSUJzTkMtNXROUzFHZEZPcHA3NVBXM3RzT0E?oc=5",
-      "date": "2026-12-04T13:14:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "IIT Mandi"
-    },
-    {
-      "title": "IIT Mandi Study Flags Major Geological Risks for Proposed Bilaspur-Leh Railway Line; 44.8 Km Falls in High-Risk Zone - The News Himachal",
-      "source": "The News Himachal",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNX2tBTTlzVUg5RTNrejFvalFPN2drclVPTjFDb0hMWVFfeHBOOU1pMWtPcGpCWXBjYUR6c1pWdTQzTUxHVFB3SzIzSGN5aVZpVU4xTDNNZFczSVpsTi1nT1JudnNuS3N4dFNrOVJvcnAwZVJ1UmpDVkJzX0x5dHhKYktkb3ljdjlJOG5aanh4OWduSk01VEpZb2syRk1LTUItVjN6Q1pTdUZLeEw3STFfWlJoa1YtZE1XbFRTSFFMUHVWenE0OWpoQU5LY0g2T3VKVVY3M0ZweVpscmhlRXVpcVJMbHV0VVE?oc=5",
-      "date": "2026-12-04T03:39:24.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "IIT Mandi"
-    },
-    {
-      "title": "IIT Mandi Design Practicum Showcases 75 Student-Built Prototypes with Over 1,200 School Students Witness Innovation in Action - India Technology News",
-      "source": "India Technology News",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc1ZPd29fVnU1N2tFaVFPOGZBNTRkTUs0N1JnaHMyOU5QbERHRlF4dHRyamZfWE55OHZzbWdNZFIyX3U0bkxHVGxvYmVzVlFmWWRqZGVQeFdXU1ZLU2o4djlSd2JrTy1hT0NhVFdLNFNLZUtVREs1aGZlaTM2M0hrS2NjSmpiaXpjcHNlNzQyVUNfX1N3UWJkX1hpQkhiOWpkOWE3R2VtaW9mTklSREdDYWFOVDJZUzlYaUwtalpNRGFoYUVQNFRrYzhFWlQ1eTJsQVJ4Z1NBRDI5TWt0WU1xWjdqT1JlTWlDYVNVcg?oc=5",
-      "date": "2026-11-30T09:40:38.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "IIT Mandi"
-    },
-    {
-      "title": "IIT Mandi study finds 'defects' could boost AI chip efficiency - Inshorts",
-      "source": "Inshorts",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX0Jocm1EYXEwdGJERjV5Skp4dUdwNlUyU2tITmlRLUxJTjRHaU4wNGo0aEhnejRxbVhvdktoVFhKNXAtb0k5NGNjUEdDazlLNnVna2I4T3ZCZ3M3Vm1qSm1kellWQnlqZUhrbDY5U2VSWnpzQ2JUeGdSaHNRc1dKbnM1X3cwOC00MTI1TXRlbHBJVWVFUUtIZzF6M01qUFVhV1BFVEFNOVA?oc=5",
-      "date": "2026-11-27T08:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "IIT Mandi"
-    },
-    {
-      "title": "IIT Mandi Graduate Recalls First Day At Google's Bengaluru Office: \"My Inner Child Was The Happiest\" - NDTV",
-      "source": "NDTV",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkRiSlc2XzR4OEltd2NiX1NhU0ltejhkanRkU3I4Y1hnZG5rbGZjajNkRDdpbUJ1dFJXelhqZTcyTWVIcVkyNENlYkExMkplOEsyMDdZeHduNWd5amF4ZjhpMUdTaUotUkdJaDMtZkxFQXVycFpicEhKQk1VbjN2Q01GNFVVY0wxNldvREM3LUphaUNKaXM4UXhhd2FIbEhvc3FhUFZBRXRiQ0VNcGNnYTRWdFc4Vzg1REszQW1fMW10SGNhT2gtM1lhZmFuT0XSAdcBQVVfeXFMUHVESks5MktFZEZkN3BGVnFpeV9pTGU4WFlDLUJhd0hZNWJTbVpFQW5qbmRoWk1iSlpZUXdTUUY4QjdKWXBCZ2FZRk4xSUxGbkxsR2tGLWMxVkdDaGQxRy0xR3ZqT1h4cG1tc0E3Ui1WUWlLNVg0empFaGJFTlNsdklWdjhyNFJscmxqZXFjQ1VGaVRPYTcySF9YQlcyMGJidUpPazNGNUVyeVVaRmg3bUNUTzNQcDRNcUtWa3VvWlQtbkFxQnNEak9JMmpjWm0zazBVRVRnMDg?oc=5",
-      "date": "2026-11-26T08:00:00.000Z",
+      "date": "2026-12-08T08:00:00.000Z",
       "kind": "press",
       "lang": "en",
       "match": "IIT Mandi"

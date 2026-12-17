@@ -1,22 +1,7 @@
 {
-  "updated_at": "2026-12-15T14:31:50.207Z",
+  "updated_at": "2026-12-17T22:38:37.345Z",
   "project_id": "SMART-DHARAMSHALA",
-  "count": 1,
-  "suggestions": [
-    {
-      "category": "grievance",
-      "severity": "low",
-      "kind": "issue",
-      "duplicate_of": null,
-      "first_seen": "2026-12-15T14:31:50.207Z",
-      "title": "Iba-1-/CD68+ microglia are a prominent feature of age-associated deep subcortical white matter lesions - PLOS",
-      "summary": "Auto-detected from press: \"Iba-1-/CD68+ microglia are a prominent feature of age-associated deep subcortical white matter lesions - PLOS\" — review the linked article and edit before promoting.",
-      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZV9OMWlNZFJlejBoYTNPSkdXeDNWcXdVZVRDRTYtZWF6bVdXdEVuVFl6aktsQS1QcEJHUW1CQ1hoNUhDMzJXTm1FUDROMXJLOEpabGQ2VVZoeUlHa3JVX251bnZGOElFV2l6VDFDNWROcFFkTzAzdWpWQVlFSTBoU2YxRGhvNlY5?oc=5",
-      "source_name": "PLOS",
-      "lang": "en",
-      "date": "2020-03-15T12:35:22.000Z",
-      "matched_term": "rti"
-    }
-  ],
+  "count": 0,
+  "suggestions": [],
   "methodology": "Keyword scan of press snapshot. False positives are normal — a signed-in moderator reviews each before promotion. Categories: incident, defect, audit, grievance, litigation."
 }

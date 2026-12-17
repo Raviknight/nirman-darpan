@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T14:32:16.326Z",
+  "updated_at": "2026-12-17T22:39:06.467Z",
   "project_id": "KIRATPUR-NCK",
   "press": {
     "n": 7,
@@ -10,36 +10,39 @@
     "avg_magnitude": 0.429
   },
   "youtube": {
-    "n": 12,
-    "positive": 6,
-    "neutral": 5,
-    "concern": 1,
-    "avg_score": 0.275,
-    "avg_magnitude": 0.467
+    "n": 0,
+    "positive": 0,
+    "neutral": 0,
+    "concern": 0,
+    "avg_score": 0,
+    "avg_magnitude": 0
   },
   "overall": {
-    "n": 19,
-    "positive": 10,
-    "neutral": 7,
-    "concern": 2,
-    "avg_score": 0.226,
-    "avg_magnitude": 0.453
+    "n": 7,
+    "positive": 4,
+    "neutral": 2,
+    "concern": 1,
+    "avg_score": 0.143,
+    "avg_magnitude": 0.429
   },
   "top_positive": [
     {
-      "source": "youtube",
-      "title": "Perfect video, thanks for information, please make latest on tunel 1and tunnel 2 .",
-      "score": 0.9
+      "source": "press",
+      "title": "Kullu : चंडीगढ़-मनाली हाईवे पर मौत का कहर! डोहलूनाला में स्कूटी और निजी बस की भीषण टक्कर, युवक-युवती की गई जान - himachaldastak.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWGk2S2lOeWYyNU9ZVTl5cXY4RlJ1LTlucklMT2RWenJRWXdFMFdZaWhkWi16ank2OFN4cmxsUEZ6VEcyRmtJWDNPUVVkWUJESGhQTWRJOUYtVVpLVzRtNFhwc1JoVWdLejVVbjMza21sZF9lMUJvMnVndHF1bHl0NmdiOWltUklP?oc=5",
+      "score": 0.6
     },
     {
-      "source": "youtube",
-      "title": "SUnderNagar Mandi tab bnana bhai kabhi same style mein :-) appriciate your work.",
-      "score": 0.8
+      "source": "press",
+      "title": "अब जान जोखिम में डालकर क्रॉस नहीं करना पड़ेगा फोरलेन, प्रशासन ने दिए फुट ओवरब्रिज बनाने के निर्देश - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdzFFc3pYbDBCX3VhTk9mdmFDVS0zVWY5N2UtMVY2YzNQd2V0OF9wR0hub2MzTlMxZ2toWEMzSUhFX0V4UGJ1VFpuOUZ3VW5GVlNtaVBiVElfb29nX0dqUUNZdF81Tm54aGJ4M0hER2NvV00yZ0xkZkhodUJhNW41RHFkS1JxdHltTTEtN2MycVZxUEdyMURPWUpYSDBZR2FzRVBwN2I5UDZLbWRBbUVpTHJyRlM1cE5Y0gG-AUFVX3lxTE9VOFVheW5iakoxWDZzeVEwUUpGM2JJUmMtaTJweVJ6X2FjVDFiQmhiZ1NGUENwY3JDU09naTZDWm8yR3BJS3k5bXRLUk5HdE5WMXFaekprUDBJTmctZnNtVndJcjJha1RndFJOVHY1TUVHdHhycEctLTQ3allJWF84Snc5SXVZakxrR3cxUDNJWGl6NHlMbW9iM0RscWcwV1FleFlzYUtKbmpIS08yczdGRWZjeUVwT3YweUlfV0E?oc=5",
+      "score": 0.4
     },
     {
-      "source": "youtube",
-      "title": "very nice Which camera you are using ? Good quality output.",
-      "score": 0.8
+      "source": "press",
+      "title": "मंडी में बदलने वाला है सफर का अंदाज, बन रही उत्तर भारत की पहली एलिवेटेड रोटरी, बिना रुके गुजरेंगे वाहन - गुड न्यूज़ टुडे",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPazRuQ21FVkVucW1TakZiWUF6YlVWQTExLVAzNDRJbWxzZHpPVXAzME1MWDdzWGRYcjhaeGpUM2xYenV5X1dPT0JwbnZVOVpmSEhtNGVxaEVEWHlvb2pvQkpESExQcDVOdjBvelNlYmUtcTJpU2VBYlo2X2VfSWsyMEtxZjcxUmtNS1I4MDlialp4TmFUZU5uNkU0WVNLZzMxanVSV3dSZGpldzNDaXZwR0d3b3dDOWxvMUF2MHIwZENMQ3U1VkdmRG01X2h1VnN3V3VNbWlsODZwX2ZVUXZXcFdZTG85Zw?oc=5",
+      "score": 0.3
     }
   ],
   "top_concern": [
@@ -50,14 +53,16 @@
       "score": -0.6
     },
     {
-      "source": "youtube",
-      "title": "Today i come from ghumarwin to kenchi mor via tunnel. It take 1 hours to kenchi mor from Ghumarwin but lot of work pendi",
-      "score": -0.2
+      "source": "press",
+      "title": "Hanogi tunnel opens to traffic - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdXIwdmI3WmlMekY4TFIwV0d6OUN3OWFMWEdGay15ellpUF83MFlSeG5sa2s3akE4akhkX1ctWTRKRXJBMDdYa21CcGZQUEQ3MkljQnJoZWJRbDZlVVpITDRBZ1M0bl9hTW5jNEVoT3l4OHdHa2dCUWVzVEV2ZGFTc1RIT1ZIa3UxVUpYYS1Pa1gwWlpoV0lacmNkZXJYYWtWUW5aM3NQb2ZYb3lu0gGyAUFVX3lxTFA3WFI2N0dtbzZ5ZmZKbnZoWnBoNHJXU3d0MVFJNW5KdXRpdTlnampqSXl2ZzNhcURpQkZqLTJ0UkMwd21hc2plcHNfQ0MwX0JyZ1VRYnNFN3FQanBISTVMWGFiSUJHaHBETjBRclJlMFhSLV9uU2lkWUE2dm90REtBY1otNVhPWDZsbW9jMVdJdjZoeThYQVpQSXQ5aDJxb0N3UVRiM0hQNTFySnBwaWZabmc?oc=5",
+      "score": -0.1
     },
     {
-      "source": "youtube",
-      "title": "Please update us on Mandi Manali highway progress.",
-      "score": -0.1
+      "source": "press",
+      "title": "Thousands Stranded as the Landslide Blocks Chandigarh- Mandi-Manali National Highway near Thalot - HimbuMail",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNkJlQUpwMkRfV3RJdE5oeEtRM295MVlBdXBfd3NfeU1WNlRBd1I1eDRYLUplWUhLSlRYQmJsUFpIc1VVUXBUTDlkZGFKTEFCV1lZNUFFZ2ZjUG9hNDF1VVc5WlloOW5FZ1hlUHNSZGJ6OFRUdFJkWGtMZHl2dzkwSA?oc=5",
+      "score": 0.1
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

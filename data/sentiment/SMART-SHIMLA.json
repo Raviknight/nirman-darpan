@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-15T14:32:57.239Z",
+  "updated_at": "2026-12-17T22:39:17.356Z",
   "project_id": "SMART-SHIMLA",
   "press": {
-    "n": 14,
+    "n": 13,
     "positive": 11,
-    "neutral": 3,
+    "neutral": 2,
     "concern": 0,
-    "avg_score": 0.257,
-    "avg_magnitude": 0.436
+    "avg_score": 0.277,
+    "avg_magnitude": 0.469
   },
   "youtube": {
-    "n": 0,
+    "n": 2,
     "positive": 0,
     "neutral": 0,
-    "concern": 0,
-    "avg_score": 0,
-    "avg_magnitude": 0
+    "concern": 2,
+    "avg_score": -0.5,
+    "avg_magnitude": 0.5
   },
   "overall": {
-    "n": 14,
+    "n": 15,
     "positive": 11,
-    "neutral": 3,
-    "concern": 0,
-    "avg_score": 0.257,
-    "avg_magnitude": 0.436
+    "neutral": 2,
+    "concern": 2,
+    "avg_score": 0.173,
+    "avg_magnitude": 0.473
   },
   "top_positive": [
     {
@@ -47,22 +47,20 @@
   ],
   "top_concern": [
     {
-      "source": "press",
-      "title": "10 Deputy Commissioners,19 IAS, and 6 HPAS officers reshuffled in Himachal Pradesh - HIMACHAL HEADLINES",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNXBMWWdraG1yY3JYX2pER3JkX3JCTUF6RWVVRjdmemVma0hkekFuVlBDLTROYnFnSWlRSlVKOFBYZmhEd1ZjeF9RQUF4VGtGenI2Z2dWQW5kVGtUek9Ua25zMENRb25xMjh0d0UzaU5Lc3pwaVpmZldoRzRkdURiWTkxZ1Z3aXRsSko5SE5STkFxS0lSRkY3UGxMQ3lXeHludFZfMDdhNmdBWDVienc?oc=5",
-      "score": 0
+      "source": "youtube",
+      "title": "First achievement,  water supply every  3-4 day, second achievement,  over headed electricity HT wires, no undergroundin",
+      "score": -0.6
+    },
+    {
+      "source": "youtube",
+      "title": "Wow what a smart city, shame",
+      "score": -0.4
     },
     {
       "source": "press",
       "title": "Explore multi-storey parking at Lakkar Bazaar amid rising traffic: HC to Shimla MC - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVjhaYnN2WUtPQTZNTkgtQlFOeHpGNkJNWEViLW5MTGxTa1RJMjdyTGNtSWIyRWtmQjNNUmxDVDR6Vkd5Y3NvNDFjeWc0eDRUdl9JaUZxQ3RKOG11ZmUxYVp4enZLaW9VblhHOHZQN193UkotMDJZZjgyNUhBUkZFYlNRbmprSDRjLXVZQWtUdElacXZqYWNXdE1kZkZOcDcwdkc5d0RqYml6QlNZVFRsa3QtSEwyOUhxZzQ2TkEwSV8xVzZDa040WF9CX3V2TXRWSUNHVF82VU04TzNlX3ZFYWFyMDVfR2xiOEVEZHdXNjPSAfYBQVVfeXFMTzBzRGxEcDNmVE1IVFpMM0JhU0JwYWFDQTdUXzlad1NzSy1aRVJNMWc4UVloYlR3NUx0dkFPX3JHTi1NWVNvRHkzcGdBRlE3YkdKSE8zZDdnYlIyWUU0WDBGYjlmY2ZraGQ1TkNFcm50ZC1BVmVKaVFMeU1JWjdacndfZGlPb0MzUWg2ZkdFenlSdmtNZ1J6VEdjSDFCVzdxQUJMcUJiU0RQdGJIU2ZlNkRHaFFSaU14d1V6dm1xMkF3cGtsMGRIUndvdDlLTlY0Nm1RVWhSVGRiMTRZYnBsOUtJa2g2VmVBXzRrT3RRbnJ2bTBLNnZR?oc=5",
       "score": 0
-    },
-    {
-      "source": "press",
-      "title": "10 एकड़ में फैले स्कूल के लिए बहन की हत्या: भाई को रोहतक से शिमला ले गई पुलिस; शक न हो, इसलिए दोस्त को सौंप... - Dainik Bhaskar",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaGxJZFdMdV9aS29JZVp2WFFQaVB3cEh1UkFZVXItMkp0ZGxncWZiUDFBUXlQMmxwVWhLdDFWVHRBcXRDdFV1SGxIUFpCaW1LZzI4NHk5NENpY0tqd01RN2k3eUpsUWU0VS0xVk81Q1pBQUk1T2xOcG5OaHpha0p5ZG5tWDVjTTNCVU1QVVlWSDJWelcyUFhvZXZjc2xWY0pxTmlvSFY4aW9ZS2tSR2N5cUhXdGJBSlE4NkNVY9IBwgFBVV95cUxNS1dTMFRRLVlmVjZuUl9WRk5NM3B1cUN4NC0zZVdwR2JZcTFoYTZfbkJVYXB4TEtwZkhrX0Zta2Q3NjJkbmh3ajdQQVdQazBvcG1SMDRRU2VCRjNmVHlnak80TDd0YWFVYkdlYUhSN1VsRkdqQnZIRVAycUdwYnQxc2NuMzVSelVDU1g3aExxTmFJSGYtb2JGTElwVWxYTTB3eUptMnB3ckNmb250WEJXU3p3Y3JmZ3BlRFRQZjNiRWNSUQ?oc=5",
-      "score": 0.1
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

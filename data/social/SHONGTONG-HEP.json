@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-15T14:31:33.816Z",
+  "updated_at": "2026-12-17T22:38:21.372Z",
   "project_id": "SHONGTONG-HEP",
   "counts": {
-    "press": 20,
+    "press": 19,
     "gov": 0,
-    "en": 20,
+    "en": 19,
     "hi": 0,
-    "total": 20
+    "total": 19
   },
   "mentions": [
     {
@@ -198,16 +198,6 @@
       "kind": "press",
       "lang": "en",
       "match": "Shongtong Karcham"
-    },
-    {
-      "title": "Kinnaur in crisis; Sheer Negligence in hydro projects claiming lives. Who is accountable? - South Asia Network on Dams, Rivers and People",
-      "source": "South Asia Network on Dams, Rivers and People",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTmF3RnV1U2NVQ2VacTFrTE9tVGY5ektoYkZwdEFxUmNvZkl5dWVxN21tSUJ0M0lvLVRzTHFBbE5LdHhNZzlrVG1fVy1IRVZUeVF1NDBGRVBZOG9BVzlJMlB2b3RGeExpcU1ndWg2RGRDUWFNMXBleEo0aVBtWHZXS1NyNzNvRDA5U28xakh1cFFhRG51cnU2cFE1NEtiVEx3eWVMS0xLU1RWdGhabWlRNmZLcHdfMm8?oc=5",
-      "date": "2015-12-03T08:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Kinnaur hydro"
     }
   ],
   "methodology": "Google News (India) en-IN + hi-IN + a small static publisher backup. Phrase match, geo-blocklist (off-region stories dropped unless Himachal named), per-project exclude terms, URL + cross-portal title dedup. No automated sentiment — open a headline to read the source."

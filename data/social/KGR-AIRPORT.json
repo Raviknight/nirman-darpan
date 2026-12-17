@@ -1,14 +1,44 @@
 {
-  "updated_at": "2026-12-15T14:30:46.254Z",
+  "updated_at": "2026-12-17T22:37:38.115Z",
   "project_id": "KGR-AIRPORT",
   "counts": {
-    "press": 68,
+    "press": 67,
     "gov": 0,
-    "en": 45,
-    "hi": 23,
-    "total": 68
+    "en": 43,
+    "hi": 24,
+    "total": 67
   },
   "mentions": [
+    {
+      "title": "हिमाचल के गगल हवाई अड्डे पर मचा हड़कंप, तकनीकी खराबी के चलते सभी फ्लाइटें रद - Jagran",
+      "source": "Jagran",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObDAtTEJBZG1KQkdjWWx0NFg1X3M3ckJzX09kZzJSSE5QcGRkMGxaVWpwY1ZoRDdJZHNQX212VVdzaVE2T0kxUzBJODY4MzNJWFFrdGdERHNkc2ZteGlqRmpYMlJITDBMeXZIVGFudTlMUXJaMlo3cnZ5amZmV2xPeEZzc2NIN05JMHk0MndPYk9MU2FNVjV5cHBUX3JMdlJod1MtNHNtWC1zYWg1Z2hwSDFlcndMWFliLUZzeGhMV1dOYzJOZEJUQVp6SjViYTk0TEZrN1FyV1NTLUsx?oc=5",
+      "date": "2026-12-14T09:56:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Gaggal airport expansion"
+    },
+    {
+      "title": "गगल एयरपोर्ट विस्तार : पहले दिन चार गांवों में बांटे 523 नोटिस - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZzA0Ry1taVJIa2RGbEtadFZOYmRhUlZfOHR4X3IwVUZfS2xkaDNYTDNIdGRBSmJQZThOQmdHWnFEcU1oaUs4bzZyMGNHLW9uLTRhMFBCSWRoTDVxVVFVbUpCTmNDNFR1Z0QwbTV0VWItNllHNDVNZ3hRaWJ0dUxwaUtHS243cS1YS0I3REdKWGw0anlUQ1BGLVBLMHNITWdxaWFDU1Z4QUNuTkxDN3JUUUhWMTUzYk9EM2Z2SEpSOHpFYUZqdlZGVTJoY1EySy1IOTZHaWF2MHBDZkR4UWF3MVdmV1c2TEJvYzJYa3FGWktXZ3VleHNTbS1kQndBVWw3Mms0am52RXU0M2RtMXfSAZMCQVVfeXFMTTh2NVZWaFkzWkZDYXU0c3g4UGZyOG1iY210eUJIUGpCd2FCNjhydkdWTmlmUk5yZXktb2NXbks1Q0JPSnZ1QWxBWWVwdlB6ZVlwWGIyUWI5TEE2NFhoQm8ycDUzRGtFaVpqMFRIbEZFTDNrTnItN0ZQc3pTS3NkeDZhTkM3a3BHS3V0UmRIWWF0cDI3ZDVFYkZIeUZ3akZlM2cxOVg1YmVMNmppY2hyTWlBZXN1QXJMNkQ4NFI3NURidV9MVms3WjhSZjladUhUWFV1Zk1DcGVKMnR0UTFQYlFuMGxKeDE4VHJlZHlIa1prSkJjWUo1TVUyaVBDNXVlYjc4X3dURVVwaWp3UzgxQlZ4Y0U?oc=5",
+      "date": "2026-12-09T00:24:03.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Gaggal airport expansion"
+    },
+    {
+      "title": "Kangra News: गगल हवाई अड्डे के विस्तार से पहले तैयार हो रहा जल निकासी का खाका - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVDREZHQ3S1B0NXNjN0V4dFZuakdYdUZzaE9IOWhFd2VwR24xUjRYWHctdHBhVy10QlUyOHZ1U1lIbzU0eHFpRFNoZ3EzS1JlM29SYlRWNGJ1YVBIcmJMZE1ORzVlMnU1eFAtTk81ejA5TUlLeHYzS0E5TkkxbHdnNHJ4S3cySmNOZEJOckd0eUpiaVM2YnhPNlNfSWxOX01tTHlCRkJNaVR2TlgzbXNGZ0dYbXg1NUhsQk9DeWp3ZU9yREQyWVlUSW1DVzV6S244WUZuYmNsRE9COVc5dXlWUTZVY28tZlU2NHlOdjdoemhfbi100gH6AUFVX3lxTE9XLXBVSV9RQ3lsNTFhdjczRnZNSlNuOGdKdXlpSG9LVllXWE9ybzFzYU5ENFdCTjdhbHVhNzNWSXZWUDR1akZORDZWZ2tQNDRWSU9BX2N5WXQzUFRESUlfWFBSSHdWbHdkYTF0WDdYQkdTVDVrMVpsWGhBSUxVOW5BWGczQ3RkUGtPVUNsM2wzQUJoTmVxLVVXUUZZUy01V3ZXUnRMblBvaktfU1d0aEFXOEVQZzZuTTdrTy1ydThaRnpyZ0JWbUZUUVdCTE5UYm9RZ0NiUnpoRl9rcFBORW4yV1VjelREbVlsd0ZWcU13X3JBQXVoSXBiYlE?oc=5",
+      "date": "2026-12-07T23:43:02.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Gaggal airport expansion"
+    },
     {
       "title": "धर्मशाला: गगल एयरपोर्ट विस्तार की तैयारी तेज, लिडार सर्वे से पहाड़ियों की बनावट का आकलन - Amar Ujala",
       "source": "Amar Ujala",
@@ -50,16 +80,6 @@
       "match": "Gaggal airport expansion"
     },
     {
-      "title": "गग्गल एयरपोर्ट विस्तार को हाईकोर्ट की हरी झंडी; प्रभावितों की याचिका खारिज - HIMACHAL DASTAK",
-      "source": "HIMACHAL DASTAK",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa1Q2cF9DdjA0LVF2YmRHZGhJWUI1dnBWVHczc0h0MUEwNUxvZXkzYVkwSkNtaURhX2lvV2dsT0c1LVVLaEpUdU41a2sxcDBOQUJCU2NXemlKaFFNdlpmRVBPbGtkN0RiX3hEQlc5ZXdTUlhaX3RRNnJMNWhIVThpbjZnNTcwY0R3QTN3QXA5Ukxsb2FjRkdLWUVQbndKZENPdnc?oc=5",
-      "date": "2026-11-19T08:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Gaggal airport expansion"
-    },
-    {
       "title": "हिमाचल: गगल एयरपोर्ट विस्तार को हाईकोर्ट की हरी झंडी, कहा- बड़े जनहित के विकास कार्य नहीं रोक सकते - Amar Ujala",
       "source": "Amar Ujala",
       "source_id": "google-news-hi",
@@ -80,11 +100,11 @@
       "match": "Gaggal airport expansion"
     },
     {
-      "title": "Kangra News: गगल एयरपोर्ट विस्तार से 22 सरकारी भवन होंगे शिफ्ट - Amar Ujala",
-      "source": "Amar Ujala",
+      "title": "गग्गल एयरपोर्ट विस्तार को हाईकोर्ट की हरी झंडी; प्रभावितों की याचिका खारिज - HIMACHAL DASTAK",
+      "source": "HIMACHAL DASTAK",
       "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMUJRbkp3RHBhTUpocWJZSWVxbEdWVTU2bVd5cGVEWGpBOEJ5UmpOQXNFWUc4cVhCeVNxcFRXSlduVUhUOXdFcFZLWXR0ZTkwMU51LXNvRnZ0TXpON1prSTUzZzEtbmtONF9UcEVaOVRLajc2NDVrMFJvMEhybVhxZldZbG5CUHJDVHZZZ19UUF9hdjNKUVpwWW9DUGhZeXJ1NDZPS0NFanRBQ3duNHZId3kwLXZWT0k4NzZJNkhfNXI0R29Ja1FtQTZQeTdzbDNlNmVreTBYUEZMVElacVFqekE5UjRJZXlRSjJSdnMtcVNaUnFwRS0yOUNn0gH_AUFVX3lxTFBfQ1pDZHdJMUYweVU5MUJBVTdJd3lfa0Z3UXMyekN1Vmc4VnQ4RkxiN1JNYlVtVXl0b2lqZXZJekYtLW80elNTODFicFpxUmx2X1VERjVhZGRZcXY3MkdJel9URkdDT084ZE1Ba2kza0hxN3lINWN2V2owT250aWZ1RFJFN0dLMGVPT1BlcjU5enF2VmdMOWc4MUtRa1dBTUVyUl9KS2xrckJWOHFyRXY2TWE1MFRpcDN1Qmh5SlZHMjJUUkRRTzZDVTRiOVQzU01lV0daWWhxRkdjSTZ1V0tRZml5M1U0TUxPc1JCS1RxLV9aamo4T1R2Q2tpbFFaYw?oc=5",
-      "date": "2026-11-04T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa1Q2cF9DdjA0LVF2YmRHZGhJWUI1dnBWVHczc0h0MUEwNUxvZXkzYVkwSkNtaURhX2lvV2dsT0c1LVVLaEpUdU41a2sxcDBOQUJCU2NXemlKaFFNdlpmRVBPbGtkN0RiX3hEQlc5ZXdTUlhaX3RRNnJMNWhIVThpbjZnNTcwY0R3QTN3QXA5Ukxsb2FjRkdLWUVQbndKZENPdnc?oc=5",
+      "date": "2026-11-19T08:00:00.000Z",
       "kind": "press",
       "lang": "hi",
       "match": "Gaggal airport expansion"
@@ -150,16 +170,6 @@
       "match": "Gaggal airport expansion"
     },
     {
-      "title": "मंडी-पठानकोट फोरलेन पर राजोल से ठानपुरी पैच की अलाइनमेंट घोषणा जल्द, प्रोजेक्ट मैनेजमेंट कंसल्टेंसी को मंजूरी - mandipathankot fourlane rajolthanpuri alignment announcement soon - Jagran",
-      "source": "Jagran",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTE1WWWc5Q2MxUk5valNMblJDbVJyLU5ObjY2TGZGTllCRmxVTnk3VWRlWWxmT1ZCVGV3bXZ6S3NJZnV6Z0R1X04tN0pOekNvZFY0OUpIRlp5TjhWQXJFLXdkMHpVS042Zkp6b3R3UVFoenpFX0dOa1RTeWhKa0ZGMW1IVnRyQ0lLZmp4UjdaVU11aTlmbENYRWllUHVIbGZncEtGbWk0QTZDN0JsXzUtcHFBUjFMSWs3bmc1TFcxSGZjTGg2?oc=5",
-      "date": "2026-09-22T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Gaggal airport expansion"
-    },
-    {
       "title": "Kangra: एयरपोर्ट विस्तार के बाद अब दोबारा उजड़ने का डर, 8 पंचायतों ने पीएम मोदी से लगाई गुहार - Punjab Kesari",
       "source": "Punjab Kesari",
       "source_id": "google-news-hi",
@@ -187,16 +197,6 @@
       "date": "2026-08-01T07:00:00.000Z",
       "kind": "press",
       "lang": "hi",
-      "match": "Gaggal airport expansion"
-    },
-    {
-      "title": "Relief and Rehabilitation Award Notices Distributed to Gaggal Airport Project-Affected Families - The Newz Radar",
-      "source": "The Newz Radar",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQa0xHRDdHakhHbEJ2d21Pa3Z0OGl2UktybEtlNEhGTURCVjRLUGNXd09CZVZXUXZ0bnpWbVFjVTlTeVRTMVlFZzZNN2Z3QVZKbHNLM0V2OFpiQ052ZWx1bHNDYl9pR0Q5OGg5NkJFZ05lV29KQlBGLXd5MnRwTldCX1doU2dVaklTVUEyNXE2YUw5Y19YQ3l0dUhaQW0ybmlpc3l6Zzk4RUV5c3FoZFhjOXQ4a2Fkc2RmRGwycTYtSTZ1VUdzanBuSXFmSGNEOEJKdmdwUkZRVXFpUkJiV3c?oc=5",
-      "date": "2026-07-22T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
       "match": "Gaggal airport expansion"
     },
     {

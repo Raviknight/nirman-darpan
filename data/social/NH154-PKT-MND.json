@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-15T14:31:14.182Z",
+  "updated_at": "2026-12-17T22:38:03.502Z",
   "project_id": "NH154-PKT-MND",
   "counts": {
-    "press": 14,
+    "press": 59,
     "gov": 0,
-    "en": 1,
-    "hi": 13,
-    "total": 14
+    "en": 47,
+    "hi": 12,
+    "total": 59
   },
   "mentions": [
     {
@@ -40,6 +40,26 @@
       "match": "Pathankot Mandi four lane"
     },
     {
+      "title": "NHAI installs 70-tonne bailey bridge at Matour in overnight operation - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSG9tNU1sbE9qbVFFbXRlSGh4ZlJPWmNMNU53Wk91RkRfbW9YSy1FcnBSUk5pX0pLUnJ2VklhQnZwN0NrU2RLcXZkMkNDV1kyYmt3Z3M0LU9Lemt2NExzRUlHZXJhVHhHRmpibEYxVVRUVnZzSm1kVllCMldvbTBPUWxKXzdfeVhpUFBzbkkyR080VG1NV3JiVG1rOWxkbHI1ckJqM0ZBTWVsR2V6VkViai1B0gG2AUFVX3lxTE5qemNDdl9kS3ZsajhUcXZhMUlDc1FFQWFqVFhRQk4zM0RYcWxVSFA5OVhFZ3gwTjJRQjJyQlh2LTBNMkpROGl2QVV5OElHZ0RDSXVVejFEVU5xRGowUHhsdjhuMHM3Nk0zNjN4X1ViTk50VV9STTFSQk0tTEJDYTNKMGVCeDhyN2pNNFhpSjBJU05iY3Q5Q2J2SjBiS1hXT2htZlBFRDhmUjh4a2JrQXBlc0d6bzJ3?oc=5",
+      "date": "2026-11-06T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pathankot Mandi four lane"
+    },
+    {
+      "title": "Under-construction Pathankot-Mandi highway hits daily life - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXdvSGtwMGEybWZHaVJ2NU9xTmZsYTg1dDEyc3hDMlBLUkhIR0JRWEFWUDlGZmJoY1V4SC1GRXAyZzI1YUJ3TVNCeldwVmUwdjA5OTh2WjZGRkZSMTZ1V3UxeFh5aTdZNENJZk9rVW51TnhsZXM1cFBNS3VUcmIyenFBVW12dk1Ic2hqbDFQc0VRZWFXNEFXZDJibzFWWUFXVUJMbdIBqAFBVV95cUxQQUhpUWtqV0xaaUtqMUNiTTZlamkweUVzcGNKY292LWszVm5oYms5MEhfcnB1U05JWkJLa2tCbWhxNUdUajFaQ0EyWXcwdTRhLTBucXdJTzBYX1dZekYwWFQ1eXdLQjlWTTVLVzR6R3EwOV9ad2VvVWRTdkVqTTlHMzhkdHpzQ0VDRl9UTy1jbXZRNWNMRlgzU2JIci1rdnZicTBpSk55VEk?oc=5",
+      "date": "2026-10-07T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pathankot Mandi four lane"
+    },
+    {
       "title": "Pathankot-Mandi Four-lane Project : गगल एयरपोर्ट की तारबंदी के बाद फाइनल होगा फोरलेन - Divya Himachal",
       "source": "Divya Himachal",
       "source_id": "google-news-hi",
@@ -47,6 +67,76 @@
       "date": "2026-08-25T07:00:00.000Z",
       "kind": "press",
       "lang": "hi",
+      "match": "Pathankot Mandi four lane"
+    },
+    {
+      "title": "1.17L saplings planted to offset loss of trees for Pathankot-Mandi four-lane highway project - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUFFrN3p2blRLNEswd1FESXU5N2s3N3ZoZ09SeThra3AwT2FpTWJzcHhxWmZTeGFmemo3SXJ5QzNPZHB5NjhrdnBiekpPcGNoUjA4Wk5iNi1mUy0zZi04ZTVxak56QUI5QVU1OXU0YnBmMXA5eDRkY0ltRWJlSGZZTnBHNWV2MDFxUEZLcHF3S0dScUkxSU5qSDNnMFNfUEVkVV9ZY2FEQXRQalUtRUlRQllfb05wbUZnX0FVQjRWY1d1b0h0NmxoTjJqUWZhMkhXZlHSAdYBQVVfeXFMTkcxR1RSVlpkcWkwT01RRjN4Q291Rm5ibkljeXVjX3FOZEpvVDNod2Fid2lCVnh5NHBfSHVpY3A5UWdQUFZoaVB1MlA1UXpvYzlCZDBfLThqVmlTLXgtTGJweGZrYkszaFotRzM5SnNUTnRzZGJ0QWRHb0RYUF9zc1FQcDRydThwdmtvMnRKWmEyUXBmcEJaT1ctelgwWUFJd0VITFpBamxlbnFBQktieGhyLWFZRW9leGNIRHJGa2NDaHJILVdmVGpTM216dlJjc1doVExXdw?oc=5",
+      "date": "2026-08-15T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pathankot Mandi four lane"
+    },
+    {
+      "title": "Flyover construction leads to traffic jams on Pathankot-Mandi highway at Jassur - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcHB4dVgwZVpPVTlzZzAta3NMX05JTVhEYTVhMGRlUDdUSGRXcG1xTWZCaDRITzFHSGljVjF5bVdXeWwzb3dYTzJRdWd0ZUJsVmliTUs5aEhiZ3ZOeXhHRWJRa25MelVDU1Zpcnl0QngwYmVrX2dkRGk0TjFCY0M3NWl1SFNSbGRJclV1WURELUFTYS1LdW56bnJTWm5QTmRJNUFkMmtDcVdISG4yY1hHSWktUk1OREpSZG1vR2xCU1XSAcQBQVVfeXFMT2lIdFJSOE1WbThBcUFFVkk2dWNjdGwyckNqLXJLdU1fQUZCc3BfSDdHemNBWkVOZS1OVnlPV1hqMXFCUEN6TlFadVdpWEtFQmRtZE0tVlBrQzg5anVuYjhIdFcyM2ljVm9nTHJwdHp5cGhTblg0aUptekdfTEFzcHhSX1JpTEpqMHJOTjNlRkc4THFsMVVxOXBJQVAwNjBPdVBOSjF0dFBIR1dTdllaeFMydlBscUhTUHoxMi1aVC1rUTFPTQ?oc=5",
+      "date": "2026-07-02T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pathankot Mandi four lane"
+    },
+    {
+      "title": "Malan flyover construction on Pathankot-Mandi highway enters final phase as last pillars completed - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdy1oc0htUFh3X2pHZEh4dGJOVzRrLWJ0dFhnUzczTk4xQU5KeXFKTF9fLVZXczZGaVBDeDJlX0l0QzZiUGlCalYzT1JyajQxTVAwSXhiTllVajE2M0x1MjhPRnRwdHpkdHRZcllzb0Y2VkNhVHd6NTJoVHlTOHc1WUdBbkZvSkJLSnF0VjIzSVd2dnRaRHYyN0RSUjZaVmJYTUFnVzltdHA1VXVpcFFFenZ1c29GQlJTcnpwMHlIczh3SU1TcmgxcUNsT2pHQjNrWnREOWllNFFkd9IB3gFBVV95cUxQaGpyMTlZT3dmT21ILU96bDd4WnQyTk5wSHIxLXNKMURsMDEzNjNNVVVfU0hvN3V1Ry1vYTZPMG1fc20xOHliZnhkdlRncjNzTC1vTGtPRmdaWEhNck1hRlpzZGIyZFoySTVySzc1QWVPSkJHTU1DaXJMZWdMbkpxbV9QQWRPRmxfQ05YdkhsejY3ZEpvdENZZVpfZnBXVUsyLXlFelBLMUF3aUI3clktaU9VdDhpSkVvdDJ4WUd0WTE3SHdXcGs5SHk4QzFRZjVlTUhXaUlCWklCb29wYmc?oc=5",
+      "date": "2026-06-18T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pathankot Mandi four lane"
+    },
+    {
+      "title": "Himachal: Connectivity concerns mount over Nurpur bypass project - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON000cmNsQjZCZWFEWlBMdVV6dExYVWdqdDhUTzdCYUpVWnJsd19zVzBUWS1sNWcyOHp0LXg3X1hPYmFUX0RkMXg1YjFEcW5QWFVSMVFiOUZLRjVMejBxQVZ6QnpGd0ZwVGJTV2Z0cEQ0WDUyV0l4MS1TRzB0TnoyOXdUOXUwdmNXWFN2LS15MFZtUFR4Sng5ZXZHZWtoRGI4TGFqeGVWRzV0dknSAa8BQVVfeXFMT3FubjVaS1V5aF9adG54T29rT1lPb3M0aXdFekxuVkJNM01wTUtoaXd1WVhFeHkwZjFGWGdQNlhBNDRKVmx4QUptQkphdW1VWTRIMFRrU2tmbklEWUdxZ09TWXJEOXFodFVzRVR2OHYycnd6SWlCUGhVRHN1WWFLR2QyQ29iX0FpRlZUSS1TcVM3dUFlbnBBQkVJQmhVSEhqVHJHY19fSjkyTHZ6bmdnTQ?oc=5",
+      "date": "2026-06-08T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pathankot Mandi four lane"
+    },
+    {
+      "title": "Fresh project report to revive Paror-Padhar 4-lane stretch - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWWNtc0YxaXduZzliUGkwb1FzXzNYeklFNkJNeV9SV1B1aFpNTkFNX2d1UTVTMmVyeWFwRTdHQVdsbVE2WGhzcFhoOVZiQjRzYlBMQ2VuV2ZLbVRnVVFUYjFYSkpYbGhwRlI4c3hQZnVqUkVsRWEzc0QtNHZRN09mMmhzcHlWM3R1b0V0b2VnN2dGRGxTWDZLM2RHd1dPQVFmMDU1QdIBqAFBVV95cUxNencxUkVITjR4VmFIa2c3RGt0eU1leXVGemV5c2NwS1c5cHItaVdnaU9ocXVlZGNwaFh6RHQ0XzRNSm5TdUswRXN2MDFDU3lWX2ZmYlhtV2g5MmRFZHRjNmdEemt1bDNYckFVYXo2M1gtMDJzNDJ6RDg5QW9XYUh4aHk0MV9KVjFQVGxhTjBncEk4WnBZc2hOZkxMM0Rfb1NxVTU1dVBORkM?oc=5",
+      "date": "2026-04-27T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pathankot Mandi four lane"
+    },
+    {
+      "title": "Power lines shifted, NHAI steps up work on Chambi bridge on Pathankot-Mandi road - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN0E4dE1vYkRTZ2xrYkJLR1lNMTdYTHZWc0tMWkdtYmpXSVc3cE5SZFlSZmZQdExZUklSUUpOU0EzSUxLQ3h0OXAyQjRrUnRPaTRsRFQySGNaOGJ2UGl6RDhiMWd4WmluQTJrMlI4ZnY4eWd3cE9JdUlYOFI5NEY3TlU5TEVQbmhKel9FOERrbHZ4clVUdnRkM3pod3pOVDZoWm4tS01OZXVXUm1ybzZ0UEJObUJvYU1DNFFTOVNkNDXSAcQBQVVfeXFMUEgyNEpBWnVhMldQQ001R2dhX0Rtb2Z3ekNuV0UxbGxkNEY0bjV4cVNNX1ZrczcydUNDZzV5UWhqLThRRVhSemZCQ2d5WjdfenU1OGZYeWJvOEVwa2RrdXdRM25OVlh3cmdmekF0Z0EycWtCU3FYT0U3REszVnliR3l3amdwVEhBNTg1QTRrZ0hBUjFiMXVfTll1alpnRzk1Q0JpV0RpLTB0RHNPV09lUjBScmUtLVF1d3Jlbm9NUy1hS0pLZQ?oc=5",
+      "date": "2026-04-15T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pathankot Mandi four lane"
+    },
+    {
+      "title": "Land acquisition not yet started, Parour-Padhar road project in limbo for three years - Himtimes",
+      "source": "Himtimes",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkhuVks3V1J6QU9DTTd0MlZhUDBWQUw4Y1psRmp4eV9QdmUyUkNXSnRZZExKdDdPLW4wVXhqMV9OaDFiRko1US13MUl3eFpESGpYVkFEQnlhZ0R3ZzI3ZWItZDREa21oTHEwTGpxRVFNZVhONVRMWHVsMDdvaElNVEZJNllOZkhpb3VIbllyUkt0eWs5Vkc1YjV4MW1XaEs5YlN1MmlGRXR0dw?oc=5",
+      "date": "2026-03-26T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
       "match": "Pathankot Mandi four lane"
     },
     {
@@ -60,93 +150,63 @@
       "match": "Pathankot Mandi four lane"
     },
     {
-      "title": "पठानकोट-मंडी फोरलेन के अधूरे प्रोजेक्ट्स से लोग परेशान - Jogindernagar.com",
-      "source": "Jogindernagar.com",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUHIxRlR3OXBneFdLeXlkc050R3lOTmsxTXVEZVN6MUg2R2RreWNGdzdMVDkyVjFoVWZqZWRRMnBGOEdnQ0pOWmUzLXB2WXV0SF9FVGdac2lwSklTVnk1N0xBU2xKOWsxZ2ZlUGJuZkFxcFFQR0gwUlptMmFyRTRsb0VnNTFvWWZhZnRHR1hLQjEtbURwLWoxd0MtMTVlWmluLXZJZ2VoQVlXb2hMdkJ4dy1GamJYS250eHc?oc=5",
-      "date": "2025-12-19T08:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Pathankot Mandi four lane"
-    },
-    {
-      "title": "Pathankot-Mandi Fourlane : परौर से आगे फोरलेन का दोबारा होगा टेंडर, NHAI ने की तैयारी - Divya Himachal",
-      "source": "Divya Himachal",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQRmFJZHREc1ZscjB1cnNaUTVra2oxN2dtRTh4aG9RcldVZDNhaFJyN2txVXNZOUtRX01DLU03bTZ4bDV0TG1QMW9KbG5aU3FYOUN3WUhuNUtULU1rbjNqOXMzaG9SOW52dVQ3UkRLS28tbVl3NjZJWXltZG1yOGhJYURtZy1SUjBjdkdhQmVYdjBGaGdqQkFxSEV3SHFIdjJ1ZTY4RXFfWFR0WDN4U1NCeGpMLTJIOTMySlVuTWFhaDZMU2k1bEpQeFZWRTEwVXN0b0tGZGVOdnEtUGQ4UzBPcnktcmxNNmw4Q2RhdVRCQVFqRHpFZ0RaX1BkbEV2U3YzVVJvd290S0swN21QNGxud0MyN2FLVXpoX0hHX2VnTllfSXFMSkNuVGNhZ0ZmbV9UaklpVEp2cWHSAb4CQVVfeXFMUDkzMmR3cXdacGJ3YjBBVWdnc2RacmxtWngwZlFISHhaRTJFdzBZOFpHd25SM2JqVEEyS3dFRzlieUdkUzlRckFYaU0xLXJqVVBwQnF3OG96YmJMOWloYVdnSmZvcVd4bl9Xa0NIX3gtX25BbmJFNzVZZjRrbnQyY2x3TmtpbmxQV0ZUUFhHTGxyUGhtajl5X0drRXY3eGtjMG9JaXF1MUoteHlZdmNTVklGUURoRGN1b0YwNjRRRS02TV9QRTFaWWhINXhDUWY0MkhqR2NhTVlqa1ZnVVZRNEZiV2dQTnJyS2JCUnJOWWZycFU3MGgwS2RPcjVFWEE0RmVQbWZQTGlnWDVrWGpva2ZsQW5PWDhzMU5DenU1d05SaEJSZXdYMG9wYmxVei1VbjlNR0dTWmhYX2hRTmJB?oc=5",
-      "date": "2025-09-25T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Pathankot Mandi four lane"
-    },
-    {
-      "title": "पठानकोट-मंडी फोर-लेन के परौर से पधर खंड की रिपोर्ट पूरी होने के करीब, कार्य जल्दी शुरू होने की उम्मीद - Jogindernagar.com",
-      "source": "Jogindernagar.com",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZXJ1eTFDWXRnVTNDb2xPM2VMQUVfUnlxUHpNUEltMWNPRTF3RHVpeDRET3lmdjA3UkduTjJoN3VXN1pybjB4ZDRfZGNuaGlRVnA1dm9FU2ZELUc3VlNWTTBQZElHcnpudVppZ0JEZDhPdDNnTUxDcXRtUVl0cnQ0dkpTUFp3TVF6T2pQN0Fnb1FXdw?oc=5",
-      "date": "2025-03-20T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Pathankot Mandi four lane"
-    },
-    {
-      "title": "NHAI REOPENS BIDS FOR CONSULTANT FOR UPGRADING PALAMPUR PADHAR HIGHWAY - IndianMandarins",
-      "source": "IndianMandarins",
+      "title": "Traffic jams at Malan on Pathankot-Mandi highway inconvenience commuters - The Tribune",
+      "source": "The Tribune",
       "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUzZsaUtRMndCaFQ4Z1hKWGwwNWY2RzE4VW0yTzJQOEM2NFpaS0tyOF9ncVVjbWNpdFV5ZXhxMldSNW1PNVBRU0ZpbjM2SklsWUpZcng5cWphbTQ3ZWVyZll4U3Y3cXcwcHJjZW1hNkZic0pzeHUyTm5TcWpiV3Y5TVF2cDJMU1o4dmlFOXctbkV2RkJOSjZyYm94VERLVzlLdnQtVWJ4Z1NoRE84Y2RfNG9Uaw?oc=5",
-      "date": "2024-11-07T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVjhoczdjQUJIYk9rY0hKRmNWQTlvT2NrZGFIcmppZVJEcUR3VmIyVTlOSDdVSzNOX2ZaZ2w5UGlXMWtVdlQyWklpcmFhQkJVRDNlWVpIcDBJTEVESW14dlgzQVdJYlNGY29LMHNfU2ZNQVFIVnNqNWx6M0tRR1ZfYnZicGJCQUVMQ0toTlQ1LThBeHFHNzk3Mnl6VFA4bUsyd1V0VWRvci04S0g4TkUyadIBtAFBVV95cUxNNXFwQ3I2RGFqeDhvRTdIRXZ2Rkh0dzY0RExtUVEyT0FnWmFvUGJtSnk5d1VVTWhSR2xPMVlLOG1QRzY4TlZfa25TMG1mZ0g1WU9fZ2NMYXViUTN4YXJWOURJNndxWU5VclZzTjQyWWhFRnBjazl0THZCSlNjOHVENUZmNTJ0QXZ1dHBYVFJPR3g2YndyNjZ6c3JqWnFkaXlFNy1QYUR6SWtiaDdsSTRYaHBYRk4?oc=5",
+      "date": "2026-02-24T08:00:00.000Z",
       "kind": "press",
       "lang": "en",
-      "match": "Palampur Padhar highway"
-    },
-    {
-      "title": "पठानकोट-मंडी फोरलेन पर बिजणी मंडी बाईपास निर्माण का रास्ता साफ, जद में आएंगे 35 भवन, शीघ्र मिलेगा मुआवजा - construction of Bijni Mandi bypass on Pathankot Mandi four lane 35 buildings come under construction comp - Jagran",
-      "source": "Jagran",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPaWRZMDRpV2hqdlNjbWpvNWxxbHFXQzk4RVo0dk1WVmFIckQ1VTQ5LVQzMUttYjlLX1hES0k0MFpHMmdMVkZTV1Z4SlRGdFRIaGtJaGVpWEhKUnpzNjVrTzQzNHJQZ3NfdHJEbXAtZ005bWF4YlFQUmFmZ2h5YWk2aG1VTUVNbmRtZDBYck8wVTFvWHE5QzMxdnNsaVFoN3Y2U3RaZHQ4WnBBWDZzZl9qYjhJaHdUTTVTNW4tQ3NBR21aV1htRVdES2Z1aDZ2Y3R4T0JpYzZDb2p4LUctTWIyamtwYkhkS1ZOS3lQMlhIdG1Cb3VGNVdXY29PTGw0c2xqaVhTZUxyR1phcjZOMzlJT25jTQ?oc=5",
-      "date": "2024-09-06T07:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
       "match": "Pathankot Mandi four lane"
     },
     {
-      "title": "मार्च 2026 तक बनकर तैयार हो जाएगा पठानकोट-मंडी फोरलेन - Jogindernagar.com",
-      "source": "Jogindernagar.com",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQjVxQ3pqMlNxUnpmVHZKczdkbm1fUVhDY3NVVkMzSlFGZ1pmVFc0eFZxVmNZOHRZSy1CYk9RUEZ0LWhpY284bDVQbXVVUnRmNjBiUDJqbmdoRm9MMjNLa2c4WnZmVHdyUVc0WUxFb0RDLWJMX2tKNXQ3UWdZS0dVLU9UeEhQc2pnSWVJcg?oc=5",
-      "date": "2024-07-26T23:43:40.000Z",
+      "title": "One lane open for traffic on Pathankot-Mandi highway at Jassur leads to long jams - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWGlHZDlick9HMk1jMC1MeldjSWsxQzFVRlFyU3paNFVtVlN4dVRDdkU2TTctQ25HQjBpYlM4RDFGMXhSQWxMb0Y3bGhxTEpzZjZldkU2QWg5SC1mQW9wUkJtV1BILVNtYUlCR0Y2LTczV2wwOUUtTmdsbm9fUzZfc2tDVGFSOTRDbVJnRk1ncTBSNGlZb1BDV3d5dUhOcUN4MTNUWUE4c1B4blVjRkRITXBVRWxxV0VNekF0aGU4MXdCTjDSAccBQVVfeXFMTXQyX1FlSFZLTGhKZDlWVHhzQmFhbmdiYS00YkVzZ0lKOEJBSXVuYjRQelotemFSWnhaSS1tS3JkR1ZaS3hMejJxcG0wUGV3bGo2UFlZN2RTMk5RTmEwOFNRR00tN0pYT2FhUS16aXFSQWhEY3R3QWJDLWR4cGtCUzRRc0ZxX2FsWGhvS0tLQnVBTFl6eXB0RUY2SkUxT3QtdW5aV0VSWlkzRWVPMlFESURWckhldEx6dnNNRXpiQ0ZpakNnX054WQ?oc=5",
+      "date": "2026-01-14T08:00:00.000Z",
       "kind": "press",
-      "lang": "hi",
+      "lang": "en",
       "match": "Pathankot Mandi four lane"
     },
     {
-      "title": "pathankot-mandi-four-lane-proposed-map-ahju-to-sainthal - Jogindernagar.com",
-      "source": "Jogindernagar.com",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVlVfYWdoaW9BVGZIQ20zb1lvTW9sV3dmOFpxbklza2FoXzZVYm1YeGo2dFhRWnp1TnM3YWQtcE05THV1Z0RDWlBfVjVRc0o2aUlJWXU3RzVfWUo0cHp1cTJuZmk2SGhtVUR4MTU2NExlZGZieUtmaC1DVWs4LTJUemlSMHJFMEdpNU1hN2VEM2EwSzJQeEpDVFdVQTdRZnByUlR5c0JOdmJCZFZuaXRZV2FsaWJwWEp3cTQxN0lfOFZsVVNScVE1dmxwdlJnWmI0cEtvREhrMnEzWDBHaHBGaFo0X1dGcm4wYnc?oc=5",
-      "date": "2024-01-21T17:08:55.000Z",
+      "title": "Survey for widening Paror-Padhar stretch of Pathankot-Mandi highway to begin soon - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRW1PWWt3ZnZVNGRqOVdycWhQZHNjYk1NTnVJUnRUM2Zkb0NXb0p0YWlvbExidkoxY09idndvdERJMGVfalo2WHRQLTRuVV9rdkhWVzZUNkczSEFpd1pRLWNUNEhtYUw0S1NabjI5SXpjbnE2aWNiTEx3YldjSVd3dy1aSGhSeWJMZm9BZGpEdUhYdWhuMThuSVZJamdaS3Z4V3VnYl9wSUlFb1VGYXVMQW9aTTlQa3dhTmhhd3RGc3VxQmPSAccBQVVfeXFMT0RGTUxlTEVIdkg5RENHTk1qcnAyQ01XSVFQZE1Zc21sN1luWjhBUlQtQmFJR25aN2gxZWNfWVVpNkVGWkxzazMyd0lEQlN6SGF3enlGcUJjV1Q4VGtVa21lTXRGNVpaRDB0ODNMdHVMM3ExQXdicXBYSklLMFU2aFdxOVU1Rng2T2d3cHROek15NEZaUElkR3VPYTd1d3N1S0NpSGhoV0cyWElFSVZtV1pBTFgxU0FuMXBQY0RuMGFqaVY5MldGTQ?oc=5",
+      "date": "2025-12-27T08:00:00.000Z",
       "kind": "press",
-      "lang": "hi",
+      "lang": "en",
       "match": "Pathankot Mandi four lane"
     },
     {
-      "title": "pathankot-mandi-four-lane-proposed-map-katwali-to-padhar-narla - Jogindernagar.com",
-      "source": "Jogindernagar.com",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWWp2X2w2TlFrbnhjSTVVVENSQjRHRGNvVmQ0RV9pc3MtVzZsTEFXUGtMRUpzRXhybE8tOGsxUDJ4Sl9Ib0k0ejJKT3ByTFBZQjliSXBkYUVkWldxRVExY09xMmF1ckVqd2hKY0NLZURuSnlQeVByd1NqM1NCYjVwNTlDby1TSTZtSkRIYkcxYmkzbzdqU1NyejlneFF5Sm0zSWd3cnd2Nkxjb1ZGcUY1RE13bV9hTC1JaXVRS1ZERjVCYk12VlRaWFZWNmZxclFZM3pvTXg4RFdORWkwZEFSWlA3ZHVhWjF3RWVKYVdZMnZPbzQ?oc=5",
-      "date": "2024-01-21T16:41:48.000Z",
+      "title": "Incomplete stretches of Pathankot-Mandi four-lane highway inconvenience residents - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdS0tb2hEclBDMzJ0RVA2aUFpNUpGX3NUY2ZYSFRoWHdsV1JLaUhZSkN5cFd0LU5SczVyamhvYXp6UXBNNXl2OS1wdDBMaHFRSDhZZVI5ZGNsOXVRSFhrV25GOHVzbldSVzl2c2tnaEE2MU1jcXpNanZTTllYVUJuXzdWQjZFMERiOS1LVVVNamptTEtMYXRiX1VkeUZzWC1oTjlLaThWREVaY281OUtMRWp1dVdVdFh3alRYWEFoMHh2UGPSAccBQVVfeXFMTUpHX0VwTHFTeVJTX1B4bHE5S2hiTHRmaDBiWDk1YWxxZ20yRHlGOXBaeEI0TXpIT1JOZzhYamlwUXJyek94bzRMN3prRlc1c1FMOTBTTENkZGk2ME1Dazc4eHNDUmIyeUlfakNYM3lfUXQ5c2pQbmpoMksxd2lQV3VueVpIQkkzcGgyWEFhQVdWVUpxRjBRemtOZXF1RnQzMzVwalNlclpMeThMTzM0Q0JSWUR3OWNhdkRMaFVKU0VlY3hod1N4TQ?oc=5",
+      "date": "2025-12-21T08:00:00.000Z",
       "kind": "press",
-      "lang": "hi",
+      "lang": "en",
       "match": "Pathankot Mandi four lane"
     },
     {
-      "title": "pathankot-mandi-four-lane-proposed-map-sainthal-to-khuddar - Jogindernagar.com",
-      "source": "Jogindernagar.com",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZEYwbUlTLUp2UWxqend1LWRMTmZnU0xnNGV5MUhyWXNqLWZ3NXl2Y1M0elJtc0VfdzljNzNFM0hSY1RGUng0SkxnV292bGJBcGFVdkp2QnM2aVhQR1Q3SjJyeTJoaE0zRmVySGxZX05NUXlic0M4MnNrZWtqWkhwSmRzaVZkRW9GNVkyU01RYWpVeEkyWTlWNF9peklaUXlmNDEyRXlFd2NWdFNtNkUybXZxS0pRWjB5bk16TkphRGZkVkY2cnB1M3NkeHcwSUt6akhoWHFoY2xvWHVDUENPOXZzREhiNkZyc3hvSkJn?oc=5",
-      "date": "2024-01-21T14:21:38.000Z",
+      "title": "Slow work on Thanpuri-Paror stretch of Pathankot-Mandi highway matter of concern - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM1ZTVXhCZ3JHdHNVQUdoM0hweDVodFdtQ1FqNDNzMXQ1cEM4Z2F3WW9wRmZaOGd0UVgtNDdlT0VHV3lrcG1fcUV2TWE5WXVTaXBjRnlMRVNyT1g4aTc1V1RtQ0IzSHp5bE9QdXQ4ZklJOTJxbGlFVEotZnY3dlQtbFk1eklWY3VXMTBXMUs2SFpvOGNHSDdpdWJua19BblE5UFUzWHc3cnR5czhRck8zMVBpYjFtYTd2djhLeVF1Q245QdIBxgFBVV95cUxQblZldkRYVGYtRE1VYlB3dFh2dWdmMjdROTB2REVzM0RTbEZvUnZMTFdDb0NYbktxODhOcnhmUjRBUlBYSXRGVk5mZi1QdTFVZk1uS2VEbkZHVXg1QjBqV3pwc0hSVEY5SEhEWTNaNE1LX2RueTJ3dENMN1hEaVdlMUM1a0VfNjFBM2VjcEh2U3dGS1V6V0E1UFRCZEFWZHl2a0JPQkRXTGJWaTZJV25aZFB4NmJOdUNoVmlWeXppaUlTRmhkR3c?oc=5",
+      "date": "2025-12-16T08:00:00.000Z",
       "kind": "press",
-      "lang": "hi",
+      "lang": "en",
+      "match": "Pathankot Mandi four lane"
+    },
+    {
+      "title": "Hope rises: Work on Jassur flyover picks up pace after long delay - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVJuWlpmM05odFdMTzRmcmpsMnplNVYzQkliamZMczBwS3M3N2tjU2VxWi1lU0xtWWhpWllVZGozR0F0ck8tSlZ4dG9qYWs2bWRzTFVlV0p6dmJ3TGM2Y1pvYW04Y2gwSkg1TnJWYzMxbkpreDdYTjJ0cnpRMFZjbVdyQlJoRDR5N3BJN1d6d25DaWc5X3dqbDBMZ29pZWR3Qk0wZ1JvdWFRWE1L0gGwAUFVX3lxTE5uNXAyV29hRE1kd3pESWxjemxXX0RhdE84aVZjNnYwLVk3MDRGSFlLV1kteXFFTDlCa2p1b1ZYNVF3Q1c4MU11cF9va2llVFNnb3cwT05OMjNvd2pLemRFeElBVFhUWEpEU2E4VmFZUHR4ZktmMDFiQTVHVWVMbzhxLU5lUk01M1E4dS1uVThmdlJJbTQzUE9vY0NWY0hmR1JhMUU0Q2QwUDhrRUdqYUFT?oc=5",
+      "date": "2025-11-29T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
       "match": "Pathankot Mandi four lane"
     }
   ],

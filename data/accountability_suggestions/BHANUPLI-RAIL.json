@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-15T14:31:50.190Z",
+  "updated_at": "2026-12-17T22:38:37.325Z",
   "project_id": "BHANUPLI-RAIL",
-  "count": 0,
-  "suggestions": [],
+  "count": 1,
+  "suggestions": [
+    {
+      "category": "grievance",
+      "severity": "low",
+      "kind": "issue",
+      "duplicate_of": null,
+      "first_seen": "2026-12-17T22:38:37.325Z",
+      "title": "Villagers' protest against railway line tunnel construction in Himachal Pradesh enters day 4 - The Week",
+      "summary": "Auto-detected from press: \"Villagers' protest against railway line tunnel construction in Himachal Pradesh enters day 4 - The Week\" — review the linked article and edit before promoting.",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRGZRM09jaXgyaGdYUlJZd2NnMGVpWG5pbWlhR2RPanROa0N2bnBiZDJBM2VySW5JcHZsNy1hdzVOeWQxUG9YbUZUTFF1Y0lUMHJIWTRHX1BHQXVIWEJxQ1RKZkFaU3ZXVnhfSTYzSlBxbVAwc25pTTBkUW1waFRyYW04YUFZZ1VfaU5GUNIBkgFBVV95cUxOb0o5OXJRZ1o0QWhxWG9vcWtIdTFMSFJMY1VERXh0QWd5MHkwNEhkVW12NVJJT0RaNDdjSk9iVTFnazEtWFZXQUltalUzbkxmS01NQmswQ21GT1c0M0lvakpGTXhSLU95LXZRajZOcmtYSlZYRG5LLWg2RXhlNHJYeVREOWVUN0FVZC1MSlphRWY5UQ?oc=5",
+      "source_name": "The Week",
+      "lang": "en",
+      "date": "2025-04-09T07:00:00.000Z",
+      "matched_term": "protest"
+    }
+  ],
   "methodology": "Keyword scan of press snapshot. False positives are normal — a signed-in moderator reviews each before promotion. Categories: incident, defect, audit, grievance, litigation."
 }

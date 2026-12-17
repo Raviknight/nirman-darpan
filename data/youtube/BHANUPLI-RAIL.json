@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-15T14:31:52.349Z",
+  "updated_at": "2026-12-17T22:38:40.133Z",
   "project_id": "BHANUPLI-RAIL",
   "query": "\"Bhanupli–Bilaspur–Beri Broad Gauge Rail\" Himachal",
   "counts": {
     "videos": 3,
-    "comments": 4
+    "comments": 1
   },
   "videos": [
     {
@@ -34,35 +34,13 @@
       "comments": []
     },
     {
-      "videoId": "KtlEf-CaiO4",
-      "title": "Bhanupali Bilaspur Railway Line Latest Update| Bhanupali Bilaspur Beri Rail line News| Bhanupali Leh",
-      "channel": "Bhartiya Rail Yatri",
-      "published_at": "2026-10-21T16:12:29Z",
+      "videoId": "wtkdfpfQSto",
+      "title": "Bilasour Bhanupali Leh Railway Line Project #manpreetsinghvlogs",
+      "channel": "Manpreet singh vlogs",
+      "published_at": "2026-11-18T09:47:42Z",
       "description": "",
-      "comment_count": 3,
-      "comments": [
-        {
-          "comment_id": "UgxxEZXai9tJw8PZpsp4AaABAg",
-          "author": "@nishikokazuko",
-          "text": "There should be railway line via udhampur- doda- kishtwar-zanskar- leh connecting jammu, zanskar and leh",
-          "like_count": 0,
-          "published_at": "2026-11-06T14:10:26Z"
-        },
-        {
-          "comment_id": "Ugzky_lhuXkSqEVdq8N4AaABAg",
-          "author": "@varunvaidya7497",
-          "text": "Kya raiilway line ka!junction mandi kay shilakipper may banna chaiiiye",
-          "like_count": 0,
-          "published_at": "2026-11-16T15:06:29Z"
-        },
-        {
-          "comment_id": "UgwtJ0Ng1c17G7mxO994AaABAg",
-          "author": "@DharamSingh-qe7vd",
-          "text": "Sir g mandi me bhumi adhigrahan kab tak suru hoga g",
-          "like_count": 0,
-          "published_at": "2026-10-21T17:27:18Z"
-        }
-      ]
+      "comment_count": 0,
+      "comments": []
     }
   ],
   "methodology": "YouTube Data API v3 search for the project name (India region). Top 3 videos by relevance; top 20 comments per video."

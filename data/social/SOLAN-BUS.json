@@ -1,14 +1,24 @@
 {
-  "updated_at": "2026-12-15T14:31:47.221Z",
+  "updated_at": "2026-12-17T22:38:34.596Z",
   "project_id": "SOLAN-BUS",
   "counts": {
-    "press": 1,
+    "press": 3,
     "gov": 0,
     "en": 1,
-    "hi": 0,
-    "total": 1
+    "hi": 2,
+    "total": 3
   },
   "mentions": [
+    {
+      "title": "Solan News: दाड़लाघाट बस अड्डे का 90 फीसदी काम पूरा, बसों के लिए लगा ई-चार्जर - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSHZjWkF4RWdzaXhtVXViMVU3WEZBYXJzeWx2MUNvWGZRWlhaam1JYUF5UmJWeEoyTlVqTWpCU2dzOUpicDBxcUx0c2N4Y1FKVjZIUDVPT3N2Q3FvSmRQN2VHMmxfX2ZfdUVYT1Y5MXBzbi1WVENTODR6cVRXNXF1QUxaT25Jd3ltMHlIc3ZjSm9GVVFLTTk1eFRMcHdlcEJYV0VqTmV5OFNkSjNIODJvQjBLc1FUQdIBuwFBVV95cUxQMEpsQ3U2SldFRWJRZHVvXzV6NXpTa2lNY19PRHZIRnk3bzNoVE5sSW5GZHB1OVUzS0Uwa0VfRTNjYjJEZUNQc1dmSTd0aGlyLTBab0sybWxsR3pVUHhWR2ZtdjlWTnBiNzU1bFRqZUxYeEVnUWVITGU2MXZ4ZllVREtZd2JrcWZ3VHRSV0loMFJFTUFvMWE4LWJobHVFSk5hQ0YtdXRMUVNFbzFEcU9ySk5SeFBIa01oUnM0?oc=5",
+      "date": "2026-12-16T18:25:03.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Solan bus stand"
+    },
     {
       "title": "Forensic report backs rape allegations against Dr Bindal: Solan police - The Times of India",
       "source": "The Times of India",
@@ -17,6 +27,16 @@
       "date": "2025-12-12T08:00:00.000Z",
       "kind": "press",
       "lang": "en",
+      "match": "Solan old bus stand"
+    },
+    {
+      "title": "पन्ना प्रमुख सम्मेलन से एनएच जाम, हाईवे पर रेंगती रहीं पर्यटकों की गाड़ियां - Amar Ujala",
+      "source": "Amar Ujala",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOekNqZnhlTE9nMVcwSkVkR1I3Qm5IQTdQMlFNaEFmNUg1YTlaeHVLTGtkMDhTR0d5cTNvQ3NCWkFPWW1wOUN5NG51ZzcyRlBudmhsSHhhSEhTbnowcHUzcldKT2RGeWNPcjd2Z2ZGNzJITm1zLW55SnlOVlV6bFBpYWthUUs4VC16NGFoTnk5VVJjTWdNRlBSNnRMR3cwQXVSNHdZZjJtLWM2ZjNsRnMtZFlrLXRtUTdPcU4yendKOWJVdTJLbjZXMWlRbnVuUUFRLXBsLUkzZExUVEpQR0VJYXV6WXlPODRzYzRqT9IBggFBVV95cUxNdjBwa29GczA0OGpkZXlRa1NzMlRZcG50Q1M3RlV3QjZnVWQ5Szhibi1TdDlpMjVUTHk3VE1GeTY4blVnXzlKQjRSUHNmOWw1MjBZaTNpNktEd2ZUSlNmYkg0b0RSZmVFY0xNb2dqazRqRXN2dnNBbnJuSU83WW1TUTVB?oc=5",
+      "date": "2018-12-23T08:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
       "match": "Solan old bus stand"
     }
   ],

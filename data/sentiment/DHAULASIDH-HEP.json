@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-15T14:33:01.326Z",
+  "updated_at": "2026-12-17T22:39:19.368Z",
   "project_id": "DHAULASIDH-HEP",
   "press": {
-    "n": 3,
-    "positive": 3,
-    "neutral": 0,
-    "concern": 0,
-    "avg_score": 0.4,
-    "avg_magnitude": 0.467
+    "n": 5,
+    "positive": 2,
+    "neutral": 2,
+    "concern": 1,
+    "avg_score": 0.08,
+    "avg_magnitude": 0.24
   },
   "youtube": {
     "n": 2,
@@ -18,20 +18,14 @@
     "avg_magnitude": 0.4
   },
   "overall": {
-    "n": 5,
-    "positive": 5,
-    "neutral": 0,
-    "concern": 0,
-    "avg_score": 0.4,
-    "avg_magnitude": 0.44
+    "n": 7,
+    "positive": 4,
+    "neutral": 2,
+    "concern": 1,
+    "avg_score": 0.171,
+    "avg_magnitude": 0.286
   },
   "top_positive": [
-    {
-      "source": "press",
-      "title": "धौलासिद्ध जलविद्युत परियोजना में निवेश का प्रस्ताव मंजूर, 1000 को मिलेगा रोजगार - Amar Ujala",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYUtoWmJISUlyZ0FRZ1ZRSXVKekthd0oxdFpoZEZmZ3VCcUxnSUZJWkVMZnZMNG5MdGV4am10UjdrQ0hLdEUtOVdMY296NmdsWFhzSXlRUWtDNWJjSWRVVjNKUmxrclZWUkU5d1kwVWFoX1dDRlhubjNJR0g3TnQ1LUFsbFFQRkpXdEkyd29yQWJyaWdXcEZSOVp5dWpaYjdPQUNCUTdoQ1laSmpodXZucVhlZlFlNzJhdVE3bFlSWW_SAcYBQVVfeXFMUFQ2QjF5NFZqWGJNOWRHY0dvSWliX2NiVmlGT0tYRmM1Q0pZcEtNX1YzUFpEdzhGam5sVl9WQUd0cTJFTVZySVh5eXQ2NWxhTTFXYk9pVlR1bUsxNWdOTkpGOUZYSmRjeS1ZMEJHZW1MMTN5bHpnbEg1ZDdUUkJ6eFVCNUdWckRwRTNncTBjY0diNkN6SHljNzVRTnVjTmlPLU9mR0xhS0k0bFNkQUlfblFPS3gtd1B1NFdBSVlMM1lhRlptNXd3?oc=5",
-      "score": 0.6
-    },
     {
       "source": "press",
       "title": "Dhaulasiddha project: धौलासिद्ध प्रोजेक्ट के निर्माण से हिमाचल सरकार को 125 करोड़ का होगा नुकसान - Amar Ujala",
@@ -42,24 +36,31 @@
       "source": "youtube",
       "title": "👍🏻👍🏻👌🏻👌🏻",
       "score": 0.4
-    }
-  ],
-  "top_concern": [
-    {
-      "source": "press",
-      "title": "केंद्र के अधीन स्थापित होने वाले चार पावर प्रोजेक्ट्स अब होंगे हिमाचल सरकार के, जानिए क्या है नई अपडेट? - ETV Bharat",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYTY3Wng4STVlRjdUNEhNSW9LYjVac082SE5nY01yRVUtT295ckplMlJydUZzTzBCTEVaNDZkOUZaSW5naEJ5VmJwQXB4WFBYdEJkVk1PQnA2TG5EVFJJYjZLdGFHM1JJaGJkLVE3QlpiNTdqNTR5MmpBZVViX0J1UnZwOGtJZXlxUlRqVzMzYzlsVGlMMlBXUkpseUlTZkxZZGlpNDBfeGVLNFhTR01HVFFLalN6ZktrNWdHUGY3NU1TVUhUOXotZlpLaE01R0haMEVMeTVYeDVmZU4wdmfSAeMBQVVfeXFMTmNSTG5KckJmcVk3R0lQdnh1YTdDMWRVT3JqVG91dVNYQTFObjY5UEgwU1Z1azZSbWdKZGtPWnZVUzY5ZXhwTnREWDF5d1ZrcU44RFNmZFNJaUttX2ttNkt6ZXpFT1EwWnNmd3YyQnJncVBfdVNXZVhhYnBSN2t4aXFORjZURV91U3J1Zm1iNVJ4eGhKQ280WTVvbjFxVENZLVE3TGoxYURxNmJkdkxMT21NNXg1bkhPU01RbjVOQnlBUDdEa0Q0emJzMXYwS0NYYXBBbGhXTktESHlJaTJDb1pJN00?oc=5",
-      "score": 0.2
     },
     {
       "source": "youtube",
       "title": "👍🏻👍🏻👍🏻",
       "score": 0.4
+    }
+  ],
+  "top_concern": [
+    {
+      "source": "press",
+      "title": "Himachal Pradesh: Two workers feared drowned near Dhaulasidh hydel project dam | Hindustan Times - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMElWTmJTOUVhQVhBd0VUWDlzVjl0Tk5HWmF4MDdTdUo1Ri1nSGxjeVlGc0xEbTFlZFFLT2puT09BWWMtRUwtU0YyYmFpN2VFYlpibk1SZ0gybE9XOTlNNEVMU1cyRndlalhfLTFfTXAyTG1iSkFrc3lEQ0VrdjR0WElYdHJoelJtcjNReHI1N3pKZUFaMEY0U2tfMG5yMnd5Y19xbnhSVkFkYWpPZGZ1M1RCOExYN0laY3p1YXA2eU9XVnZ4Um0zUlNMLUY1LTNwY0FtaUU0QVZMenZsNFZuSWEtWVpoaDDSAewBQVVfeXFMT1B6cm1zYmpqRHQxUHRkUUZUWXRXT0hqSjdjR0lvc1NCSHZYZlktU0hQNWJtSklocVRMdlowVnJyRWhERE9qbzU1RUFPck8xMHhReU52WHNaVDZjaVdDanBoeG5fbE5mSWp0a01tZ3EzYXppV1FIRG9jX0VyUWptSTFfS3NRNG1sYUQ1RVBmQzFWY0JSMEFpRFlXZl9vSE81RXNhUGw2S3JHR0pubEJKNVdTc1BWTnFzdUdjOXFwYkpMSFVZVkdhUm91NGh2MVV0SlJxc0c1bkUzcng0QTlGV1BqVWhjT1M2bW1aNWw?oc=5",
+      "score": -0.3
     },
     {
-      "source": "youtube",
-      "title": "👍🏻👍🏻👌🏻👌🏻",
-      "score": 0.4
+      "source": "press",
+      "title": "SJVN signs PPAs with GUVNL for 658 MW green power supply - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbG5JcDFtRkRQUUJjTVVfZnplaGthempWLXVsaEF4NmlMLWcwc2RLMGFLQzQtbk0ySHBtNzczWTlsaDUxbnMxNGxTcjhxbWxJcVhDbklIX1REZEtFdWYyV3RtZENkZkJEMWxHdVBQSllQS0dyTlB6cDVWTEM5SHpkSG02bVF5NFRlLUJUWHlMWmNMNmNSazJtUXZzM3NlY1RwbHhIbVFWaDdpWG5SeVhQOTlSOWxYR2tqeGY3aw?oc=5",
+      "score": 0
+    },
+    {
+      "source": "press",
+      "title": "Construction of Dhaulasidh Hydro Project enters an advanced stage - The News Himachal",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOenpwYTBLZjhyYlF5N2EyYWpVMWRSNmFjYVM3ZGpzZWh4Vk5tUWkwbmxGWGw2NlNLcFcwZTNzdmtTem9sS2JwT2tPV2tXTHBCYzhGM1Nka29acmpudlh4ZzNqQVFLMUtIbm44QWRaS0pwcHJfcGFzOGhFQ0dKejB1ZzhHOEFMRWNNbVFvZENuM24yT2NJVE1tZHlJd3ZuNXFIcmJ5NQ?oc=5",
+      "score": 0.1
     }
   ],
   "methodology": "Cloud Natural Language API analyzeSentiment on press headlines and YouTube comments. Score in [-1, 1]; magnitude ≥ 0. Editor reviews before any of this is surfaced on the public site."

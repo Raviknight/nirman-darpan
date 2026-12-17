@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-15T14:31:50.187Z",
+  "updated_at": "2026-12-17T22:38:37.322Z",
   "project_id": "NH5-PWN-SHL",
-  "count": 3,
+  "count": 5,
   "suggestions": [
+    {
+      "category": "litigation",
+      "severity": "medium",
+      "kind": "issue",
+      "duplicate_of": null,
+      "first_seen": "2026-12-04T09:51:48.640Z",
+      "title": "NHAI AND ITS CONTRACTORS UNDER FIRE: SUPREME COURT PANEL EXPOSES RAMPANT SAFETY LAPSES IN HIMACHAL ROAD CONSTRUCTION - HimbuMail",
+      "summary": "Auto-detected from press: \"NHAI AND ITS CONTRACTORS UNDER FIRE: SUPREME COURT PANEL EXPOSES RAMPANT SAFETY LAPSES IN HIMACHAL ROAD CONSTRUCTION - HimbuMail\" — review the linked article and edit before promoting.",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT2FncUpUbUVyOUZDeEJwM2pWVlU3UHZrd29kajZNNXBoQkIySDE3M19JNmhTLUx6NnpFb3BFSlZxbXNmSUZtaEdlb0Z0T3RSTnVEeGZNZmprcnltV3hkZjdydVlTZkRQdmVsdDlKbG1RQlI1UG1vbWVKc0VwTV84VnhCcGRFMjVYQ0FnRmoyZXFnQ2htVDlfYUFZZFdhaGI3UHc?oc=5",
+      "source_name": "HimbuMail",
+      "lang": "en",
+      "date": "2026-12-04T08:00:00.000Z",
+      "matched_term": "supreme court"
+    },
     {
       "category": "litigation",
       "severity": "medium",
@@ -30,6 +44,20 @@
       "lang": "en",
       "date": "2026-05-21T07:00:00.000Z",
       "matched_term": "national green tribunal"
+    },
+    {
+      "category": "incident",
+      "severity": "high",
+      "kind": "issue",
+      "duplicate_of": null,
+      "first_seen": "2026-08-28T02:24:42.455Z",
+      "title": "Highway havoc: Shimla villagers fear collapse as four-lane project advances - The Tribune",
+      "summary": "Auto-detected from press: \"Highway havoc: Shimla villagers fear collapse as four-lane project advances - The Tribune\" — review the linked article and edit before promoting.",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQalJ1NVhKYzE0aGJRTVBIc2FqdUREdFJFVlBEakNRUjRaWVRnS2lINGpuRFpnNEt2aExESHRqdUNycWQ3ZF9ZSThkcV92S2lrYmhfaXpSV3hBX3kyMG1mLXFVTjNBQml4R0c0LWtKZXJ3OEhJV0JodnMzV2RnN1FnM0dnWW5BSXdET0FVU3N2eXY1QXY0NWptZFZJNUpuc1NDUmpwOU9Bd9IBqwFBVV95cUxOVDd0T3lZMi00eEV6T1h0YTF2bk1adm5ubUZfWDVVTGVvQ2MtekVxTnh2TmFmX0RCVFdoU3JzZzVwWnE3em1xNm9yTkIwS0RJcFJnVVJaSHc5bTY5V3EzT3d2Q1poRHRNemQ5aVRXQWJlZjhMSG4waVJfd0s0SHRBQjNNakpiMm85bzd5dUNmRDBEQ2NDVlNDSXlBS2J4aFVyUERXMXdDZXNUXzA?oc=5",
+      "source_name": "The Tribune",
+      "lang": "en",
+      "date": "2025-07-31T07:00:00.000Z",
+      "matched_term": "collapse"
     },
     {
       "category": "incident",

@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-15T14:31:11.421Z",
+  "updated_at": "2026-12-17T22:38:01.249Z",
   "project_id": "NH105-PNJ-NLG",
   "counts": {
     "press": 30,
     "gov": 0,
-    "en": 13,
-    "hi": 17,
+    "en": 14,
+    "hi": 16,
     "total": 30
   },
   "mentions": [
@@ -18,16 +18,6 @@
       "kind": "press",
       "lang": "hi",
       "match": "BBN highway"
-    },
-    {
-      "title": "हादसे में युवक की मौत, पिंजौर-नालागढ़ हाईवे पर ग्रामीणों ने लगाया जाम - Dainik Tribune",
-      "source": "Dainik Tribune",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPalUwT1pHQk5kdDQydFh2bUl3ZENrZkhjQkd5VDN2cXFnN0VNQ2lBUDhaR0dQaHhoY1MtQVdmODNCTEV6Z0tXN3QxeVFoTEdqWVU1V3pVYjBSZHVka0kzeEJoQ2U4dU5LdzFuQmVHUDQ4Z2xpSUZPZnNiQzA5RzN6M2JhUlctaEMwbko5VmVoSFpMbHRReWt1SHVub2hwbWRaYWN2dFhHNXp3T0tqV256TEk0bFpITGfSAbsBQVVfeXFMTWs1dWpfRGhvMVhFMW12NWF3bnZFRFl6VzZzMWNXNHBadWtyYUZuSVA0UlhYRGlTZS1qOHBFazZNdGNmN29RdEdTdm5MYkJNclhJdTZKM2RGcUYzUjJrc3hrS0JnQXBXX2RabDlwQ3F2elJ1Z3NOQW43NmNnejhTUnREVFc3TVFnTWJqT3Flb1RKaE9HdE9tT3N4VmViMllsaEh0eTBldVlNN284cjRMNWxpY09BRktCZExCbw?oc=5",
-      "date": "2026-11-14T08:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Pinjore Nalagarh"
     },
     {
       "title": "पिंजौर में बाइक और कार की टक्कर: एक व्यक्ति घायल, मोटरसाइकिल पर लिखा टेंपरेरी नंबर, दोनों वाहन क्षतिग्रस्त,... - Dainik Bhaskar",
@@ -50,16 +40,6 @@
       "match": "Pinjore Nalagarh"
     },
     {
-      "title": "पिंजौर-नालागढ़ रोड पर सवारियों से भरा ऑटो पलटा, पांच घायल; चार वर्षीय बच्ची को लगे टांके। - YouTube",
-      "source": "YouTube",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QSUt5TmpnYk9XRHVlRHBNbkVlOG8yQi12WVZRbHo5TldhYjJINE9YTVZzbk1tNllGa1BodElQYzF5LVBPSVVzaVo1MmZYZWJ6aUUyeDlwVllIeS0x?oc=5",
-      "date": "2026-08-07T07:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Pinjore Nalagarh"
-    },
-    {
       "title": "पिंजौर-नालागढ़ रोड पर सवारियों से भरा ऑटो पलटा: चार साल की बच्ची समेत 5 घायल, ड्राइवर और 2 सवारियों की हालत... - Dainik Bhaskar",
       "source": "Dainik Bhaskar",
       "source_id": "google-news-hi",
@@ -68,6 +48,16 @@
       "kind": "press",
       "lang": "hi",
       "match": "Pinjore Nalagarh"
+    },
+    {
+      "title": "पिंजौर-बद्दी फोरलेन को बड़ी सौगात, 378.48 करोड़ से सुहाना होगा सफर - Khabargaon",
+      "source": "Khabargaon",
+      "source_id": "google-news-hi",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSW53MDRLeUk4NjFZQlBUNmpwZ0NhZjBpdFRHZFFObm1jcHNKZ2dwT1BJdGEyMkVkNEJOTHc0ZVBWR21FYTBDWkxtUEZfdXlvZEZkVUlQZ00tR3VtemVGRXl5V0luVDhpNzY1ZzhvVWVUazljRTFxdl9NQmd3anBUV1RlZXhhV3VoWjFWR2ZjdDBSMnU3LUxDZHZqVC1jRlM3aFFHcnNMRUhkN2VpcENV0gG7AUFVX3lxTE1aVmVBV2ZJcTVCLW5rU3ZwS09YSURFMmx5Zm1RV1pfeDZFWUphOW5pMEdYc0t6WVFidFNDLTZLRmt6WlNJMkQybzdUTXdiU3V3emhaSU9YY1FFQXA4OWZwNTVXeU9WYjFqVmJqek5VTUhNWldOTTNrdGlzbEo3SDVNdjM4YVRIYkpYRFU4bUc1clBMUllwWVBiclpBV05STXc3Rk5EVWpYY0hKT19YdlVYbE0tUjQxTTJBZHM?oc=5",
+      "date": "2026-08-06T07:00:00.000Z",
+      "kind": "press",
+      "lang": "hi",
+      "match": "Baddi four lane"
     },
     {
       "title": "Himachal : पिंजौर-बद्दी फोरलेन को 378.48 करोड़, ईपीसी मोड पर तेजी से होगा निर्माण - Divya Himachal",
@@ -90,6 +80,16 @@
       "match": "Pinjore Nalagarh"
     },
     {
+      "title": "Himachal High Court pulls up NHAI over delays in Pinjore-Baddi four-laning project - The Tribune",
+      "source": "The Tribune",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbEw5WVVSZUlhLW1wV2pZQ0VFUUgwWXRZcm1ENER3U2xmNVFSTDQybXRKeFBkTFk0ak5Kc3BIWUg0WEtUZ2x2OGV0dzhjYXpMVU1sOFBuMTlFdklwTHRHYl82cFVnbVEycFJfQkNIcGR6Y2NaT2RwbXRhd0FVNy1YOVkxc3RBcFIya0ZpSjBnWlNwU2t0ZW92MGMxV0YwcFdGS3k3ZUJmWTVVTnVLNHJ5MUtGR2NyamQ2amfSAb4BQVVfeXFMUHJYa0E1UDBSRVJYdVl5N19rcl9acWZOajE2amJJd0RZREFXR1VXSmNCRzlBWk5mekpUTlQ3bUFPNFQ1bTdnYy00UEtqUU90TUt1dE52RU54ODYteEttRTZadmRIQjVjbkg3TXp3R0ZvWnA1QldZUVJKUFpheVB1dWp2bUtqVVY1anlUWFM0SjdNcWlvdTNMQl9sWkpQaUYta0VsMk4xb2U3azZ6U3N6TUE3VXB3RjRibUJYZ0IyQQ?oc=5",
+      "date": "2026-05-22T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pinjore Nalagarh"
+    },
+    {
       "title": "पिंजौर-नालागढ़ फोरलेन निर्माण में देरी का मामला पहुंचा हिमाचल हाई कोर्ट, कार्य का 17 बार बढ़ाया जा चुका है टेंडर - pinjore nalagarh fourlane delay issue put in himachal high court - Jagran",
       "source": "Jagran",
       "source_id": "google-news-hi",
@@ -100,31 +100,21 @@
       "match": "Pinjore Nalagarh"
     },
     {
-      "title": "NHAI widening work delays derail Pinjore-Nalagarh traffic - The Tribune",
-      "source": "The Tribune",
-      "source_id": "google-news-en",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWVQxLTZvQlQ3bFkxaFE1bUxDNzh2UzVrdDB4SnA0STNXaVE2b09TUXpqQTFnM1pZYnMyd3VJeDRkYVN4WDl6YVJRZVROd3JUT2hDSzEwbVN3RkpybU9pMjdaY0dGUVRLWGRjVUhLMFhDclA1VlIzMEpFSmdwMGkwMWlHTmp6N0VERHpzck9MSTRoSGdCanI2WTdCMndMMGlKSXpz0gGnAUFVX3lxTFAwTGpwakZpbHgwVEwzR1BSOTUzelFNQVk4T254UGFkY0FLclBZVjNaUHlNMGEwVmhfM1VuMGt1bjFyaUxEQWp1aVFtMkJ4d3YwYVJ4TlFBUDBJZHJVU1BiQXFYMUdSdmFNMEdiNVZ2bXBUUEpPVWs4c0hDUURPenRVaFl6X1U4ZHRmZ2Y4SFhUbXdFYThKQUREUEgzRm1fRUFPOEZkbFFV?oc=5",
-      "date": "2026-01-18T08:00:00.000Z",
-      "kind": "press",
-      "lang": "en",
-      "match": "Pinjore Nalagarh"
-    },
-    {
-      "title": "हरियाणा में पिंजौर से नालागढ़- बद्दी के लिए सफर करना होगा आसान, यहां पर बनेगा नया बाईपास - Haryana E Khabar",
-      "source": "Haryana E Khabar",
-      "source_id": "google-news-hi",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa2FBeVRRbnh2cVU3dmtDSHpNLVN0R1Q0ZkVsZDgzSTdqMV9hRVMwVW81a3YzLWg1elpyaDlNZHRCWmVQTXA0bmNZbmdvOVU0SF9VTG5UV3dSdF91aE05ZDVLdzdXOXA4UlllM1FfcVp6RlRheHh2QnY1UUtacWpXcThGbmRNc0kzMVhDUndXOV8tWHZNczhNRHFsNXJZX19WRlItS2RuQzhHQjNacFdGSnd4Q1lQNlJXWV9BNzNVWEY5QnV2M1FmYUx6ZHA?oc=5",
-      "date": "2026-01-06T08:00:00.000Z",
-      "kind": "press",
-      "lang": "hi",
-      "match": "Pinjore Nalagarh"
-    },
-    {
       "title": "4-laning of Pinjore-Baddi-Nalagarh NH-105 stuck again as NHAI awaits cost approval - The Tribune",
       "source": "The Tribune",
       "source_id": "google-news-en",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeHBqSkRkZTRPNk1QTGs5SE92anpNa3l1aUZVdWZmVlE4RmVJRlFrRWxDRllWS3JVa3M4dmROZ2F3b0FmTGhwTmNsRlpvXzdKaDVJVjJuQTZ2ODg5ZFhNUklTQXJGMFoyX3VGWUhNWExpdmdoVDZYalhBVVdMLTJHZzlCdlJUN1BDbTJsdjlKcHpUX2FsLXNTa2FZS3hxa1ZSWjkzcFpB0gGqAUFVX3lxTE1hQ2dLU0hVVU5CZWpGVUo1QmhqXzc3YTlrRG9EcG83WHoxTk04UGM2ZnlFdGpNZVVRMTNjSzRqRmR3RHBUamFYZ0lxUXFlVHZIUjZ4VmdzcmJYdDVrdzZQbXZsR2dPQnZIako2U2k0SUg0UGFZRVBiN2hYaFFZNk96enFXZkFDOXVaZFNoYUdmeEdxLWFKTmo2bm9wTUdMekV3cndxangwRDVn?oc=5",
       "date": "2025-12-13T08:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Pinjore Nalagarh"
+    },
+    {
+      "title": "Haryana MP Sharma discusses road-related issues of Panchkula with Union Minister Nitin Gadkari - ET Infra",
+      "source": "ET Infra",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOU2xfNWJpMnVFOXV6LUVGRnVwZlI0S0RDTmlwTnJXdVY0Slk2cEVlekNYb2s4VG9QdXNiMGN3cHYtZVZxeWFfc1dKVjZOTGNjUkFHVEdsa05ZZ2dUTjlXRy1PZUVtN3h1dFlkSVFCb0F2bDZodU00cnJsbC1tdXZITUgyanZNMDNxaW5TUlZ4TXlDcDJQbmhhbmM0QnhleDZQd2J5WEh2N0Nsa3M4ZldidWtvZU5ma3QyUURobk1BZE9FT2g1OGdBNjQzVkZ6dm41ZDBxMmdZdlpKaGVvOEVtS0JLQ0HSAeoBQVVfeXFMUFBGMUFLUzBlN09LeXgyYkJzUlptNGZWN3FBbE1yN1BYdVJVRDh3eUpONE5PNnNKUndhSDRaN2NZOU9ZbFVIbXExbWxUYkxhRTV5RGdXazduS05ob1pId2FkVVNaOEU2clNVUjlTeVByRVNJWFJGQkUxV3ZqM0Rsbm9wd3N1dzZFenBpMkw4WWxMcUkyc3NLd0R5cjVXdkt0QzhhSTlRWDZ4aXJBREFqQVlsVER3ZVRBZkFQVjlxLUhPZmM5YmZ0NW1EbnhUd3N0eGxnTnNzdG1oNDk3YkZuOHpYUnBhRTZQcTV3?oc=5",
+      "date": "2025-11-08T08:00:00.000Z",
       "kind": "press",
       "lang": "en",
       "match": "Pinjore Nalagarh"
@@ -194,10 +184,20 @@
       "source": "Trak.in",
       "source_id": "google-news-en",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON0l6SlZZOTd1dnpxaVRuZWRlZ3BvX1FqdmNlX0pDV3dMYnM3eWRVeDY5cnNSR2ZtdW00NGZWRHhoMC1mV3NZNDNtQ0UyZWlmamsxZEI5OGUtVlZUSXR2MThtSVRYWXVEYktQakZYaExhUUVVUzJoSzQwa1NUeHNKTXpRdDFzMmFWSXVtOFRNckRmWDRlR0RRTFBlaV9Pdw?oc=5",
-      "date": "2024-12-15T04:51:50.000Z",
+      "date": "2024-12-15T08:00:00.000Z",
       "kind": "press",
       "lang": "en",
       "match": "Pinjore Nalagarh"
+    },
+    {
+      "title": "Himachal CM directs to expedite road projects - The Pioneer",
+      "source": "The Pioneer",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmVMZEtsMmFvQzNvc2daRGEzYWtMbUJ3X0cwQzJ0SmxQQUdnWGZuTTA1V1Bsc2R3X1gzWTliVWdrMFowWHV2aUQ3eFRzTXZqU29JUVFoNWtyc01wcnRPbmN6NGExbmRjV2djWWtwTjJBUks3eWNTZ1lha1J4QVBXdTY0djZsa2hf0gGWAUFVX3lxTFBMRnRLQlJaSFR2NWxnSHJTd3NIbG5UUzFpQWdodVcyR1F3XzFMSlRIMEE3RlREV0dPcWVBME5NQ2RGNlNaeXppMG1URU9ITDhvX2tOVzM5Z01uRmVxSGJUd2h1YTBJMDU3eE1UUXZKRXYySmo3UUQzSnRJNldfNmVxVTB5cDV6alE5YUZKeWlESG1uVmVSUQ?oc=5",
+      "date": "2024-06-07T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
+      "match": "Baddi four lane"
     },
     {
       "title": "पिंजौर-नालागढ़ रोड पर आरओबी के साथ पुल की हालात खराब, टूटी रेलिंग से हादसे का खतरा - Dainik Bhaskar",

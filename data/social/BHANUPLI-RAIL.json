@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-15T14:30:40.773Z",
+  "updated_at": "2026-12-17T22:37:32.426Z",
   "project_id": "BHANUPLI-RAIL",
   "counts": {
-    "press": 3,
+    "press": 4,
     "gov": 0,
-    "en": 1,
+    "en": 2,
     "hi": 2,
-    "total": 3
+    "total": 4
   },
   "mentions": [
     {
@@ -17,6 +17,16 @@
       "date": "2026-02-08T08:00:00.000Z",
       "kind": "press",
       "lang": "hi",
+      "match": "Bhanupali Beri railway"
+    },
+    {
+      "title": "Villagers' protest against railway line tunnel construction in Himachal Pradesh enters day 4 - The Week",
+      "source": "The Week",
+      "source_id": "google-news-en",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRGZRM09jaXgyaGdYUlJZd2NnMGVpWG5pbWlhR2RPanROa0N2bnBiZDJBM2VySW5JcHZsNy1hdzVOeWQxUG9YbUZUTFF1Y0lUMHJIWTRHX1BHQXVIWEJxQ1RKZkFaU3ZXVnhfSTYzSlBxbVAwc25pTTBkUW1waFRyYW04YUFZZ1VfaU5GUNIBkgFBVV95cUxOb0o5OXJRZ1o0QWhxWG9vcWtIdTFMSFJMY1VERXh0QWd5MHkwNEhkVW12NVJJT0RaNDdjSk9iVTFnazEtWFZXQUltalUzbkxmS01NQmswQ21GT1c0M0lvakpGTXhSLU95LXZRajZOcmtYSlZYRG5LLWg2RXhlNHJYeVREOWVUN0FVZC1MSlphRWY5UQ?oc=5",
+      "date": "2025-04-09T07:00:00.000Z",
+      "kind": "press",
+      "lang": "en",
       "match": "Bhanupali Beri railway"
     },
     {
